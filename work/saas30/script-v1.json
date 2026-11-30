@@ -1,0 +1,165 @@
+{
+ "topic": "ITCODLAB /ai: thirty apps, six slash commands, one chat (Faiz's own brief, SaaS UI explainer)",
+ "hook_formula": "question with stake (what if + you-word) then number; open loop to the comment CTA",
+ "ref": {
+  "text": "This website cost me one dollar and nobody can tell AI made it. Here is how, in three steps. Then you add the key. Comment skill for the three skills.",
+  "sentences": {
+   "words_mean": 16.9
+  },
+  "cta_words": [
+   "comment",
+   "follow"
+  ]
+ },
+ "note": "Brief by Faiz (no web claims). All figures (thirty apps, six commands, dollar totals) are demo numbers from the brief, not statistics.",
+ "text": "Can one chat run thirty of your apps? Yes, with six commands, five apps each, slash build for Vercel, Netlify, Supabase, Sentry and Lovable, where a failed build gets fixed and goes live. Slash inbox covers Gmail, Calendar, Drive, Microsoft three sixty five and Slack, and Claude drafts your reply. Slash projects tracks Asana, Linear, Monday, ClickUp and Trello, and flags the one thing that is overdue. Slash money connects Stripe, PayPal, Square, QuickBooks and Xero, so you see exactly who still owes you, and why. Slash content brings Canva, Gamma, Figma, Klaviyo and MailerLite, and one chat builds both. Slash calls covers Fathom, Fireflies, Zapier, Make and N eight N, and writes your notes and follow-up. Don't add all thirty, just start with money. Comment apps, and share this.",
+ "facts": [
+  {
+   "number": "thirty",
+   "source": "https://itcodlab.com/brief-saas30",
+   "note": "brief figure (demo UI), not a statistic"
+  },
+  {
+   "number": "six",
+   "source": "https://itcodlab.com/brief-saas30",
+   "note": "brief figure (demo UI), not a statistic"
+  },
+  {
+   "number": "five",
+   "source": "https://itcodlab.com/brief-saas30",
+   "note": "brief figure (demo UI), not a statistic"
+  },
+  {
+   "number": "three",
+   "source": "https://itcodlab.com/brief-saas30",
+   "note": "brief figure (demo UI), not a statistic"
+  },
+  {
+   "number": "sixty",
+   "source": "https://itcodlab.com/brief-saas30",
+   "note": "brief figure (demo UI), not a statistic"
+  },
+  {
+   "number": "five",
+   "source": "https://itcodlab.com/brief-saas30",
+   "note": "brief figure (demo UI), not a statistic"
+  },
+  {
+   "number": "four",
+   "source": "https://itcodlab.com/brief-saas30",
+   "note": "brief figure (demo UI), not a statistic"
+  },
+  {
+   "number": "thousand",
+   "source": "https://itcodlab.com/brief-saas30",
+   "note": "brief figure (demo UI), not a statistic"
+  },
+  {
+   "number": "eight",
+   "source": "https://itcodlab.com/brief-saas30",
+   "note": "brief figure (demo UI), not a statistic"
+  },
+  {
+   "number": "hundred",
+   "source": "https://itcodlab.com/brief-saas30",
+   "note": "brief figure (demo UI), not a statistic"
+  },
+  {
+   "number": "twenty",
+   "source": "https://itcodlab.com/brief-saas30",
+   "note": "brief figure (demo UI), not a statistic"
+  },
+  {
+   "number": "one",
+   "source": "https://itcodlab.com/brief-saas30",
+   "note": "brief figure (demo UI), not a statistic"
+  },
+  {
+   "number": "eight",
+   "source": "https://itcodlab.com/brief-saas30",
+   "note": "brief figure (demo UI), not a statistic"
+  }
+ ],
+ "segments": [
+  {
+   "id": "s1",
+   "text": "Can one chat run thirty of your apps?",
+   "at": 0.3
+  },
+  {
+   "id": "s2",
+   "text": "Yes, with six commands, five apps each,",
+   "at": 3.7
+  },
+  {
+   "id": "s3",
+   "text": "slash build for Vercel, Netlify, Supabase, Sentry and Lovable,",
+   "at": 7.1
+  },
+  {
+   "id": "s4",
+   "text": "where a failed build gets fixed and goes live.",
+   "at": 11.75
+  },
+  {
+   "id": "s5",
+   "text": "Slash inbox covers Gmail, Calendar, Drive, Microsoft three sixty five and Slack,",
+   "at": 15.15
+  },
+  {
+   "id": "s6",
+   "text": "and Claude drafts your reply.",
+   "at": 20.15
+  },
+  {
+   "id": "s7",
+   "text": "Slash projects tracks Asana, Linear, Monday, ClickUp and Trello,",
+   "at": 22.15
+  },
+  {
+   "id": "s8",
+   "text": "and flags the one thing that is overdue.",
+   "at": 25.75
+  },
+  {
+   "id": "s9",
+   "text": "Slash money connects Stripe, PayPal, Square, QuickBooks and Xero,",
+   "at": 27.35
+  },
+  {
+   "id": "s10",
+   "text": "so you see exactly who still owes you, and why.",
+   "at": 31.25
+  },
+  {
+   "id": "s11",
+   "text": "Slash content brings Canva, Gamma, Figma, Klaviyo and MailerLite,",
+   "at": 35.15
+  },
+  {
+   "id": "s12",
+   "text": "and one chat builds both.",
+   "at": 38.65
+  },
+  {
+   "id": "s13",
+   "text": "Slash calls covers Fathom, Fireflies, Zapier, Make and N eight N,",
+   "at": 41.15
+  },
+  {
+   "id": "s14",
+   "text": "and writes your notes and follow-up.",
+   "at": 45.85
+  },
+  {
+   "id": "s15",
+   "text": "Don't add all thirty, just start with money.",
+   "at": 48.85
+  },
+  {
+   "id": "s16",
+   "text": "Comment apps, and share this.",
+   "at": 51.35
+  }
+ ]
+}
