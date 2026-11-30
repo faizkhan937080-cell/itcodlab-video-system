@@ -216,7 +216,7 @@ const Chip: React.FC<{b: Bar; t: number; ev: Record<string, number>; sc: number;
 };
 
 const GhostTag: React.FC<{b: Bar; t: number; ev: Record<string, number>; proj: (p: V3) => {x: number; y: number}; sc: number}> = ({b, t, ev, proj, sc}) => {
-  const t0 = ev.ghosts ?? 1e9, t1 = ev[b.ev] ?? 1e9;
+  const t0 = ev.ghosts ?? 1e9, t1 = (ev.n3 ?? 1e9) - 0.15;   // tags leave when the camera dives onto the first bar
   if (t < t0 || t > t1 + 0.05) return null;
   const a = t - t0;
   const pop = a < 0.5 ? back((a - 0.1 * (3 - b.rank)) / 0.4) : 1;
