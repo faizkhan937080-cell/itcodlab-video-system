@@ -2,7 +2,7 @@
  "provider": "gemini",
  "lang": "en-IN",
  "voice": "Kore",
- "speed": 1.1,
+ "speed": 1.2,
  "target_lufs": -14,
  "lead_in_s": 0.0,
  "lexicon": {},
@@ -40,7 +40,7 @@
   },
   {
    "id": "s5",
-   "text": "Slash inbox covers Gmail, Calendar, Drive, Microsoft three sixty five and Slack,",
+   "text": "Slash inbox covers Gmail, Calendar, Drive, Microsoft and Slack,",
    "style": "Speak in a bright, confident, friendly tone like a modern product explainer, brisk but every word crisp and clearly intelligible. Smooth and clear, list of names with a light rhythm",
    "pause_after_s": 0.1
   },
@@ -64,7 +64,7 @@
   },
   {
    "id": "s9",
-   "text": "Slash money connects Stripe, PayPal, Square, QuickBooks and Xero,",
+   "text": "Slash money covers Stripe, PayPal, Square, QuickBooks and Xero,",
    "style": "Speak in a bright, confident, friendly tone like a modern product explainer, brisk but every word crisp and clearly intelligible. Smooth and clear, list of names with a light rhythm",
    "pause_after_s": 0.1
   },
@@ -76,7 +76,7 @@
   },
   {
    "id": "s11",
-   "text": "Slash content brings Canva, Gamma, Figma, Klaviyo and MailerLite,",
+   "text": "Slash content covers Canva, Gamma, Figma, Klaviyo and MailerLite,",
    "style": "Speak in a bright, confident, friendly tone like a modern product explainer, brisk but every word crisp and clearly intelligible. Smooth and clear, list of names with a light rhythm",
    "pause_after_s": 0.1
   },

@@ -12,7 +12,7 @@
   ]
  },
  "note": "Brief by Faiz (no web claims). All figures (thirty apps, six commands, dollar totals) are demo numbers from the brief, not statistics.",
- "text": "Can one chat run thirty of your apps? Yes, with six commands, five apps each, slash build for Vercel, Netlify, Supabase, Sentry and Lovable, where a failed build gets fixed and goes live. Slash inbox covers Gmail, Calendar, Drive, Microsoft three sixty five and Slack, and Claude drafts your reply. Slash projects tracks Asana, Linear, Monday, ClickUp and Trello, and flags the one thing that is overdue. Slash money connects Stripe, PayPal, Square, QuickBooks and Xero, so you see exactly who still owes you, and why. Slash content brings Canva, Gamma, Figma, Klaviyo and MailerLite, and one chat builds both. Slash calls covers Fathom, Fireflies, Zapier, Make and N eight N, and writes your notes and follow-up. Don't add all thirty, just start with money. Comment apps, and share this.",
+ "text": "Can one chat run thirty of your apps? Yes, with six commands, five apps each, slash build for Vercel, Netlify, Supabase, Sentry and Lovable, where a failed build gets fixed and goes live. Slash inbox covers Gmail, Calendar, Drive, Microsoft and Slack, and Claude drafts your reply. Slash projects tracks Asana, Linear, Monday, ClickUp and Trello, and flags the one thing that is overdue. Slash money covers Stripe, PayPal, Square, QuickBooks and Xero, so you see exactly who still owes you, and why. Slash content covers Canva, Gamma, Figma, Klaviyo and MailerLite, and one chat builds both. Slash calls covers Fathom, Fireflies, Zapier, Make and N eight N, and writes your notes and follow-up. Don't add all thirty, just start with money. Comment apps, and share this.",
  "facts": [
   {
    "number": "thirty",
@@ -103,7 +103,7 @@
   },
   {
    "id": "s5",
-   "text": "Slash inbox covers Gmail, Calendar, Drive, Microsoft three sixty five and Slack,",
+   "text": "Slash inbox covers Gmail, Calendar, Drive, Microsoft and Slack,",
    "at": 15.15
   },
   {
@@ -123,7 +123,7 @@
   },
   {
    "id": "s9",
-   "text": "Slash money connects Stripe, PayPal, Square, QuickBooks and Xero,",
+   "text": "Slash money covers Stripe, PayPal, Square, QuickBooks and Xero,",
    "at": 27.35
   },
   {
@@ -133,7 +133,7 @@
   },
   {
    "id": "s11",
-   "text": "Slash content brings Canva, Gamma, Figma, Klaviyo and MailerLite,",
+   "text": "Slash content covers Canva, Gamma, Figma, Klaviyo and MailerLite,",
    "at": 35.15
   },
   {
