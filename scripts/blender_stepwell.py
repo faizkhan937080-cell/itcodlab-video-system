@@ -56,7 +56,8 @@ def build(bpy, seed=5):
     floor = mat(bpy, "floor", "#7A5A3B", 1.0)
     box(bpy, "floor", (0, 0, -DEPTH - 0.5), (W + 14, D + 14, 1.0), floor)
     ground = mat(bpy, "sand", SAND, 1.0)
-    box(bpy, "ground", (0, 0, 0.0), (60, 60, 0.0001), ground)
+    box(bpy, "ground_front", (0, -D / 2 - 14, -0.5), (80, 28, 1.0), ground)     # sand in front of the pit (the pit itself stays open)
+    box(bpy, "ground_back", (0, D / 2 + 14, -0.5), (80, 24, 1.0), ground)
     # water
     wm = mat(bpy, "water", WATER, 0.03, **{"Transmission Weight": 0.85, "IOR": 1.33, "Alpha": 0.95})
     bpy.ops.mesh.primitive_plane_add(size=1, location=(0, 0, -DEPTH + 1.2))
@@ -121,9 +122,9 @@ def camera(bpy, frame, total=150):
         cam.data.lens = 28
     bpy.context.scene.camera = cam
     ang = math.radians(-18 + 36 * t)                    # orbit
-    r = 15.0 - 5.0 * t
-    cam.location = (math.sin(ang) * r, -math.cos(ang) * r, 4.5 - 6.5 * t)   # descends into the pit
-    tgt = (0.0, 1.0, -3.2 * t - 0.3)
+    r = 13.0 - 4.5 * t
+    cam.location = (math.sin(ang) * r, -math.cos(ang) * r, 9.0 - 7.0 * t)   # descends towards the pit
+    tgt = (0.0, 1.0, -2.0 - 2.2 * t)
     d = [tgt[i] - cam.location[i] for i in range(3)]
     import mathutils
     cam.rotation_euler = mathutils.Vector(d).to_track_quat('-Z', 'Y').to_euler()
