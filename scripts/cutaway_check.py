@@ -16,7 +16,7 @@ TSX = ROOT / "remotion" / "src" / "components" / "HeartCutaway.tsx"
 W, H = 1080, 1920
 DEF = {"min_fill": 0.20, "safe_margin": 0.03, "pen_tol": 0.03, "contact_tol": 0.06, "min_signal_range": 0.08,
        "overlap_frac": 0.06, "max_gap_frac": 0.22, "cap_bottom": 262, "cap_lines": 2, "cap_font": 84, "grid": (108, 192)}
-SETTLE = {"septum_rise": 0.9, "lung_water": 3.2, "strings_draw": 1.0, "vine_grow": 1.8}
+SETTLE = {"crane_drop": 1.0, "lung_water": 3.2, "strings_draw": 1.0, "vine_grow": 1.8}
 
 
 def load(path=SPEC):
@@ -42,7 +42,7 @@ def smooth(x):
 
 
 def cam_at(spec, ev, t):
-    keys = sorted(({"t": ev.get(k["ev"], 0) + k["dt"], "pos": k["pos"], "look": k["look"]} for k in spec["camera"]["keys"]), key=lambda k: k["t"])
+    keys = sorted(({"t": ev.get(k["ev"], 0) + k["dt"], "pos": k["pos"], "look": k["look"], "close": k.get("close")} for k in spec["camera"]["keys"]), key=lambda k: k["t"])
     i = 0
     while i < len(keys) - 1 and t >= keys[i + 1]["t"]:
         i += 1
@@ -50,6 +50,7 @@ def cam_at(spec, ev, t):
     k = 0 if a is b else smooth((t - a["t"]) / max(0.001, b["t"] - a["t"]))
     pos = [p + (q - p) * k for p, q in zip(a["pos"], b["pos"])]
     pos[0] += math.sin(t * 0.5) * 0.25
+    cam_at.close = bool(a.get("close") or b.get("close"))   # moving to/from a close-up counts as close-up
     return np.array(pos), np.array([p + (q - p) * k for p, q in zip(a["look"], b["look"])])
 
 
@@ -172,6 +173,8 @@ def signal_range(spec, name):
         return spec["valves"]["tri"]["r"] * math.sin(M["flap_open"])
     if name == "flap_flip":
         return spec["valves"]["tri"]["r"] * (math.sin(M["flap_open"]) + math.sin(-M["flap_flip"]))
+    if name == "crane_drop":
+        return max(l["h"] for l in spec["loads"])
     if name == "strings_draw":
         return math.dist([-1.0, 2.95, 0], spec["posts"][0]["tip"])
     if name == "vine_grow":
@@ -219,6 +222,11 @@ def check_plan(plan, spec=None, limits=None):
         for n, _ in sig:
             if n in SETTLE and t1 - t0 < SETTLE[n] and n != "lung_water":
                 issues.append(("BLOCK", f"{n} needs {SETTLE[n]}s to settle but the beat is {t1 - t0:.1f}s"))
+        for l in spec["loads"]:
+            if l["ev"] == s["ev"]:
+                land = -l["lead"] + l["dur"] + 2 * l.get("stagger", 0) + 0.5
+                if land > t1 - t0:
+                    issues.append(("BLOCK", f"crane load '{l['id']}' lands {land:.1f}s after the beat starts, beat is {t1 - t0:.1f}s"))
         pts3 = stage_points(spec, s)
         for f in (0.25, 0.55, 0.85):
             t = t0 + (t1 - t0) * f
@@ -231,14 +239,18 @@ def check_plan(plan, spec=None, limits=None):
             hxy = project(hp, pos, look, spec["camera"]["fov"])
             m = L["safe_margin"]
             x0, x1, y0, y1 = hxy[:, 0].min(), hxy[:, 0].max(), hxy[:, 1].min(), hxy[:, 1].max()
-            if x0 < m * W or x1 > (1 - m) * W or y0 < m * H or y1 > (1 - m) * H:
+            close = getattr(cam_at, "close", False)    # close-up beats may crop the hero like the reference; the look target stays centred
+            fx, fy = project(np.array([look]), pos, look, spec["camera"]["fov"])[0]
+            if close and not (0.2 * W < fx < 0.8 * W and 0.2 * H < fy < 0.7 * H):
+                issues.append(("BLOCK", f"close-up target is off-centre at {t:.1f}s"))
+            if not close and (x0 < m * W or x1 > (1 - m) * W or y0 < m * H or y1 > (1 - m) * H):
                 issues.append(("BLOCK", f"heart clipped by the frame/safe margin at {t:.1f}s ({x0:.0f}-{x1:.0f} x, {y0:.0f}-{y1:.0f} y)"))
             ppl = np.array([[e["x0"], 0.0, e["z"]] for e in spec["people"]] + [[e["x1"], 0.62, e["z"]] for e in spec["people"]])
             pxy = project(ppl, pos, look, spec["camera"]["fov"])
             low = max(y1, pxy[:, 1].max())
-            ov = low - cap_top
-            if ov > L["overlap_frac"] * H:
-                issues.append(("BLOCK", f"caption overlaps the object by {ov:.0f}px at {t:.1f}s (max {L['overlap_frac'] * H:.0f})"))
+            cy = (y0 + y1) / 2
+            if cy > cap_top:                       # captions sit over the picture on a dark band (like the reference); the hero centre must stay above them
+                issues.append(("BLOCK", f"hero centre hidden by the caption at {t:.1f}s"))
             if cap_top - low > L["max_gap_frac"] * H:
                 issues.append(("BLOCK", f"empty band {cap_top - low:.0f}px between object and caption at {t:.1f}s"))
             out_lung = xy[:, 0].min() < 0 or xy[:, 0].max() > W

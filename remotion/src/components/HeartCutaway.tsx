@@ -183,7 +183,7 @@ const Lung: React.FC<{id: 'lung_l' | 'lung_r'; water: number; swell: number; t: 
   );
 };
 
-const Person: React.FC<{p: typeof H.people[number]; t: number}> = ({p, t}) => {
+const Person: React.FC<{p: typeof H.people[number]; t: number; wave?: number}> = ({p, t, wave = 0}) => {
   const ph = t * p.speed + p.phase;
   const tri = Math.abs(((ph % 2) + 2) % 2 - 1);                 // 0..1..0
   const x = p.x0 + (p.x1 - p.x0) * smooth(tri);
@@ -202,7 +202,7 @@ const Person: React.FC<{p: typeof H.people[number]; t: number}> = ({p, t}) => {
       ))}
       <mesh position={[0, hh * 0.55, 0]}><capsuleGeometry args={[0.085, hh * 0.2, 4, 10]} /><meshStandardMaterial color="#F28C28" roughness={0.6} /></mesh>
       {[-1, 1].map((s) => (
-        <group key={`a${s}`} position={[0, hh * 0.66, s * 0.12]} rotation={[0, 0, -sw * s]}>
+        <group key={`a${s}`} position={[0, hh * 0.66, s * 0.12]} rotation={[0, 0, s === 1 && wave > 0 ? 2.5 + 0.35 * Math.sin(t * 10) : -sw * s]}>
           <mesh position={[0, -0.09, 0]}><cylinderGeometry args={[0.024, 0.022, 0.2, 8]} /><meshStandardMaterial color="#F28C28" roughness={0.7} /></mesh>
         </group>
       ))}
@@ -255,6 +255,130 @@ const flowU = (i: number, n: number, t: number, speed: number, u0: number, mode:
   return u0 + base * (1 - u0);
 };
 
+// ---------------------------------------------------------------- crane loads, dust, callouts, counters
+const dropOff = (t: number, t0: number, dur: number, h: number) => {
+  if (t < t0) return h;
+  const k = clamp01((t - t0) / dur);
+  const land = t - (t0 + dur);
+  const lift = land > 0 ? 0.06 * Math.exp(-7 * land) * Math.abs(Math.sin(land * 16)) : 0;   // rebounds upward only, never into the base
+  return h * Math.pow(1 - k, 2) + lift;
+};
+
+const Dust: React.FC<{foot: V3; t: number; t0: number; w: number}> = ({foot, t, t0, w}) => {
+  const a = t - t0;
+  if (a < 0 || a > 0.9) return null;
+  return (
+    <>
+      {Array.from({length: 7}).map((_, i) => {
+        const ang = (i / 7) * Math.PI * 2 + random(`d${t0}${i}`);
+        const r = (0.1 + a * 0.9) * w * (0.6 + random(`r${i}${t0}`) * 0.6);
+        return <mesh key={i} position={[foot[0] + Math.cos(ang) * r, foot[1] + 0.05 + a * 0.5 * random(`h${i}`), foot[2] + Math.sin(ang) * r * 0.6]} scale={[0.12 + a * 0.3, 0.12 + a * 0.3, 0.12 + a * 0.3]}><sphereGeometry args={[1, 8, 8]} /><meshBasicMaterial color="#E6D3B2" transparent opacity={0.55 * (1 - a / 0.9)} depthWrite={false} /></mesh>;
+      })}
+    </>
+  );
+};
+
+// a part lowered on a red crane cable: lands with a small upward rebound, then the hook rises away
+const Drop: React.FC<{t: number; t0: number; dur: number; h: number; anchor: V3; foot: V3; w?: number; children: React.ReactNode}> = ({t, t0, dur, h, anchor, foot, w = 0.6, children}) => {
+  if (t < t0 - 0.05) return null;
+  const off = dropOff(t, t0, dur, h);
+  const landed = t - (t0 + dur);
+  const rise = landed > 0.5 ? Math.pow(landed - 0.5, 2) * 16 : 0;
+  return (
+    <>
+      <group position={[0, off, 0]}>
+        {children}
+        {rise < 14 ? (
+          <group position={[anchor[0], anchor[1] + rise, anchor[2]]}>
+            <mesh><torusGeometry args={[0.1, 0.028, 8, 16]} /><meshStandardMaterial color="#222" metalness={0.6} roughness={0.4} /></mesh>
+            <mesh position={[0, 0.16, 0]}><boxGeometry args={[0.2, 0.12, 0.12]} /><meshStandardMaterial color="#F2C21B" roughness={0.5} /></mesh>
+            <Bar a={[0, 0.2, 0]} b={[0, 18, 0]} r={0.012} color="#1c1c1c" />
+          </group>
+        ) : null}
+      </group>
+      <Dust foot={foot} t={t} t0={t0 + dur} w={w} />
+    </>
+  );
+};
+
+const Crane: React.FC<{t: number}> = ({t}) => {
+  const [mx, mz] = H.crane.mast, jy = H.crane.jib_y;
+  return (
+    <group position={[mx, 0, mz]}>
+      <mesh position={[0, 0.25, 0]}><boxGeometry args={[1.3, 0.5, 1.0]} /><meshStandardMaterial color="#B3261E" roughness={0.6} /></mesh>
+      {[-0.28, 0.28].map((x) => [-0.28, 0.28].map((z) => <mesh key={`${x}${z}`} position={[x, jy / 2, z]}><boxGeometry args={[0.07, jy, 0.07]} /><meshStandardMaterial color="#D13A2E" roughness={0.5} /></mesh>))}
+      {Array.from({length: 14}).map((_, i) => <mesh key={i} position={[0, 0.7 + i * 0.5, 0.29]} rotation={[0, 0, i % 2 ? 0.7 : -0.7]}><boxGeometry args={[0.04, 0.8, 0.04]} /><meshStandardMaterial color="#D13A2E" /></mesh>)}
+      <mesh position={[2.0, jy, 0.1]}><boxGeometry args={[4.4, 0.22, 0.3]} /><meshStandardMaterial color="#C7332A" roughness={0.5} /></mesh>
+      <mesh position={[-0.9, jy + 0.05, 0.1]}><boxGeometry args={[0.8, 0.5, 0.6]} /><meshStandardMaterial color="#6e6e6e" roughness={0.7} /></mesh>
+    </group>
+  );
+};
+
+const projectPt = (p: V3, cam: {pos: V3; look: V3}, W = 1080, Hh = 1920): [number, number] => {
+  const f = new THREE.Vector3(...cam.look).sub(new THREE.Vector3(...cam.pos)).normalize();
+  const r = new THREE.Vector3().crossVectors(f, new THREE.Vector3(0, 1, 0)).normalize();
+  const u = new THREE.Vector3().crossVectors(r, f);
+  const v = new THREE.Vector3(...p).sub(new THREE.Vector3(...cam.pos));
+  const zc = v.dot(f), th = Math.tan((H.camera.fov * Math.PI) / 360);
+  return [((v.dot(r) / (zc * th * (W / Hh))) * 0.5 + 0.5) * W, (0.5 - (v.dot(u) / (zc * th)) * 0.5) * Hh];
+};
+
+type CalloutDef = {ev: string; at: V3; text: string; bad?: boolean; dx?: number; dy?: number};
+const CALLOUTS: CalloutDef[] = [
+  {ev: 'start', at: [0, 3.0, 0], text: 'ONE PUMP'},
+  {ev: 'flood', at: [-1.5, 2.6, -1.5], text: 'LUNGS FLOODING', bad: true},
+  {ev: 'wall', at: [-0.04, 1.8, -0.2], text: 'NEW WALL'},
+  {ev: 'back', at: [-0.8, 2.2, 0], text: 'BACKFLOW', bad: true},
+  {ev: 'valves', at: [-1.0, 2.95, 0], text: 'ONE-WAY DOORS'},
+  {ev: 'flip', at: [0.95, 2.98, 0], text: 'DOOR FLIPS!', bad: true},
+  {ev: 'strings', at: [0.95, 2.3, -0.2], text: 'HEART STRINGS'},
+  {ev: 'starve', at: [1.45, 1.1, 0.05], text: 'MUSCLE STARVING', bad: true},
+  {ev: 'coronary', at: [0.9, 0.85, 0.05], text: 'CORONARY ARTERIES'},
+  {ev: 'desync', at: [0, 2.6, 0], text: 'OUT OF SYNC', bad: true},
+  {ev: 'node', at: [-1.0, 3.72, 0], text: 'PACEMAKER'},
+];
+
+const CalloutLayer: React.FC<{t: number; ev: Record<string, number>; cam: {pos: V3; look: V3}; sc: number}> = ({t, ev, cam, sc}) => {
+  return (
+    <>
+      {CALLOUTS.map((c) => {
+        const t0 = (ev[c.ev] ?? 1e9) + 0.25, a = t - t0;
+        if (a < 0 || a > 2.7) return null;
+        const pop = a < 0.35 ? back(a / 0.35) : 1;
+        const out = a > 2.35 ? 1 - (a - 2.35) / 0.35 : 1;
+        const [ax, ay] = projectPt(c.at, cam);
+        if (ax < -50 || ax > 1130 || ay < -50 || ay > 1970) return null;
+        const left = ax > 540;
+        const px = Math.min(1020, Math.max(60, ax + (left ? -170 : 170))), py = Math.max(250, Math.min(1250, ay - 120));
+        const col = c.bad ? '#C0392B' : '#1F7A4D';
+        return (
+          <div key={c.ev} style={{position: 'absolute', left: 0, top: 0, width: 1080 * sc, height: 1920 * sc, opacity: out, pointerEvents: 'none'}}>
+            <svg width={1080 * sc} height={1920 * sc} style={{position: 'absolute', left: 0, top: 0}}>
+              <line x1={px * sc} y1={py * sc} x2={(px + (ax - px) * pop) * sc} y2={(py + (ay - py) * pop) * sc} stroke="#FFF7E6" strokeWidth={5 * sc} strokeLinecap="round" />
+              <circle cx={ax * sc} cy={ay * sc} r={(12 + 10 * Math.sin(a * 8) * Math.sin(a * 8)) * sc * pop} fill="none" stroke={col} strokeWidth={5 * sc} />
+              <circle cx={ax * sc} cy={ay * sc} r={9 * sc * pop} fill="#FFF7E6" />
+            </svg>
+            <div style={{position: 'absolute', left: px * sc, top: py * sc, transform: `translate(-50%,-50%) scale(${pop})`, background: '#FFF7E6', color: '#3b2412', borderLeft: `${14 * sc}px solid ${col}`, borderRadius: 22 * sc, padding: `${14 * sc}px ${28 * sc}px`, fontFamily: FONTS['Inter'], fontWeight: 800, fontSize: 40 * sc, letterSpacing: 1.5 * sc, whiteSpace: 'nowrap', boxShadow: `0 ${8 * sc}px ${22 * sc}px rgba(60,30,10,0.4)`}}>{c.text}</div>
+          </div>
+        );
+      })}
+    </>
+  );
+};
+
+const Counter: React.FC<{t: number; t0: number; t1: number; target: number; unit: string; top: number; sc: number}> = ({t, t0, t1, target, unit, top, sc}) => {
+  if (t < t0 || t > t1) return null;
+  const a = t - t0, v = Math.round(ease(a / 1.5) * target), pop = a < 0.3 ? back(a / 0.3) : 1, out = t1 - t < 0.3 ? (t1 - t) / 0.3 : 1;
+  return (
+    <div style={{position: 'absolute', left: 0, right: 0, top: top * sc, textAlign: 'center', transform: `scale(${pop})`, opacity: out, fontFamily: FONTS['Inter'], color: '#FFF7E6', textShadow: '0 5px 14px rgba(50,20,5,0.8)'}}>
+      <div style={{fontWeight: 900, fontSize: 150 * sc, lineHeight: 1, letterSpacing: -3 * sc}}>{v.toLocaleString('en-US')}</div>
+      <div style={{fontWeight: 800, fontSize: 46 * sc, letterSpacing: 6 * sc, marginTop: 6 * sc}}>{unit}</div>
+    </div>
+  );
+};
+
+const FLASH = ['wall', 'valves', 'flip', 'strings', 'coronary', 'node', 'closer'];
+
 export const HeartCutaway: React.FC<HeartProps> = ({ev, caps, logo, cap_bottom = 262}) => {
   const frame = useCurrentFrame();
   const {fps, width, height} = useVideoConfig();
@@ -263,25 +387,25 @@ export const HeartCutaway: React.FC<HeartProps> = ({ev, caps, logo, cap_bottom =
   const E = (n: string) => ev[n] ?? 1e9;
   const cam = camAt(t, ev);
 
-  // ---- stage logic
   const single = t < E('wall') + 0.55;
-  const splitK = ease((t - E('wall')) / 0.9);                          // 0 -> 1 : one pump becomes two
   const singleVis = single ? 1 - smooth((t - E('wall')) / 0.55) : 0;
   const twoVis = t >= E('wall') ? grow(t, E('wall') + 0.15, 0.8) : 0;
-  const atriaVis = grow(t, E('valves'), 0.8);
   const flood = ease((t - E('flood')) / 3.2) * (1 - ease((t - E('two')) / 1.6) * 0.9) * M.lung_water;
   const pressure = t < E('two') ? 1 : 0.25;
   const desync = t >= E('desync') && t < E('node');
   const starve = ease((t - E('starve')) / 1.2) * (1 - ease((t - E('coronary') - 0.4) / 1.5));
   const vine = ease((t - E('coronary')) / 1.8);
-  const nodeOn = t >= E('node');
+  const nodeOn = t >= E('node') + 0.9;
   const strings = ease((t - E('strings')) / 1.0);
-  const valvesOn = grow(t, E('valves') + 0.35, 0.6);
   const flipOn = t >= E('flip') && t < E('strings') + 0.6;
-  const ordered = t >= E('node') || t < E('desync');
-  const tuned = t >= E('node') ? 1 : 0;
+  const ordered = t >= E('node') + 0.9 || t < E('desync');
 
-  // ---- heartbeat phases
+  const L = H.loads as {id: string; ev: string; lead: number; dur: number; h: number; stagger?: number}[];
+  const ld = (id: string) => L.find((x) => x.id === id)!;
+  const t0Of = (id: string, k = 0) => E(ld(id).ev) - ld(id).lead + k * (ld(id).stagger ?? 0);
+  const atriaT0 = t0Of('atria');
+  const valvesVisT = t0Of('valves') - 0.05;
+
   const phA = ordered ? 0 : 0.37, phV = ordered ? 0.2 : 0.71;
   const jit = desync ? Math.sin(t * 1.7) * 0.15 : 0;
   const pLV = squeeze(cyc(t, phV + jit)) * (1 - 0.45 * starve);
@@ -294,93 +418,99 @@ export const HeartCutaway: React.FC<HeartProps> = ({ev, caps, logo, cap_bottom =
   const cutRV = new THREE.Color('#EDB39B').lerp(new THREE.Color('#6B5766'), starve * 0.8).getStyle();
   const pipeColor = t < E('two') ? '#D8322B' : '#3F6FC4';
 
-  // ---- valve angles
-  const av = (pv: number) => {
-    const open = M.flap_open * (1 - pv);
-    const flip = flipOn ? M.flap_flip * pv * (1 - strings) : 0;
-    return open + flip;
-  };
+  const av = (pv: number) => M.flap_open * (1 - pv) + (flipOn ? M.flap_flip * pv * (1 - strings) : 0);
   const art = (pv: number) => M.flap_open * 1.3 * pv;
-  const aTri = av(pRV), aMit = av(pLV), aPul = art(pRV), aAor = art(pLV);
+  const aV: Record<string, number> = {tri: av(pRV), mit: av(pLV), pul: art(pRV), aor: art(pLV)};
 
-  // ---- blood cells
+  // blood cells + flow arrows
   const cells: React.ReactNode[] = [];
   const pathR = useMemo(() => curveOf([[-1.25, 3.5, -0.1], [-1.0, 2.95, 0], [-0.85, 2.0, -0.1], [-0.55, 2.4, 0], [-0.35, 2.62, 0], [-0.35, 3.3, 0.1], [-0.2, 3.95, 0.1], [0.3, 4.15, 0.05]]), []);
   const pathL = useMemo(() => curveOf([[1.3, 3.5, -0.1], [0.95, 2.98, 0], [0.95, 2.0, -0.1], [0.65, 2.55, 0], [0.45, 2.84, 0], [0.4, 3.7, -0.1], [0.15, 4.5, -0.15], [-0.35, 4.75, -0.2], [-0.6, 4.2, -0.25]]), []);
   const pathS = useMemo(() => curveOf([[0.0, 1.0, 0.05], [0.0, 2.0, 0.05], [0.1, 2.85, 0.0], [0.4, 3.7, -0.1], [0.15, 4.5, -0.15], [-0.35, 4.75, -0.2], [-0.6, 4.2, -0.25]]), []);
   const sl = t >= E('back') && t < E('valves') + 0.4;
-  const u0 = t >= E('valves') ? 0 : 0.28;
-  const cellMode: 'fwd' | 'slosh' = sl ? 'slosh' : 'fwd';
-  const showCells = t > 0.5;
-  if (showCells) {
-    for (let i = 0; i < 12; i++) {
-      if (single) {
-        const u = flowU(i, 12, t, 0.22, 0, 'fwd');
-        const p = pathS.getPoint(Math.min(0.999, u));
-        cells.push(<mesh key={`s${i}`} position={[p.x, p.y, p.z]} scale={[0.1, 0.1, 0.05]} rotation={[0.3, 0, 0]}><sphereGeometry args={[1, 10, 8]} /><meshStandardMaterial color="#E33A2C" emissive="#8c1d14" emissiveIntensity={0.5} roughness={0.4} /></mesh>);
-      } else {
-        const ur = flowU(i, 12, t, 0.2, u0, cellMode), ul = flowU(i + 3, 12, t, 0.2, u0, cellMode);
-        const a = pathR.getPoint(Math.min(0.999, ur)), b = pathL.getPoint(Math.min(0.999, ul));
-        cells.push(<mesh key={`r${i}`} position={[a.x, a.y, a.z]} scale={[0.1, 0.1, 0.05]} rotation={[0.3, 0, 0]}><sphereGeometry args={[1, 10, 8]} /><meshStandardMaterial color="#4B72D8" emissive="#1a2f74" emissiveIntensity={0.5} roughness={0.4} /></mesh>);
-        cells.push(<mesh key={`l${i}`} position={[b.x, b.y, b.z]} scale={[0.1, 0.1, 0.05]} rotation={[0.3, 0, 0]}><sphereGeometry args={[1, 10, 8]} /><meshStandardMaterial color="#E33A2C" emissive="#8c1d14" emissiveIntensity={0.5} roughness={0.4} /></mesh>);
-      }
+  const u0 = t >= atriaT0 + 1.0 ? 0 : 0.28;
+  const mode: 'fwd' | 'slosh' = sl ? 'slosh' : 'fwd';
+  const cellMesh = (key: string, p: THREE.Vector3, col: string, em: string) => <mesh key={key} position={[p.x, p.y, p.z]} scale={[0.11, 0.11, 0.06]} rotation={[0.3, 0, 0]}><sphereGeometry args={[1, 10, 8]} /><meshStandardMaterial color={col} emissive={em} emissiveIntensity={0.5} roughness={0.4} /></mesh>;
+  for (let i = 0; i < 16; i++) {
+    if (single) cells.push(cellMesh(`s${i}`, pathS.getPoint(Math.min(0.999, flowU(i, 16, t, 0.22, 0, 'fwd'))), '#E33A2C', '#8c1d14'));
+    else {
+      cells.push(cellMesh(`r${i}`, pathR.getPoint(Math.min(0.999, flowU(i, 16, t, 0.2, u0, mode))), '#4B72D8', '#1a2f74'));
+      cells.push(cellMesh(`l${i}`, pathL.getPoint(Math.min(0.999, flowU(i + 3, 16, t, 0.2, u0, mode))), '#E33A2C', '#8c1d14'));
     }
   }
+  const arrows: React.ReactNode[] = [];
+  if (!single && !sl) {
+    [[pathR, '#9CC3FF'], [pathL, '#FFB3A8']].forEach(([pth, col], pi) => {
+      for (let i = 0; i < 3; i++) {
+        const u = 0.62 + (((t * 0.25 + i / 3) % 1) * 0.36);
+        const p = (pth as THREE.CatmullRomCurve3).getPoint(u), tg = (pth as THREE.CatmullRomCurve3).getTangent(u);
+        const q = new THREE.Quaternion().setFromUnitVectors(new THREE.Vector3(0, 1, 0), tg);
+        arrows.push(<mesh key={`ar${pi}${i}`} position={[p.x, p.y, p.z + 0.2]} quaternion={q}><coneGeometry args={[0.11, 0.3, 8]} /><meshBasicMaterial color={col as string} /></mesh>);
+      }
+    });
+  }
 
-  // ---- electric spark (pacemaker)
   const nodePath = useMemo(() => curveOf(H.node.path), []);
-  const sparkU = nodeOn ? ((t - E('node')) * 0.9) % 1.4 : 0;
+  const nodeT = E('node') + 0.9;
+  const sparkU = nodeOn ? ((t - nodeT) * 0.9) % 1.4 : 0;
   const sparkP = nodePath.getPoint(Math.min(1, sparkU / 1.0));
   const nodeGlow = nodeOn ? 0.7 + 0.5 * pRA : 0;
-
-  const camLight = new THREE.Vector3(...cam.pos);
   const sg = H.plinth.size;
   const layers: [number, number, string, number][] = [[0, 0.25, '#C9A163', 0], [-0.25, 0.35, '#A0732F', -0.12], [-0.6, 0.3, '#875E42', 0.1], [-0.9, 0.3, '#5A3D23', -0.06]];
+  const strata: [number, number, string][] = [[9, 1.4, '#E8C58E'], [7.7, 1.2, '#D9A768'], [6.6, 1.0, '#C8915A'], [5.6, 1.2, '#E2BB82'], [4.4, 1.2, '#B98350'], [3.2, 1.2, '#D6A468'], [2.0, 1.2, '#C18A55'], [0.8, 1.2, '#E0B27A'], [-0.5, 1.4, '#A87648']];
+  const S = M.septum;
+  const sepT0 = t0Of('septum');
+  const wave = [E('wall') + 0.4 + ld('septum').dur, valvesVisT + 1.4, nodeT].some((x) => t > x && t < x + 2.2) ? 1 : 0;
+  const flashOf = FLASH.map((k) => (t - (E(k) - 0.08)) / 0.7).find((a) => a >= 0 && a <= 1);
 
   return (
-    <AbsoluteFill style={{background: 'radial-gradient(ellipse at 50% 30%, #F7E4C6 0%, #EBBE8F 55%, #C98C5B 100%)'}}>
-      <ThreeCanvas width={width} height={height} camera={{fov: H.camera.fov, position: cam.pos, near: 0.1, far: 60}} style={{position: 'absolute', inset: 0}}>
+    <AbsoluteFill style={{background: 'linear-gradient(180deg, #8FC1E8 0%, #F2D9B0 38%, #E2B07D 100%)'}}>
+      <ThreeCanvas width={width} height={height} shadows camera={{fov: H.camera.fov, position: cam.pos, near: 0.1, far: 80}} style={{position: 'absolute', inset: 0}}>
         <Rig pos={cam.pos} look={cam.look} />
-        <fog attach="fog" args={['#E7B98C', 22, 44]} />
-        <ambientLight intensity={0.75} />
-        <directionalLight position={[5, 9, 7]} intensity={2.3} color="#FFE3BC" />
+        <fog attach="fog" args={['#E5BC8E', 26, 52]} />
+        <ambientLight intensity={0.7} />
+        <directionalLight position={[6, 10, 7]} intensity={2.4} color="#FFE3BC" castShadow shadow-mapSize-width={2048} shadow-mapSize-height={2048} shadow-camera-left={-7} shadow-camera-right={7} shadow-camera-top={8} shadow-camera-bottom={-3} shadow-camera-near={1} shadow-camera-far={30} shadow-bias={-0.0006} />
         <directionalLight position={[-6, 3, 4]} intensity={0.8} color="#BFD3FF" />
-        <pointLight position={[camLight.x * 0.3, 2.5, 6]} intensity={0.9} color="#fff0dd" distance={16} />
-        {nodeOn ? <pointLight position={H.node.sa as V3} intensity={2.2 * nodeGlow} distance={4} color="#FFD84A" /> : null}
+        <pointLight position={[0, 2.5, 6]} intensity={0.9} color="#fff0dd" distance={16} />
+        {nodeOn ? <pointLight position={H.node.sa as V3} intensity={2.4 * nodeGlow} distance={4} color="#FFD84A" /> : null}
 
-        {/* layered-earth block (cutaway of the ground) */}
+        {/* sandstone strata backdrop and ground block */}
+        {strata.map(([y, h, col], i) => <mesh key={`st${i}`} position={[0, y, -6.5]} receiveShadow><boxGeometry args={[34, h, 1]} /><meshStandardMaterial color={col} roughness={0.95} /></mesh>)}
         {layers.map(([y, h, col, dx], i) => (
-          <mesh key={i} position={[dx, y - h / 2, 0]}>
+          <mesh key={i} position={[dx, y - h / 2, 0]} receiveShadow castShadow>
             <boxGeometry args={[sg[0] - Math.abs(dx) * 0.5, h, sg[2]]} />
             <meshStandardMaterial color={col} roughness={0.95} />
           </mesh>
         ))}
-        {/* pedestals: top = lowest point of the chamber they carry (contact) */}
+        <Crane t={t} />
         {(H.pedestals as {id: string; x: number; z: number; w: number; d: number; supports: ChKey}[]).map((p) => {
           const vis = Math.min(1, p.supports === 'single' ? singleVis : twoVis);
           if (vis <= 0.001) return null;
           const top = bottomOf(p.supports);
-          return <mesh key={p.id} position={[p.x, (top * vis) / 2, p.z]} scale={[1, vis, 1]}><boxGeometry args={[p.w, top, p.d]} /><meshStandardMaterial color="#B9A184" roughness={0.9} /></mesh>;
+          return <mesh key={p.id} position={[p.x, (top * vis) / 2, p.z]} scale={[1, vis, 1]} castShadow receiveShadow><boxGeometry args={[p.w, top, p.d]} /><meshStandardMaterial color="#B9A184" roughness={0.9} /></mesh>;
         })}
 
-        {/* the pump(s) */}
         <Chamber k="single" vis={singleVis} pulse={pSingle} cut="#EDB39B" />
         <Chamber k="rv" vis={twoVis} pulse={pRV} cut={cutRV} inner="#C95A66" outer="#8F2A38" />
         <Chamber k="lv" vis={twoVis} pulse={pLV} cut={cutLV} />
-        <Chamber k="ra" vis={atriaVis} pulse={pRA} cut="#EDB39B" inner="#C95A66" outer="#8F2A38" />
-        <Chamber k="la" vis={atriaVis} pulse={pLA} cut="#EDB39B" />
-        {/* septum: the wall that rises in the middle */}
-        {t >= E('wall') ? (() => {
-          const S = M.septum, k = ease((t - E('wall')) / 0.9), h = (S.y1 - S.y0) * k;
-          return <mesh position={[S.x, S.y0 + h / 2, (S.z0 + S.z1) / 2]}><boxGeometry args={[S.w, Math.max(0.001, h), S.z1 - S.z0]} /><meshStandardMaterial color="#EDB39B" roughness={0.7} /></mesh>;
-        })() : null}
-        {/* valves */}
-        {Object.keys(V).map((v) => <Valve key={v} v={v} vis={v === 'tri' || v === 'mit' ? Math.min(1, valvesOn) : Math.min(1, valvesOn)} a={v === 'tri' ? aTri : v === 'mit' ? aMit : v === 'pul' ? aPul : aAor} />)}
-        {/* strings from flap tips to the muscle posts (tip moves with the flap: end points are the posts, so they always touch) */}
+        {/* atria are lowered onto the ventricles by the crane */}
+        <Drop t={t} t0={atriaT0} dur={ld('atria').dur} h={ld('atria').h} anchor={[0, 4.3, 0.3]} foot={[0, 2.9, 0.4]} w={1.3}>
+          <Chamber k="ra" vis={1} pulse={pRA} cut="#EDB39B" inner="#C95A66" outer="#8F2A38" />
+          <Chamber k="la" vis={1} pulse={pLA} cut="#EDB39B" />
+        </Drop>
+        {/* the new wall is lowered into place */}
+        <Drop t={t} t0={sepT0} dur={ld('septum').dur} h={ld('septum').h} anchor={[S.x, S.y1 + 0.3, 0.1]} foot={[S.x, S.y0, 0.1]} w={0.7}>
+          <mesh position={[S.x, (S.y0 + S.y1) / 2, (S.z0 + S.z1) / 2]} castShadow><boxGeometry args={[S.w, S.y1 - S.y0, S.z1 - S.z0]} /><meshStandardMaterial color="#EDB39B" roughness={0.7} /></mesh>
+        </Drop>
+        {/* four doors, each on its own cable */}
+        {Object.keys(V).map((v, k) => (
+          <Drop key={v} t={t} t0={t0Of('valves', k)} dur={ld('valves').dur} h={ld('valves').h} anchor={[V[v].c[0], V[v].c[1] + 0.5, V[v].c[2]]} foot={[V[v].c[0], V[v].c[1], V[v].c[2]]} w={0.4}>
+            <Valve v={v} vis={1} a={aV[v]} />
+          </Drop>
+        ))}
         {(H.posts as {id: string; valve: string; flap: number; tip: V3}[]).map((p) => {
           if (strings <= 0.001) return null;
-          const a = p.valve === 'tri' ? aTri : aMit;
-          const from = flapTip(p.valve, p.flap, a);
+          const from = flapTip(p.valve, p.flap, aV[p.valve]);
           const to: V3 = [from[0] + (p.tip[0] - from[0]) * strings, from[1] + (p.tip[1] - from[1]) * strings, from[2] + (p.tip[2] - from[2]) * strings];
           return (
             <group key={p.id}>
@@ -390,27 +520,20 @@ export const HeartCutaway: React.FC<HeartProps> = ({ev, caps, logo, cap_bottom =
             </group>
           );
         })}
-        {/* vessels */}
-        {(() => {
-          const aortaVis = 1;
-          return (
-            <>
-              <mesh geometry={tube('aorta', H.vessels.aorta, 0.2)} scale={[aortaVis, aortaVis, aortaVis]}><meshStandardMaterial color="#D8322B" roughness={0.45} /></mesh>
-              <mesh geometry={tube('pa', H.vessels.pa, 0.17)}><meshStandardMaterial color={pipeColor} roughness={0.45} /></mesh>
-              {H.lung_pipes.map((lp, i) => <mesh key={i} geometry={tube(`lp${i}`, lp, 0.1)}><meshStandardMaterial color={pipeColor} roughness={0.45} /></mesh>)}
-              {atriaVis > 0.2 ? <mesh geometry={tube('svc', H.vessels.svc, 0.17)}><meshStandardMaterial color="#3F6FC4" roughness={0.45} /></mesh> : null}
-            </>
-          );
-        })()}
-        {/* coronary vines on the muscle */}
+        <mesh geometry={tube('aorta', H.vessels.aorta, 0.2)} castShadow><meshStandardMaterial color="#D8322B" roughness={0.45} /></mesh>
+        <mesh geometry={tube('pa', H.vessels.pa, 0.17)} castShadow><meshStandardMaterial color={pipeColor} roughness={0.45} /></mesh>
+        {H.lung_pipes.map((lp, i) => <mesh key={i} geometry={tube(`lp${i}`, lp, 0.1)}><meshStandardMaterial color={pipeColor} roughness={0.45} /></mesh>)}
+        {t > atriaT0 + 0.6 ? <mesh geometry={tube('svc', H.vessels.svc, 0.17)}><meshStandardMaterial color="#3F6FC4" roughness={0.45} /></mesh> : null}
         {vine > 0.02 ? Object.entries(VINES).map(([k, pts]) => {
           const g = partialTube(k, pts, 0.05, vine);
           return g ? <mesh key={k} geometry={g}><meshStandardMaterial color="#E8453C" roughness={0.4} emissive="#7a1510" emissiveIntensity={0.35} /></mesh> : null;
         }) : null}
-        {/* pacemaker: node + travelling spark */}
+        {/* pacemaker: lowered by crane, then it fires */}
+        <Drop t={t} t0={t0Of('node')} dur={ld('node').dur} h={ld('node').h} anchor={[H.node.sa[0], H.node.sa[1] + 0.4, H.node.sa[2]]} foot={H.node.sa as V3} w={0.3}>
+          <mesh position={H.node.sa as V3} scale={[1 + 0.5 * pRA * (nodeOn ? 1 : 0), 1 + 0.5 * pRA * (nodeOn ? 1 : 0), 1 + 0.5 * pRA * (nodeOn ? 1 : 0)]}><sphereGeometry args={[0.11, 16, 12]} /><meshStandardMaterial color="#FFE066" emissive="#FFC400" emissiveIntensity={nodeOn ? 2.4 : 1.0} /></mesh>
+        </Drop>
         {nodeOn ? (
           <>
-            <mesh position={H.node.sa as V3} scale={[1 + 0.5 * pRA, 1 + 0.5 * pRA, 1 + 0.5 * pRA]}><sphereGeometry args={[0.11, 16, 12]} /><meshStandardMaterial color="#FFE066" emissive="#FFC400" emissiveIntensity={2.4} /></mesh>
             {(() => {
               const g = partialTube('nodeline', H.node.path, 0.03, Math.min(1, sparkU / 1.0));
               return g ? <mesh geometry={g}><meshStandardMaterial color="#FFE066" emissive="#FFC400" emissiveIntensity={1.8} /></mesh> : null;
@@ -418,15 +541,23 @@ export const HeartCutaway: React.FC<HeartProps> = ({ev, caps, logo, cap_bottom =
             {sparkU < 1.1 ? <mesh position={[sparkP.x, sparkP.y, sparkP.z]}><sphereGeometry args={[0.14, 14, 12]} /><meshStandardMaterial color="#FFF3B0" emissive="#FFD84A" emissiveIntensity={3} /></mesh> : null}
           </>
         ) : null}
-        {/* lungs behind the heart */}
         <Lung id="lung_l" water={flood} swell={lungSwell} t={t} />
         <Lung id="lung_r" water={flood} swell={lungSwell} t={t} />
         {cells}
-        {/* tiny engineers (scale) */}
-        {H.people.map((p) => <Person key={p.id} p={p} t={t} />)}
+        {arrows}
+        {Array.from({length: 26}).map((_, i) => <mesh key={`m${i}`} position={[(random(`mx${i}`) - 0.5) * 9 + Math.sin(t * 0.3 + i) * 0.4, 0.5 + ((random(`my${i}`) * 7 + t * 0.25) % 7), 1.5 + random(`mz${i}`) * 2]} scale={[0.035, 0.035, 0.035]}><sphereGeometry args={[1, 6, 6]} /><meshBasicMaterial color="#FFF3D6" transparent opacity={0.5} /></mesh>)}
+        {H.people.map((p) => <Person key={p.id} p={p} t={t} wave={(p.id === 'e3' || p.id === 'e4') && wave ? 1 : 0} />)}
       </ThreeCanvas>
+
+      {/* flash transition between fixes */}
+      {flashOf !== undefined ? <AbsoluteFill style={{background: `linear-gradient(105deg, rgba(255,240,200,0) ${flashOf * 160 - 60}%, rgba(255,243,210,0.5) ${flashOf * 160 - 40}%, rgba(255,240,200,0) ${flashOf * 160 - 15}%)`}} /> : null}
+      <CalloutLayer t={t} ev={ev} cam={cam} sc={sc} />
+      <Counter t={t} t0={E('count')} t1={E('count') + 3.0} target={100000} unit="BEATS EVERY DAY" top={150} sc={sc} />
+      <Counter t={t} t0={E('count') + 3.0} t1={E('life') - 0.1} target={7500} unit="LITRES PUMPED A DAY" top={150} sc={sc} />
+      <Counter t={t} t0={E('life')} t1={E('closer') + 0.5} target={2500000000} unit="BEATS IN A LIFETIME" top={150} sc={sc} />
+      <div style={{position: 'absolute', left: 0, right: 0, bottom: 0, height: 560 * sc, background: 'linear-gradient(180deg, rgba(40,20,5,0) 0%, rgba(40,20,5,0.55) 100%)'}} />
       <Captions caps={caps} t={t} sc={sc} bottom={cap_bottom} />
-      <div style={{position: 'absolute', right: 40 * sc, top: 64 * sc, fontFamily: FONTS['Inter'], fontWeight: 700, fontSize: 30 * sc, letterSpacing: 4 * sc, color: 'rgba(255,244,226,0.82)', textShadow: '0 2px 4px rgba(60,30,10,0.45)'}}>INTEGRITY HOSPITAL</div>
+      <div style={{position: 'absolute', right: 40 * sc, top: 190 * sc, fontFamily: FONTS['Montserrat'] ?? FONTS['Inter'], fontWeight: 800, fontSize: 34 * sc, letterSpacing: 2 * sc, color: 'rgba(255,244,226,0.85)', textShadow: '0 2px 4px rgba(60,30,10,0.55)'}}>INTEGRITY HOSPITAL</div>
       {logo && t >= logo.t0 ? <LogoEnd t={t} logo={logo} fps={fps} /> : null}
     </AbsoluteFill>
   );
