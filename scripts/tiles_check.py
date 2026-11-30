@@ -12,7 +12,7 @@ TSX = ROOT / "remotion" / "src" / "components" / "Saas30.tsx"
 LOGOS = ROOT / "remotion" / "public" / "assets" / "logos"
 W, H = 1080, 1920
 MARGIN = 0.03
-FONT = "/usr/share/fonts/opentype/inter/Inter-Bold.otf"   # real Inter Bold (weights 600-800 are within about 3 % of it)
+FONT = str(ROOT / "config" / "fonts" / "Inter-Bold.otf")   # real Inter Bold (weights 600-800 are within about 3 % of it)
 INTER_K = 1.03
 
 
