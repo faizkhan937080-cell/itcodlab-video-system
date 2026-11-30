@@ -1,0 +1,146 @@
+{
+ "title": "Integrity heart cutaway (mildly.elsewhere style)",
+ "fps": 30,
+ "orientation": "portrait",
+ "width": 1080,
+ "height": 1920,
+ "scenes": [
+  {
+   "id": "s1",
+   "duration_s": 66.0,
+   "template": "cutaway",
+   "props": {
+    "ev": {
+     "start": 0.0,
+     "flood": 3.556,
+     "wall": 9.07,
+     "two": 12.228,
+     "back": 17.44,
+     "valves": 20.601,
+     "flip": 23.36,
+     "strings": 26.515,
+     "starve": 29.62,
+     "coronary": 34.182,
+     "desync": 37.29,
+     "node": 40.445,
+     "count": 43.9,
+     "life": 50.52,
+     "closer": 53.98,
+     "follow": 59.19,
+     "end": 59.19
+    },
+    "caps": [
+     {
+      "t0": 0.0,
+      "t1": 3.686,
+      "text": "If you build one pump for your whole body,"
+     },
+     {
+      "t0": 3.656,
+      "t1": 6.44,
+      "text": "your lungs flood with water."
+     },
+     {
+      "t0": 6.41,
+      "t1": 9.2,
+      "text": "Lung walls are paper thin."
+     },
+     {
+      "t0": 9.17,
+      "t1": 12.358,
+      "text": "So you raise a wall down the middle."
+     },
+     {
+      "t0": 12.328,
+      "t1": 17.57,
+      "text": "Gentle pump for lungs, strong pump for body."
+     },
+     {
+      "t0": 17.54,
+      "t1": 20.731,
+      "text": "But when the pump relaxes, blood runs backward."
+     },
+     {
+      "t0": 20.701,
+      "t1": 23.49,
+      "text": "So you add four one-way doors."
+     },
+     {
+      "t0": 23.46,
+      "t1": 26.645,
+      "text": "Under pressure, the doors flip inside out."
+     },
+     {
+      "t0": 26.615,
+      "t1": 29.75,
+      "text": "So you tie them down with strings."
+     },
+     {
+      "t0": 29.72,
+      "t1": 34.312,
+      "text": "The thick muscle can't feed from inside."
+     },
+     {
+      "t0": 34.282,
+      "t1": 37.42,
+      "text": "So you wrap pipes around the outside."
+     },
+     {
+      "t0": 37.39,
+      "t1": 40.575,
+      "text": "Rooms squeeze out of order? Nothing moves."
+     },
+     {
+      "t0": 40.545,
+      "t1": 44.03,
+      "text": "So you add a tiny electric switch."
+     },
+     {
+      "t0": 44.0,
+      "t1": 47.541,
+      "text": "It beats 100,000 times a day,"
+     },
+     {
+      "t0": 47.511,
+      "t1": 50.65,
+      "text": "pushing 7,500 litres of blood."
+     },
+     {
+      "t0": 50.62,
+      "t1": 54.11,
+      "text": "A lifetime: 2.5 billion beats. Non-stop."
+     },
+     {
+      "t0": 54.08,
+      "t1": 56.916,
+      "text": "That's why the heart is four rooms, four doors,"
+     },
+     {
+      "t0": 56.886,
+      "t1": 59.32,
+      "text": "and its own wiring."
+     },
+     {
+      "t0": 59.29,
+      "t1": 63.25,
+      "text": "Follow Integrity Hospital for more like this."
+     }
+    ],
+    "end_s": 66.0,
+    "logo": {
+     "src": "brand/integrity-logo.jpg",
+     "t0": 63.4
+    },
+    "cap_bottom": 262
+   },
+   "transition_in": {
+    "type": "cut"
+   }
+  }
+ ],
+ "captions": [],
+ "audio": [],
+ "audio_target_lufs": -14,
+ "vignette": 0.0,
+ "grain": false
+}
