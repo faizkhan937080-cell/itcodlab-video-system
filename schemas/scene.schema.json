@@ -73,7 +73,7 @@
           "duration_s": {
             "type": "number",
             "exclusiveMinimum": 0,
-            "maximum": 60
+            "maximum": 120
           },
           "template": {
             "enum": [
