@@ -1,0 +1,961 @@
+{
+ "title": "Medical AI ranked - glass bars (Integrity Hospital)",
+ "fps": 30,
+ "orientation": "portrait",
+ "width": 1080,
+ "height": 1920,
+ "scenes": [
+  {
+   "id": "s1",
+   "duration_s": 54.24,
+   "template": "rankbars",
+   "props": {
+    "ev": {
+     "hook": 0.0,
+     "hook2": 2.045,
+     "ghosts": 7.666,
+     "n3": 12.762,
+     "n2": 20.738,
+     "n1": 28.866,
+     "wrap": 39.728,
+     "follow": 47.57,
+     "end": 51.64
+    },
+    "end_s": 54.24,
+    "logo": {
+     "src": "brand/integrity-logo.jpg",
+     "t0": 51.64
+    }
+   },
+   "transition_in": {
+    "type": "cut"
+   }
+  }
+ ],
+ "captions": [
+  {
+   "text": "Is AI reading your stroke scan?",
+   "start_s": 0.2,
+   "end_s": 2.045,
+   "words": [
+    {
+     "text": "Is",
+     "start_s": 0.2,
+     "end_s": 0.373
+    },
+    {
+     "text": "AI",
+     "start_s": 0.373,
+     "end_s": 0.546
+    },
+    {
+     "text": "reading",
+     "start_s": 0.546,
+     "end_s": 1.007
+    },
+    {
+     "text": "your",
+     "start_s": 1.007,
+     "end_s": 1.295
+    },
+    {
+     "text": "stroke",
+     "start_s": 1.295,
+     "end_s": 1.699
+    },
+    {
+     "text": "scan?",
+     "start_s": 1.699,
+     "end_s": 2.045
+    }
+   ]
+  },
+  {
+   "text": "Seventy-six percent of all FDA-cleared medical AI does just one job reading scans.",
+   "start_s": 2.165,
+   "end_s": 7.666,
+   "words": [
+    {
+     "text": "Seventy-six",
+     "start_s": 2.165,
+     "end_s": 2.96
+    },
+    {
+     "text": "percent",
+     "start_s": 2.96,
+     "end_s": 3.491
+    },
+    {
+     "text": "of",
+     "start_s": 3.491,
+     "end_s": 3.689
+    },
+    {
+     "text": "all",
+     "start_s": 3.689,
+     "end_s": 3.954
+    },
+    {
+     "text": "FDA-cleared",
+     "start_s": 3.954,
+     "end_s": 4.75
+    },
+    {
+     "text": "medical",
+     "start_s": 4.75,
+     "end_s": 5.28
+    },
+    {
+     "text": "AI",
+     "start_s": 5.28,
+     "end_s": 5.479
+    },
+    {
+     "text": "does",
+     "start_s": 5.479,
+     "end_s": 5.81
+    },
+    {
+     "text": "just",
+     "start_s": 5.81,
+     "end_s": 6.142
+    },
+    {
+     "text": "one",
+     "start_s": 6.142,
+     "end_s": 6.407
+    },
+    {
+     "text": "job",
+     "start_s": 6.407,
+     "end_s": 6.672
+    },
+    {
+     "text": "reading",
+     "start_s": 6.672,
+     "end_s": 7.202
+    },
+    {
+     "text": "scans.",
+     "start_s": 7.202,
+     "end_s": 7.666
+    }
+   ]
+  },
+  {
+   "text": "Here are the top three places hospitals already use AI ranked by approved tools.",
+   "start_s": 7.786,
+   "end_s": 12.762,
+   "words": [
+    {
+     "text": "Here",
+     "start_s": 7.786,
+     "end_s": 8.093
+    },
+    {
+     "text": "are",
+     "start_s": 8.093,
+     "end_s": 8.339
+    },
+    {
+     "text": "the",
+     "start_s": 8.339,
+     "end_s": 8.585
+    },
+    {
+     "text": "top",
+     "start_s": 8.585,
+     "end_s": 8.83
+    },
+    {
+     "text": "three",
+     "start_s": 8.83,
+     "end_s": 9.199
+    },
+    {
+     "text": "places",
+     "start_s": 9.199,
+     "end_s": 9.629
+    },
+    {
+     "text": "hospitals",
+     "start_s": 9.629,
+     "end_s": 10.243
+    },
+    {
+     "text": "already",
+     "start_s": 10.243,
+     "end_s": 10.735
+    },
+    {
+     "text": "use",
+     "start_s": 10.735,
+     "end_s": 10.98
+    },
+    {
+     "text": "AI",
+     "start_s": 10.98,
+     "end_s": 11.165
+    },
+    {
+     "text": "ranked",
+     "start_s": 11.165,
+     "end_s": 11.595
+    },
+    {
+     "text": "by",
+     "start_s": 11.595,
+     "end_s": 11.779
+    },
+    {
+     "text": "approved",
+     "start_s": 11.779,
+     "end_s": 12.332
+    },
+    {
+     "text": "tools.",
+     "start_s": 12.332,
+     "end_s": 12.762
+    }
+   ]
+  },
+  {
+   "text": "Number three neurology about four percent with AI that flags a possible stroke on a brain scan so the team can act faster.",
+   "start_s": 12.882,
+   "end_s": 20.738,
+   "words": [
+    {
+     "text": "Number",
+     "start_s": 12.882,
+     "end_s": 13.329
+    },
+    {
+     "text": "three",
+     "start_s": 13.329,
+     "end_s": 13.712
+    },
+    {
+     "text": "neurology",
+     "start_s": 13.712,
+     "end_s": 14.351
+    },
+    {
+     "text": "about",
+     "start_s": 14.351,
+     "end_s": 14.734
+    },
+    {
+     "text": "four",
+     "start_s": 14.734,
+     "end_s": 15.054
+    },
+    {
+     "text": "percent",
+     "start_s": 15.054,
+     "end_s": 15.565
+    },
+    {
+     "text": "with",
+     "start_s": 15.565,
+     "end_s": 15.884
+    },
+    {
+     "text": "AI",
+     "start_s": 15.884,
+     "end_s": 16.075
+    },
+    {
+     "text": "that",
+     "start_s": 16.075,
+     "end_s": 16.395
+    },
+    {
+     "text": "flags",
+     "start_s": 16.395,
+     "end_s": 16.778
+    },
+    {
+     "text": "a",
+     "start_s": 16.778,
+     "end_s": 16.906
+    },
+    {
+     "text": "possible",
+     "start_s": 16.906,
+     "end_s": 17.481
+    },
+    {
+     "text": "stroke",
+     "start_s": 17.481,
+     "end_s": 17.928
+    },
+    {
+     "text": "on",
+     "start_s": 17.928,
+     "end_s": 18.119
+    },
+    {
+     "text": "a",
+     "start_s": 18.119,
+     "end_s": 18.247
+    },
+    {
+     "text": "brain",
+     "start_s": 18.247,
+     "end_s": 18.63
+    },
+    {
+     "text": "scan",
+     "start_s": 18.63,
+     "end_s": 18.95
+    },
+    {
+     "text": "so",
+     "start_s": 18.95,
+     "end_s": 19.141
+    },
+    {
+     "text": "the",
+     "start_s": 19.141,
+     "end_s": 19.397
+    },
+    {
+     "text": "team",
+     "start_s": 19.397,
+     "end_s": 19.716
+    },
+    {
+     "text": "can",
+     "start_s": 19.716,
+     "end_s": 19.972
+    },
+    {
+     "text": "act",
+     "start_s": 19.972,
+     "end_s": 20.227
+    },
+    {
+     "text": "faster.",
+     "start_s": 20.227,
+     "end_s": 20.738
+    }
+   ]
+  },
+  {
+   "text": "Number two cardiology about ten percent with AI that spots irregular rhythms like atrial fibrillation a major risk factor for stroke.",
+   "start_s": 20.858,
+   "end_s": 28.866,
+   "words": [
+    {
+     "text": "Number",
+     "start_s": 20.858,
+     "end_s": 21.276
+    },
+    {
+     "text": "two",
+     "start_s": 21.276,
+     "end_s": 21.515
+    },
+    {
+     "text": "cardiology",
+     "start_s": 21.515,
+     "end_s": 22.173
+    },
+    {
+     "text": "about",
+     "start_s": 22.173,
+     "end_s": 22.531
+    },
+    {
+     "text": "ten",
+     "start_s": 22.531,
+     "end_s": 22.77
+    },
+    {
+     "text": "percent",
+     "start_s": 22.77,
+     "end_s": 23.248
+    },
+    {
+     "text": "with",
+     "start_s": 23.248,
+     "end_s": 23.547
+    },
+    {
+     "text": "AI",
+     "start_s": 23.547,
+     "end_s": 23.727
+    },
+    {
+     "text": "that",
+     "start_s": 23.727,
+     "end_s": 24.025
+    },
+    {
+     "text": "spots",
+     "start_s": 24.025,
+     "end_s": 24.384
+    },
+    {
+     "text": "irregular",
+     "start_s": 24.384,
+     "end_s": 24.982
+    },
+    {
+     "text": "rhythms",
+     "start_s": 24.982,
+     "end_s": 25.46
+    },
+    {
+     "text": "like",
+     "start_s": 25.46,
+     "end_s": 25.758
+    },
+    {
+     "text": "atrial",
+     "start_s": 25.758,
+     "end_s": 26.177
+    },
+    {
+     "text": "fibrillation",
+     "start_s": 26.177,
+     "end_s": 26.954
+    },
+    {
+     "text": "a",
+     "start_s": 26.954,
+     "end_s": 27.073
+    },
+    {
+     "text": "major",
+     "start_s": 27.073,
+     "end_s": 27.432
+    },
+    {
+     "text": "risk",
+     "start_s": 27.432,
+     "end_s": 27.731
+    },
+    {
+     "text": "factor",
+     "start_s": 27.731,
+     "end_s": 28.149
+    },
+    {
+     "text": "for",
+     "start_s": 28.149,
+     "end_s": 28.388
+    },
+    {
+     "text": "stroke.",
+     "start_s": 28.388,
+     "end_s": 28.866
+    }
+   ]
+  },
+  {
+   "text": "Number one radiology about seventy-six percent with AI that checks X-rays CT and MRI scans for lung nodules that could be cancer fractures and bleeds.",
+   "start_s": 28.986,
+   "end_s": 39.728,
+   "words": [
+    {
+     "text": "Number",
+     "start_s": 28.986,
+     "end_s": 29.484
+    },
+    {
+     "text": "one",
+     "start_s": 29.484,
+     "end_s": 29.769
+    },
+    {
+     "text": "radiology",
+     "start_s": 29.769,
+     "end_s": 30.48
+    },
+    {
+     "text": "about",
+     "start_s": 30.48,
+     "end_s": 30.907
+    },
+    {
+     "text": "seventy-six",
+     "start_s": 30.907,
+     "end_s": 31.76
+    },
+    {
+     "text": "percent",
+     "start_s": 31.76,
+     "end_s": 32.33
+    },
+    {
+     "text": "with",
+     "start_s": 32.33,
+     "end_s": 32.685
+    },
+    {
+     "text": "AI",
+     "start_s": 32.685,
+     "end_s": 32.899
+    },
+    {
+     "text": "that",
+     "start_s": 32.899,
+     "end_s": 33.254
+    },
+    {
+     "text": "checks",
+     "start_s": 33.254,
+     "end_s": 33.752
+    },
+    {
+     "text": "X-rays",
+     "start_s": 33.752,
+     "end_s": 34.25
+    },
+    {
+     "text": "CT",
+     "start_s": 34.25,
+     "end_s": 34.464
+    },
+    {
+     "text": "and",
+     "start_s": 34.464,
+     "end_s": 34.748
+    },
+    {
+     "text": "MRI",
+     "start_s": 34.748,
+     "end_s": 35.033
+    },
+    {
+     "text": "scans",
+     "start_s": 35.033,
+     "end_s": 35.46
+    },
+    {
+     "text": "for",
+     "start_s": 35.46,
+     "end_s": 35.744
+    },
+    {
+     "text": "lung",
+     "start_s": 35.744,
+     "end_s": 36.1
+    },
+    {
+     "text": "nodules",
+     "start_s": 36.1,
+     "end_s": 36.669
+    },
+    {
+     "text": "that",
+     "start_s": 36.669,
+     "end_s": 37.025
+    },
+    {
+     "text": "could",
+     "start_s": 37.025,
+     "end_s": 37.452
+    },
+    {
+     "text": "be",
+     "start_s": 37.452,
+     "end_s": 37.665
+    },
+    {
+     "text": "cancer",
+     "start_s": 37.665,
+     "end_s": 38.163
+    },
+    {
+     "text": "fractures",
+     "start_s": 38.163,
+     "end_s": 38.874
+    },
+    {
+     "text": "and",
+     "start_s": 38.874,
+     "end_s": 39.159
+    },
+    {
+     "text": "bleeds.",
+     "start_s": 39.159,
+     "end_s": 39.728
+    }
+   ]
+  },
+  {
+   "text": "Over one thousand AI tools are already approved but they just assist doctors and they can be wrong so doctors make the final call.",
+   "start_s": 39.848,
+   "end_s": 47.57,
+   "words": [
+    {
+     "text": "Over",
+     "start_s": 39.848,
+     "end_s": 40.143
+    },
+    {
+     "text": "one",
+     "start_s": 40.143,
+     "end_s": 40.379
+    },
+    {
+     "text": "thousand",
+     "start_s": 40.379,
+     "end_s": 40.909
+    },
+    {
+     "text": "AI",
+     "start_s": 40.909,
+     "end_s": 41.086
+    },
+    {
+     "text": "tools",
+     "start_s": 41.086,
+     "end_s": 41.44
+    },
+    {
+     "text": "are",
+     "start_s": 41.44,
+     "end_s": 41.675
+    },
+    {
+     "text": "already",
+     "start_s": 41.675,
+     "end_s": 42.147
+    },
+    {
+     "text": "approved",
+     "start_s": 42.147,
+     "end_s": 42.677
+    },
+    {
+     "text": "but",
+     "start_s": 42.677,
+     "end_s": 42.913
+    },
+    {
+     "text": "they",
+     "start_s": 42.913,
+     "end_s": 43.208
+    },
+    {
+     "text": "just",
+     "start_s": 43.208,
+     "end_s": 43.503
+    },
+    {
+     "text": "assist",
+     "start_s": 43.503,
+     "end_s": 43.915
+    },
+    {
+     "text": "doctors",
+     "start_s": 43.915,
+     "end_s": 44.387
+    },
+    {
+     "text": "and",
+     "start_s": 44.387,
+     "end_s": 44.623
+    },
+    {
+     "text": "they",
+     "start_s": 44.623,
+     "end_s": 44.917
+    },
+    {
+     "text": "can",
+     "start_s": 44.917,
+     "end_s": 45.153
+    },
+    {
+     "text": "be",
+     "start_s": 45.153,
+     "end_s": 45.33
+    },
+    {
+     "text": "wrong",
+     "start_s": 45.33,
+     "end_s": 45.684
+    },
+    {
+     "text": "so",
+     "start_s": 45.684,
+     "end_s": 45.861
+    },
+    {
+     "text": "doctors",
+     "start_s": 45.861,
+     "end_s": 46.332
+    },
+    {
+     "text": "make",
+     "start_s": 46.332,
+     "end_s": 46.627
+    },
+    {
+     "text": "the",
+     "start_s": 46.627,
+     "end_s": 46.863
+    },
+    {
+     "text": "final",
+     "start_s": 46.863,
+     "end_s": 47.216
+    },
+    {
+     "text": "call.",
+     "start_s": 47.216,
+     "end_s": 47.57
+    }
+   ]
+  },
+  {
+   "text": "Share this with someone in healthcare and follow Integrity Hospital.",
+   "start_s": 47.69,
+   "end_s": 51.142,
+   "words": [
+    {
+     "text": "Share",
+     "start_s": 47.69,
+     "end_s": 47.99
+    },
+    {
+     "text": "this",
+     "start_s": 47.99,
+     "end_s": 48.24
+    },
+    {
+     "text": "with",
+     "start_s": 48.24,
+     "end_s": 48.49
+    },
+    {
+     "text": "someone",
+     "start_s": 48.49,
+     "end_s": 48.891
+    },
+    {
+     "text": "in",
+     "start_s": 48.891,
+     "end_s": 49.041
+    },
+    {
+     "text": "healthcare",
+     "start_s": 49.041,
+     "end_s": 49.591
+    },
+    {
+     "text": "and",
+     "start_s": 49.591,
+     "end_s": 49.791
+    },
+    {
+     "text": "follow",
+     "start_s": 49.791,
+     "end_s": 50.141
+    },
+    {
+     "text": "Integrity",
+     "start_s": 50.141,
+     "end_s": 50.642
+    },
+    {
+     "text": "Hospital.",
+     "start_s": 50.642,
+     "end_s": 51.142
+    }
+   ]
+  }
+ ],
+ "caption_style": {
+  "look": "ext",
+  "component": "caption-active-pop",
+  "font": "Montserrat",
+  "y": 0.68,
+  "max_width": 0.94,
+  "props": {
+   "fontSize": 80,
+   "fontWeight": 800,
+   "activeColor": "#19E3B5",
+   "combineTokensWithinMilliseconds": 900,
+   "popScale": 1.1
+  }
+ },
+ "audio": [
+  {
+   "src": "output/voice/health-ai-rank3/health-ai-rank3.wav",
+   "at_s": 0,
+   "role": "voice",
+   "volume": 1.0
+  },
+  {
+   "src": "assets/library/music/groove-143.mp3",
+   "at_s": 0,
+   "duration_s": 54.24,
+   "role": "music",
+   "volume": 0.12,
+   "fade_in_s": 0.4,
+   "fade_out_s": 2.0,
+   "duck": [
+    {
+     "from_s": 0.2,
+     "to_s": 2.045,
+     "gain": 0.6
+    },
+    {
+     "from_s": 2.165,
+     "to_s": 7.666,
+     "gain": 0.6
+    },
+    {
+     "from_s": 7.786,
+     "to_s": 12.762,
+     "gain": 0.6
+    },
+    {
+     "from_s": 12.882,
+     "to_s": 20.738,
+     "gain": 0.6
+    },
+    {
+     "from_s": 20.858,
+     "to_s": 28.866,
+     "gain": 0.6
+    },
+    {
+     "from_s": 28.986,
+     "to_s": 39.728,
+     "gain": 0.6
+    },
+    {
+     "from_s": 39.848,
+     "to_s": 47.57,
+     "gain": 0.6
+    },
+    {
+     "from_s": 47.69,
+     "to_s": 51.142,
+     "gain": 0.6
+    }
+   ]
+  },
+  {
+   "src": "assets/library/sfx/boom.wav",
+   "at_s": 0.05,
+   "duration_s": 1.2,
+   "role": "sfx",
+   "volume": 0.5
+  },
+  {
+   "src": "assets/library/sfx/boom.wav",
+   "at_s": 2.095,
+   "duration_s": 1.2,
+   "role": "sfx",
+   "volume": 0.4
+  },
+  {
+   "src": "assets/library/sfx/swish.wav",
+   "at_s": 7.616,
+   "duration_s": 0.5,
+   "role": "sfx",
+   "volume": 0.22
+  },
+  {
+   "src": "assets/library/sfx/softpop.wav",
+   "at_s": 15.812,
+   "duration_s": 0.8,
+   "role": "sfx",
+   "volume": 0.35
+  },
+  {
+   "src": "assets/library/sfx/softpop.wav",
+   "at_s": 23.788,
+   "duration_s": 0.8,
+   "role": "sfx",
+   "volume": 0.35
+  },
+  {
+   "src": "assets/library/sfx/softpop.wav",
+   "at_s": 31.916,
+   "duration_s": 0.8,
+   "role": "sfx",
+   "volume": 0.35
+  },
+  {
+   "src": "assets/library/sfx/softpop.wav",
+   "at_s": 12.862,
+   "duration_s": 0.8,
+   "role": "sfx",
+   "volume": 0.5
+  },
+  {
+   "src": "assets/library/sfx/swish.wav",
+   "at_s": 12.662,
+   "duration_s": 0.5,
+   "role": "sfx",
+   "volume": 0.22
+  },
+  {
+   "src": "assets/library/sfx/softpop.wav",
+   "at_s": 20.838,
+   "duration_s": 0.8,
+   "role": "sfx",
+   "volume": 0.5
+  },
+  {
+   "src": "assets/library/sfx/swish.wav",
+   "at_s": 20.638,
+   "duration_s": 0.5,
+   "role": "sfx",
+   "volume": 0.22
+  },
+  {
+   "src": "assets/library/sfx/softpop.wav",
+   "at_s": 28.966,
+   "duration_s": 0.8,
+   "role": "sfx",
+   "volume": 0.5
+  },
+  {
+   "src": "assets/library/sfx/swish.wav",
+   "at_s": 28.766,
+   "duration_s": 0.5,
+   "role": "sfx",
+   "volume": 0.22
+  },
+  {
+   "src": "assets/library/sfx/boom.wav",
+   "at_s": 29.766,
+   "duration_s": 1.2,
+   "role": "sfx",
+   "volume": 0.45
+  },
+  {
+   "src": "assets/library/sfx/ding.wav",
+   "at_s": 39.828,
+   "duration_s": 0.8,
+   "role": "sfx",
+   "volume": 0.35
+  },
+  {
+   "src": "assets/library/sfx/softpop.wav",
+   "at_s": 47.72,
+   "duration_s": 0.8,
+   "role": "sfx",
+   "volume": 0.5
+  },
+  {
+   "src": "assets/library/sfx/softpop.wav",
+   "at_s": 51.89,
+   "duration_s": 0.8,
+   "role": "sfx",
+   "volume": 0.6
+  }
+ ],
+ "audio_target_lufs": -14,
+ "vignette": 0.0,
+ "grain": false
+}

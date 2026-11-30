@@ -14,8 +14,8 @@ assert len(SEG) == len(S), (len(SEG), len(S))
 LEAD = 0.12
 st = {s[0]: s for s in SEG}
 sp_end = SEG[-1][2]
-ev = {"hook": 0.0, "ghosts": st["s2"][1] - LEAD, "n3": st["s3"][1] - LEAD, "n2": st["s4"][1] - LEAD, "n1": st["s5"][1] - LEAD,
-      "wrap": st["s6"][1] - LEAD, "follow": st["s7"][1] - LEAD}
+ev = {"hook": 0.0, "hook2": st["s2"][1] - LEAD, "ghosts": st["s3"][1] - LEAD, "n3": st["s4"][1] - LEAD, "n2": st["s5"][1] - LEAD, "n1": st["s6"][1] - LEAD,
+      "wrap": st["s7"][1] - LEAD, "follow": st["s8"][1] - LEAD}
 ev = {k: round(max(0.0, v), 3) for k, v in ev.items()}
 LOGO_T = round(sp_end + 0.5, 2)
 END = round(LOGO_T + 2.6, 2)
@@ -43,7 +43,9 @@ def sfx(name, at, vol, dur=0.8):
     return {"src": f"{SFX}/{name}.wav", "at_s": round(max(0.0, at), 3), "duration_s": dur, "role": "sfx", "volume": vol}
 
 
-sf = [sfx("boom", 0.05, 0.5, 1.2), sfx("swish", ev["ghosts"] - 0.05, 0.22, 0.5)]
+sf = [sfx("boom", 0.05, 0.5, 1.2), sfx("boom", ev["hook2"] + 0.05, 0.4, 1.2), sfx("swish", ev["ghosts"] - 0.05, 0.22, 0.5)]
+for k in ("n3", "n2", "n1"):
+    sf.append(sfx("softpop", ev[k] + 3.05, 0.35))
 for k in ("n3", "n2", "n1"):
     sf += [sfx("softpop", ev[k] + 0.1, 0.5), sfx("swish", ev[k] - 0.1, 0.22, 0.5)]
 sf += [sfx("boom", ev["n1"] + 0.9, 0.45, 1.2), sfx("ding", ev["wrap"] + 0.1, 0.35, 0.8), sfx("softpop", ev["follow"] + 0.15, 0.5), sfx("softpop", LOGO_T + 0.25, 0.6)]
@@ -58,7 +60,7 @@ d = Path("trigger/sample")
 (d / f"{name}-plan.json").write_text(json.dumps(plan, indent=1, ensure_ascii=False), encoding="utf-8")
 from scripts import motion_check as mc  # noqa: E402
 times = mc.beat_times({"scenes": [{"template": "rankbars", "props": props}]})
-extra = {0.4, 1.4, ev["ghosts"] + 0.8, ev["wrap"] + 2.0, ev["follow"] + 0.8, LOGO_T + 0.2, LOGO_T + 1.2, END - 0.3}
+extra = {0.4, 1.4, ev["hook2"] + 1.2, ev["ghosts"] + 0.8, ev["wrap"] + 2.0, ev["follow"] + 0.8, LOGO_T + 0.2, LOGO_T + 1.2, END - 0.3}
 times = sorted({round(min(total - 0.1, x), 2) for x in times + list(extra)})
 spec = {"name": name, "plan": f"{name}-plan.json", "seconds": total, "times": times}
 if not SAMPLE:

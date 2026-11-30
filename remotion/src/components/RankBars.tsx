@@ -190,6 +190,31 @@ const Big: React.FC<{t: number; t0: number; t1: number; target: number; suffix: 
   );
 };
 
+const HookQ: React.FC<{t: number; t1: number; sc: number}> = ({t, t1, sc}) => {
+  if (t > t1) return null;
+  const k = back(t / 0.45);
+  const op = clamp01((t1 - t) / 0.2);
+  return (
+    <div style={{position: 'absolute', left: 50 * sc, right: 50 * sc, top: 400 * sc, textAlign: 'center', opacity: op, transform: `scale(${Math.max(0.2, k)})`, fontFamily: HEAD(), fontWeight: 900, fontSize: 150 * sc, lineHeight: 1.0, color: '#FFFFFF', textShadow: `0 0 ${50 * sc}px #19E3B5, 0 ${8 * sc}px ${18 * sc}px rgba(0,0,0,0.6)`}}>
+      <div>IS AI READING</div>
+      <div style={{color: '#19E3B5'}}>YOUR SCAN?</div>
+    </div>
+  );
+};
+
+const CHIPS: Record<string, string> = {n3: 'ALERTS THE STROKE TEAM FASTER', n2: 'SPOTS IRREGULAR RHYTHM (AFIB)', n1: 'LUNG NODULES, FRACTURES, BLEEDS'};
+const Chip: React.FC<{b: Bar; t: number; ev: Record<string, number>; sc: number; end: number}> = ({b, t, ev, sc, end}) => {
+  const t0 = (ev[b.ev] ?? 1e9) + 3.0;
+  if (t < t0 || t > end) return null;
+  const a = t - t0;
+  const pop = a < 0.4 ? back(a / 0.4) : 1;
+  return (
+    <div style={{position: 'absolute', left: 0, right: 0, top: 1138 * sc, display: 'flex', justifyContent: 'center', transform: `scale(${pop})`, opacity: clamp01((end - t) / 0.25)}}>
+      <div style={{background: b.color, color: '#04141A', fontFamily: HEAD(), fontWeight: 900, fontSize: 34 * sc, letterSpacing: 1.5 * sc, borderRadius: 40 * sc, padding: `${10 * sc}px ${28 * sc}px`, boxShadow: `0 0 ${28 * sc}px ${b.color}`}}>{CHIPS[b.id]}</div>
+    </div>
+  );
+};
+
 const FollowCard: React.FC<{t: number; t0: number; t1: number; sc: number}> = ({t, t0, t1, sc}) => {
   if (t < t0 || t > t1) return null;
   const a = t - t0, pop = a < 0.45 ? back(a / 0.45) : 1, glow = 0.5 + 0.5 * Math.sin(a * 6);
@@ -237,8 +262,9 @@ export const RankBars: React.FC<RankProps> = ({ev, logo}) => {
       <div style={{position: 'absolute', left: 0, right: 0, top: 210 * sc, textAlign: 'center', fontFamily: FONT()}}>
         <span style={{display: 'inline-block', background: '#19E3B5', color: '#042A24', fontWeight: 900, fontSize: 36 * sc, letterSpacing: 2 * sc, borderRadius: 40 * sc, padding: `${8 * sc}px ${28 * sc}px`, fontFamily: HEAD()}}>MEDICAL AI, RANKED</span>
       </div>
-      <Big t={t} t0={0.05} t1={E('ghosts') + 0.2} target={76} suffix="%" line1="OF ALL FDA-CLEARED MEDICAL AI" line2="DOES JUST ONE JOB" sc={sc} top={360} />
-      <div style={{position: 'absolute', left: 0, right: 0, top: 1010 * sc, textAlign: 'center', fontFamily: HEAD(), fontWeight: 900, fontSize: 96 * sc, color: '#FFFFFF', opacity: hookOp * clamp01((t - 1.7) / 0.3), textShadow: '0 0 40px #19E3B5'}}>READING SCANS</div>
+      <HookQ t={t} t1={E('hook2') + 0.1} sc={sc} />
+      <Big t={t} t0={E('hook2')} t1={E('ghosts') + 0.2} target={76} suffix="%" line1="OF ALL FDA-CLEARED MEDICAL AI" line2="DOES JUST ONE JOB" sc={sc} top={360} />
+      {BARS.map((b) => <Chip key={`c${b.id}`} b={b} t={t} ev={ev} sc={sc} end={b.id === 'n1' ? E('wrap') + 0.1 : E(BARS[BARS.indexOf(b) + 1].ev) - 0.1} />)}
       {BARS.map((b, i) => <Label key={b.id} b={b} t={t} ev={ev} proj={proj} sc={sc} end={i < BARS.length - 1 ? E(BARS[i + 1].ev) - 0.1 : E('wrap') + 0.2} />)}
       <Big t={t} t0={E('wrap')} t1={E('follow') - 0.1} target={1000} suffix="+" line1="AI TOOLS ALREADY FDA-CLEARED" line2="THEY ASSIST DOCTORS" sc={sc} top={330} color="#FFD36B" fmt={(n) => (n >= 1000 ? '1,000' : String(n))} />
       <FollowCard t={t} t0={E('follow')} t1={logo ? logo.t0 : 1e9} sc={sc} />
