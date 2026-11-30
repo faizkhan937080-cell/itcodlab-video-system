@@ -91,7 +91,15 @@
   }
  ],
  "captions": [],
- "audio": [],
+ "audio": [
+  {
+   "src": "assets/library/music/groove-143.mp3",
+   "at_s": 0,
+   "duration_s": 27.3,
+   "role": "music",
+   "volume": 0.08
+  }
+ ],
  "vignette": 0.0,
  "grain": false,
  "audio_target_lufs": -14

@@ -84,7 +84,7 @@ base = {"title": "ITCODLAB /ai - 30 apps, 6 commands, one chat (SaaS UI explaine
 if MONTAGE:
     pieces = [(0.0, 7.4), (11.4, 3.4), (19.9, 2.4), (31.0, 3.4), (38.4, 2.0), (45.6, 2.6), (47.9, 6.1)]
     scenes = [{"id": f"s{i + 1}", "duration_s": d, "template": "saas30", "props": {"t0": a, "end_s": END}, "transition_in": {"type": "cut"}} for i, (a, d) in enumerate(pieces)]
-    plan = {**base, "scenes": scenes, "captions": [], "audio": [], "vignette": 0.0, "grain": False, "audio_target_lufs": -14}
+    plan = {**base, "scenes": scenes, "captions": [], "audio": [{"src": "assets/library/music/groove-143.mp3", "at_s": 0, "duration_s": 27.3, "role": "music", "volume": 0.08}], "vignette": 0.0, "grain": False, "audio_target_lufs": -14}
     cum, times = 0.0, []
     keyt = [[0.8, 1.6, 3.2], [], [], [], [], [], []]
     for (a, d), _ in zip(pieces, pieces):
