@@ -35,8 +35,8 @@ export const cellPos = (r: number, c: number, mode: 'm' | 'f') => {
 export const heroPos = (c: number) => ({x: 540 + (c - 2) * (C.hero.tile + C.hero.gap), y: C.hero.y, size: C.hero.tile});
 const orbitAt = (i: number, t: number) => {
   const O = C.orbit;
-  const th = (i / 30) * Math.PI * 2 + random(`oa${i}`) * 0.18 + 0.16 * (t - EV.burst);
-  const j = 0.86 + 0.14 * random(`or${i}`);
+  const th = (i / 30) * Math.PI * 2 + random(`oa${i}`) * 0.32 + 0.16 * (t - EV.burst);
+  const j = 0.66 + 0.34 * random(`or${i}`);
   const depth = i % 3; // 0 near, 1 mid, 2 far
   return {x: O.cx + O.rx * j * Math.cos(th), y: O.cy + O.ry * j * Math.sin(th), size: O.tile * (1.08 - 0.12 * depth), depth};
 };

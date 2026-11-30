@@ -432,7 +432,7 @@
     },
     "audio": {
       "type": "array",
-      "maxItems": 40,
+      "maxItems": 130,
       "items": {
         "type": "object",
         "required": [
