@@ -153,6 +153,9 @@ def layout_check(o, ext, caps, L):
 
 def check_plan(plan, spec=None, caps_scene=0):
     """-> list of (beat label, verdict, [reasons]). Verdict BLOCK > WARN > PASS."""
+    if any(s.get("template") == "cutaway" for s in plan.get("scenes", [])):
+        from . import cutaway_check
+        return cutaway_check.check_plan(plan, None, {k: v for k, v in limits().items() if k in cutaway_check.DEF})
     spec = spec or load_spec()
     L = limits()
     sc = next(s for s in plan["scenes"] if s.get("template") == "potter")["props"]
@@ -193,7 +196,7 @@ def render(res):
 
 def gate(plan, log=print):
     """Render-time gate: plans without a potter scene pass; any BLOCK beat stops the render (raises)."""
-    if not any(s.get("template") == "potter" for s in plan.get("scenes", [])):
+    if not any(s.get("template") in ("potter", "cutaway") for s in plan.get("scenes", [])):
         return True
     ok, text = render(check_plan(plan))
     log(text)
@@ -205,6 +208,9 @@ def gate(plan, log=print):
 def beat_times(plan, per=3):
     """Look-gate moments: `per` frames inside every 3D beat (25/55/85 % of the beat), so no beat is judged at one instant.
     Times are scene seconds; clipped to the plan's potter scene. Empty list = not a potter plan."""
+    if any(s.get("template") == "cutaway" for s in plan.get("scenes", [])):
+        from . import cutaway_check
+        return cutaway_check.beat_times(plan, per)
     sc = next((s for s in plan.get("scenes", []) if s.get("template") == "potter"), None)
     if not sc:
         return []
