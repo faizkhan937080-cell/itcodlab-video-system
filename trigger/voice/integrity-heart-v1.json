@@ -1,0 +1,80 @@
+{
+ "provider": "gemini",
+ "lang": "hi-IN",
+ "voice": "Orus",
+ "speed": 1.0,
+ "target_lufs": -14,
+ "lead_in_s": 0.2,
+ "lexicon": {},
+ "fallback_voices": {
+  "google": "hi-IN-Chirp3-HD-Algenib"
+ },
+ "segments": [
+  {
+   "id": "s1",
+   "text": "अगर आप पूरे शरीर के लिए सिर्फ़ एक pump बनाओ, तो आपके फेफड़े पानी से भर जाएँगे।",
+   "pause_after_s": 0.3,
+   "style": "Hinglish (Hindi with English words), natural Indian accent, every word clearly intelligible, slightly fast but not rushed. Curious, intriguing, a confident storyteller opening a mystery"
+  },
+  {
+   "id": "s2",
+   "text": "फेफड़ों की दीवारें कागज़ जैसी पतली हैं।",
+   "pause_after_s": 0.3,
+   "style": "Hinglish (Hindi with English words), natural Indian accent, every word clearly intelligible, slightly fast but not rushed. Matter of fact, slightly alarmed"
+  },
+  {
+   "id": "s3",
+   "text": "तो आप बीच में एक दीवार उठा देते हो। अब दो pump हैं, एक फेफड़ों के लिए हल्का, एक शरीर के लिए ज़ोरदार।",
+   "pause_after_s": 0.3,
+   "style": "Hinglish (Hindi with English words), natural Indian accent, every word clearly intelligible, slightly fast but not rushed. Problem-solving, upbeat, building momentum"
+  },
+  {
+   "id": "s4",
+   "text": "पर pump ढीला पड़ते ही, खून पीछे भागता है। तो आप चार one-way दरवाज़े लगाते हो।",
+   "pause_after_s": 0.3,
+   "style": "Hinglish (Hindi with English words), natural Indian accent, every word clearly intelligible, slightly fast but not rushed. Problem then quick fix, energetic and crisp"
+  },
+  {
+   "id": "s5",
+   "text": "पर तेज़ pressure में, दरवाज़े उलटे खुल जाते हैं। तो आप उन्हें डोरियों से बाँध देते हो।",
+   "pause_after_s": 0.3,
+   "style": "Hinglish (Hindi with English words), natural Indian accent, every word clearly intelligible, slightly fast but not rushed. Tense then relieved, crisp"
+  },
+  {
+   "id": "s6",
+   "text": "अब दिल की मोटी muscle को, अंदर के खून से खाना नहीं मिलता। तो आप बाहर से नालियाँ लपेट देते हो।",
+   "pause_after_s": 0.3,
+   "style": "Hinglish (Hindi with English words), natural Indian accent, every word clearly intelligible, slightly fast but not rushed. Explaining with growing curiosity, crisp"
+  },
+  {
+   "id": "s7",
+   "text": "आख़िरी मुसीबत, कमरे आगे-पीछे दबे, तो खून नहीं निकलता। तो आप एक छोटा बिजली का switch लगाते हो।",
+   "pause_after_s": 0.3,
+   "style": "Hinglish (Hindi with English words), natural Indian accent, every word clearly intelligible, slightly fast but not rushed. Dramatic last problem, then clever resolve"
+  },
+  {
+   "id": "s8",
+   "text": "ये मशीन एक दिन में, एक लाख बार धड़कती है, और क़रीब सात हज़ार लीटर खून धकेलती है।",
+   "pause_after_s": 0.3,
+   "style": "Hinglish (Hindi with English words), natural Indian accent, every word clearly intelligible, slightly fast but not rushed. Impressed, building to big numbers"
+  },
+  {
+   "id": "s9",
+   "text": "पूरी ज़िंदगी में, लगभग ढाई अरब धड़कन, बिना रुके।",
+   "pause_after_s": 0.3,
+   "style": "Hinglish (Hindi with English words), natural Indian accent, every word clearly intelligible, slightly fast but not rushed. Awe, slower on the big number, then steady"
+  },
+  {
+   "id": "s10",
+   "text": "इसीलिए इंसान का दिल, चार कमरे, चार दरवाज़े, और अपनी wiring वाला pump है।",
+   "pause_after_s": 0.3,
+   "style": "Hinglish (Hindi with English words), natural Indian accent, every word clearly intelligible, slightly fast but not rushed. Warm, satisfied closing line, a short pause before it"
+  },
+  {
+   "id": "s11",
+   "text": "ऐसे और videos के लिए, Integrity Hospital को follow करो।",
+   "pause_after_s": 0.3,
+   "style": "Hinglish (Hindi with English words), natural Indian accent, every word clearly intelligible, slightly fast but not rushed. Friendly, upbeat call to action"
+  }
+ ]
+}
