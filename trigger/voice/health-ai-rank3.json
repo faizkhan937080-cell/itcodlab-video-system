@@ -1,0 +1,67 @@
+{
+ "provider": "gemini",
+ "lang": "en-US",
+ "voice": "Kore",
+ "speed": 1.0,
+ "target_lufs": -14,
+ "lead_in_s": 0.2,
+ "lexicon": {},
+ "fallback": [
+  "google",
+  "sarvam"
+ ],
+ "fallback_voices": {
+  "google": "en-IN-Chirp3-HD-Aoede",
+  "sarvam": "anushka"
+ },
+ "segments": [
+  {
+   "id": "s1",
+   "text": "Is AI reading your stroke scan?",
+   "style": "Speak FAST, brisk and energetic like a tech YouTuber, about two hundred words per minute, no long pauses, but every word crisp and clearly intelligible. Punchy, confident, fast. A sharp, curious question",
+   "pause_after_s": 0.12
+  },
+  {
+   "id": "s2",
+   "text": "Seventy-six percent of all FDA-cleared medical AI does just one job, reading scans.",
+   "style": "Speak FAST, brisk and energetic like a tech YouTuber, about two hundred words per minute, no long pauses, but every word crisp and clearly intelligible. Bold reveal of a number, confident, fast but clear",
+   "pause_after_s": 0.12
+  },
+  {
+   "id": "s3",
+   "text": "Here are the top three places hospitals already use AI, ranked by approved tools.",
+   "style": "Speak FAST, brisk and energetic like a tech YouTuber, about two hundred words per minute, no long pauses, but every word crisp and clearly intelligible. Brisk and clear, setting up a countdown",
+   "pause_after_s": 0.12
+  },
+  {
+   "id": "s4",
+   "text": "Number three, neurology, about four percent, with AI that flags a possible stroke on a brain scan so the team can act faster.",
+   "style": "Speak FAST, brisk and energetic like a tech YouTuber, about two hundred words per minute, no long pauses, but every word crisp and clearly intelligible. Energetic announcer, fast but crisp",
+   "pause_after_s": 0.12
+  },
+  {
+   "id": "s5",
+   "text": "Number two, cardiology, about ten percent, with AI that spots irregular rhythms like atrial fibrillation, a major risk factor for stroke.",
+   "style": "Speak FAST, brisk and energetic like a tech YouTuber, about two hundred words per minute, no long pauses, but every word crisp and clearly intelligible. Energetic, rising, fast but crisp",
+   "pause_after_s": 0.12
+  },
+  {
+   "id": "s6",
+   "text": "Number one, radiology, about seventy-six percent, with AI that checks X-rays, CT and MRI scans for lung nodules that could be cancer, fractures and bleeds.",
+   "style": "Speak FAST, brisk and energetic like a tech YouTuber, about two hundred words per minute, no long pauses, but every word crisp and clearly intelligible. Biggest energy, the big reveal, fast but crisp",
+   "pause_after_s": 0.12
+  },
+  {
+   "id": "s7",
+   "text": "Over one thousand AI tools are already approved, but they just assist doctors, and they can be wrong, so doctors make the final call.",
+   "style": "Speak FAST, brisk and energetic like a tech YouTuber, about two hundred words per minute, no long pauses, but every word crisp and clearly intelligible. Grounded and reassuring, slightly slower on 'doctors make the final call'",
+   "pause_after_s": 0.12
+  },
+  {
+   "id": "s8",
+   "text": "Share this with someone in healthcare, and follow Integrity Hospital.",
+   "style": "Speak FAST, brisk and energetic like a tech YouTuber, about two hundred words per minute, no long pauses, but every word crisp and clearly intelligible. Friendly, upbeat call to action",
+   "pause_after_s": 0.12
+  }
+ ]
+}
