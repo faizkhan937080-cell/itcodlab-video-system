@@ -51,14 +51,14 @@ music = {"src": "assets/library/music/groove-143.mp3", "at_s": 0, "duration_s": 
          "duck": [{"from_s": a, "to_s": b, "gain": 0.6} for _, a, b in SEG]}
 plan = {"title": "Integrity heart cutaway (mildly.elsewhere style)", "fps": 30, "orientation": "portrait", "width": 1080, "height": 1920,
         "scenes": scenes, "captions": [], "audio": [voice, music] + sf, "audio_target_lufs": -14, "vignette": 0.0, "grain": False}
-name = "heart2-sample" if SAMPLE else "heart2-full"
+name = "heart3-sample" if SAMPLE else "heart3-full"
 d = Path("trigger/sample")
 (d / f"{name}-plan.json").write_text(json.dumps(plan, indent=1, ensure_ascii=False), encoding="utf-8")
 from scripts import motion_check as mc  # noqa: E402
 times = mc.beat_times({"scenes": [{"template": "cutaway", "props": props}]}) if not SAMPLE else [0.4, 1.4, 2.6, 3.6, 4.6, 5.4]
-times = sorted({round(min(total - 0.1, x), 2) for x in times} | ({LOGO_T + 0.2, LOGO_T + 1.2, END - 0.3} if not SAMPLE else set()))
+times = sorted({round(min(total - 0.1, x), 2) for x in times} | ({ev['follow'] + 0.8, ev['follow'] + 2.0, ev['follow'] + 3.3, LOGO_T + 0.2, LOGO_T + 1.2, END - 0.3} if not SAMPLE else set()))
 spec = {"name": name, "plan": f"{name}-plan.json", "seconds": total, "times": times}
 if not SAMPLE:
     spec.update({"cols": 6, "tile_w": 250})
-(d / f"{name}-sample.json").write_text(json.dumps(spec), encoding="utf-8")
+(d / f"{name}-spec.json").write_text(json.dumps(spec), encoding="utf-8")
 print(name, total, json.dumps(ev), len(caps), "captions", len(sf), "sfx")

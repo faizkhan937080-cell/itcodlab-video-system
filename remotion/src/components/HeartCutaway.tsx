@@ -200,10 +200,10 @@ const Person: React.FC<{p: typeof H.people[number]; t: number; wave?: number}> =
           <mesh position={[0, -hh * 0.2, 0]}><cylinderGeometry args={[0.032, 0.03, hh * 0.4, 8]} /><meshStandardMaterial color="#2F3E66" roughness={0.7} /></mesh>
         </group>
       ))}
-      <mesh position={[0, hh * 0.55, 0]}><capsuleGeometry args={[0.085, hh * 0.2, 4, 10]} /><meshStandardMaterial color="#F28C28" roughness={0.6} /></mesh>
+      <mesh position={[0, hh * 0.55, 0]}><capsuleGeometry args={[0.085, hh * 0.2, 4, 10]} /><meshStandardMaterial color={(p as any).color ?? '#F28C28'} roughness={0.6} /></mesh>
       {[-1, 1].map((s) => (
         <group key={`a${s}`} position={[0, hh * 0.66, s * 0.12]} rotation={[0, 0, s === 1 && wave > 0 ? 2.5 + 0.35 * Math.sin(t * 10) : -sw * s]}>
-          <mesh position={[0, -0.09, 0]}><cylinderGeometry args={[0.024, 0.022, 0.2, 8]} /><meshStandardMaterial color="#F28C28" roughness={0.7} /></mesh>
+          <mesh position={[0, -0.09, 0]}><cylinderGeometry args={[0.024, 0.022, 0.2, 8]} /><meshStandardMaterial color={(p as any).color ?? '#F28C28'} roughness={0.7} /></mesh>
         </group>
       ))}
       <mesh position={[0, hh * 0.84, 0]}><sphereGeometry args={[0.075, 14, 12]} /><meshStandardMaterial color="#E9B48D" roughness={0.7} /></mesh>
@@ -368,11 +368,24 @@ const CalloutLayer: React.FC<{t: number; ev: Record<string, number>; cam: {pos: 
 
 const Counter: React.FC<{t: number; t0: number; t1: number; target: number; unit: string; top: number; sc: number}> = ({t, t0, t1, target, unit, top, sc}) => {
   if (t < t0 || t > t1) return null;
-  const a = t - t0, v = Math.round(ease(a / 1.5) * target), pop = a < 0.3 ? back(a / 0.3) : 1, out = t1 - t < 0.3 ? (t1 - t) / 0.3 : 1;
+  const a = t - t0, v = Math.round(ease(a / 1.5) * target), fs = Math.min(150, 940 / (target.toLocaleString('en-US').length * 0.62)), pop = a < 0.3 ? back(a / 0.3) : 1, out = t1 - t < 0.3 ? (t1 - t) / 0.3 : 1;
   return (
     <div style={{position: 'absolute', left: 0, right: 0, top: top * sc, textAlign: 'center', transform: `scale(${pop})`, opacity: out, fontFamily: FONTS['Inter'], color: '#FFF7E6', textShadow: '0 5px 14px rgba(50,20,5,0.8)'}}>
-      <div style={{fontWeight: 900, fontSize: 150 * sc, lineHeight: 1, letterSpacing: -3 * sc}}>{v.toLocaleString('en-US')}</div>
+      <div style={{fontWeight: 900, fontSize: fs * sc, lineHeight: 1, letterSpacing: -2 * sc}}>{v.toLocaleString('en-US')}</div>
       <div style={{fontWeight: 800, fontSize: 46 * sc, letterSpacing: 6 * sc, marginTop: 6 * sc}}>{unit}</div>
+    </div>
+  );
+};
+
+const FollowCard: React.FC<{t: number; t0: number; t1: number; sc: number}> = ({t, t0, t1, sc}) => {
+  if (t < t0 || t > t1) return null;
+  const a = t - t0, pop = a < 0.45 ? back(a / 0.45) : 1, glow = 0.5 + 0.5 * Math.sin(a * 6);
+  return (
+    <div style={{position: 'absolute', left: 0, right: 0, top: 250 * sc, display: 'flex', justifyContent: 'center', transform: `scale(${pop})`}}>
+      <div style={{background: '#FFF7E6', borderRadius: 60 * sc, padding: `${28 * sc}px ${52 * sc}px`, textAlign: 'center', boxShadow: `0 0 ${(30 + 30 * glow) * sc}px rgba(255,120,60,0.7), 0 ${10 * sc}px ${28 * sc}px rgba(60,30,10,0.45)`, fontFamily: FONTS['Inter']}}>
+        <div style={{fontWeight: 900, fontSize: 70 * sc, color: '#B3261E', letterSpacing: -1 * sc}}>FOLLOW INTEGRITY HOSPITAL</div>
+        <div style={{fontWeight: 700, fontSize: 40 * sc, color: '#3b2412', marginTop: 6 * sc}}>for more content like this</div>
+      </div>
     </div>
   );
 };
@@ -555,6 +568,7 @@ export const HeartCutaway: React.FC<HeartProps> = ({ev, caps, logo, cap_bottom =
       <Counter t={t} t0={E('count')} t1={E('count') + 3.0} target={100000} unit="BEATS EVERY DAY" top={150} sc={sc} />
       <Counter t={t} t0={E('count') + 3.0} t1={E('life') - 0.1} target={7500} unit="LITRES PUMPED A DAY" top={150} sc={sc} />
       <Counter t={t} t0={E('life')} t1={E('closer') + 0.5} target={2500000000} unit="BEATS IN A LIFETIME" top={150} sc={sc} />
+      <FollowCard t={t} t0={E('follow')} t1={logo ? logo.t0 : 1e9} sc={sc} />
       <div style={{position: 'absolute', left: 0, right: 0, bottom: 0, height: 560 * sc, background: 'linear-gradient(180deg, rgba(40,20,5,0) 0%, rgba(40,20,5,0.55) 100%)'}} />
       <Captions caps={caps} t={t} sc={sc} bottom={cap_bottom} />
       <div style={{position: 'absolute', right: 40 * sc, top: 190 * sc, fontFamily: FONTS['Montserrat'] ?? FONTS['Inter'], fontWeight: 800, fontSize: 34 * sc, letterSpacing: 2 * sc, color: 'rgba(255,244,226,0.85)', textShadow: '0 2px 4px rgba(60,30,10,0.55)'}}>INTEGRITY HOSPITAL</div>

@@ -243,7 +243,7 @@ def check_plan(plan, spec=None, limits=None):
             fx, fy = project(np.array([look]), pos, look, spec["camera"]["fov"])[0]
             if close and not (0.2 * W < fx < 0.8 * W and 0.2 * H < fy < 0.7 * H):
                 issues.append(("BLOCK", f"close-up target is off-centre at {t:.1f}s"))
-            if not close and (x0 < m * W or x1 > (1 - m) * W or y0 < m * H or y1 > (1 - m) * H):
+            if (x0 < m * W or x1 > (1 - m) * W or y0 < m * H or y1 > (1 - m) * H):
                 issues.append(("BLOCK", f"heart clipped by the frame/safe margin at {t:.1f}s ({x0:.0f}-{x1:.0f} x, {y0:.0f}-{y1:.0f} y)"))
             ppl = np.array([[e["x0"], 0.0, e["z"]] for e in spec["people"]] + [[e["x1"], 0.62, e["z"]] for e in spec["people"]])
             pxy = project(ppl, pos, look, spec["camera"]["fov"])
