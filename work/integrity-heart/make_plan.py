@@ -2,6 +2,7 @@
 Phrase times inside a segment are proportional to the Hinglish word counts (no per-word timing: flagged in the report)."""
 import json
 import sys
+sys.path.insert(0, ".")
 from pathlib import Path
 
 VOICE = sys.argv[1]
