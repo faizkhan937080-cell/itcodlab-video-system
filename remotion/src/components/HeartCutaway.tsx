@@ -450,7 +450,7 @@ const LogoEnd: React.FC<{t: number; logo: {src: string; t0: number}; fps: number
   return (
     <AbsoluteFill style={{background: '#FFFFFF', opacity: bg}}>
       <div style={{position: 'absolute', inset: 0, display: 'flex', alignItems: 'center', justifyContent: 'center'}}>
-        <Img src={staticFile(logo.src)} style={{width: 860, height: 860, opacity: op, transform: `scale(${0.82 + 0.18 * Math.min(1.08, sp)})`}} />
+        <Img src={staticFile(logo.src)} style={{width: 1040, height: 1040, opacity: op, transform: `scale(${0.82 + 0.18 * Math.min(1.08, sp)})`}} />
       </div>
     </AbsoluteFill>
   );

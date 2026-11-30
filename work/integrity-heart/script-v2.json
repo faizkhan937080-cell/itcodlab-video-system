@@ -1,0 +1,300 @@
+{
+ "topic": "heart as an engineering cutaway: build a pump for the body (chain problem -> fix)",
+ "hook_formula": "if-you-build-X-consequence (same type as ref 'If you dig a well in the desert the water keeps sinking'): second-person conditional + stakes",
+ "creator_ref": "mildly.elsewhere reel-Df9trJcGWZO",
+ "text": "Agar aap poore sharir ke liye sirf ek pump banao, toh aapke phephde paani se bhar jaayenge. Toh aap beech mein deewar utha dete ho. Ek phephdon ke liye halka, ek sharir ke liye zordaar. Par pump dheela padte hi, khoon peeche bhaagta hai. Toh aap chaar one-way darwaaze lagate ho. Par dabaav mein, darwaaze ulte ho jaate hain. Toh aap unhe doriyon se baandh dete ho. Dil ki muscle ko, andar ke khoon se khaana nahi milta. Toh aap bahar se naaliyan lapet dete ho. Ab kamre aage-peeche dabe, toh khoon nahi nikalta. Toh aap ek chhota bijli ka switch lagate ho. Ye ek din mein, ek lakh baar dhadakta hai, aur saat hazaar litre khoon dhakelta hai. Poori zindagi mein, dhai arab dhadkan, bina ruke. Isliye dil, chaar kamre, chaar darwaaze, aur apni wiring wala pump hai. Aise aur content ke liye, Integrity Hospital ko follow karo.",
+ "facts": [
+  {
+   "number": "ek",
+   "source": "https://en.wikipedia.org/wiki/Pulmonary_circulation",
+   "note": "one pump; pulmonary artery pressure about 25/10 mmHg vs systemic 120/80 - lungs run at about a fifth of body pressure; high pressure floods lungs (pulmonary oedema)"
+  },
+  {
+   "number": "do",
+   "source": "https://en.wikipedia.org/wiki/Heart",
+   "note": "right heart pumps to lungs (low pressure), left heart to body (high pressure); septum between"
+  },
+  {
+   "number": "chaar",
+   "source": "https://en.wikipedia.org/wiki/Heart",
+   "note": "four chambers, four valves: tricuspid, pulmonary, mitral, aortic"
+  },
+  {
+   "number": "dhai",
+   "source": "https://www.heart.org/en/health-topics/high-blood-pressure/the-facts-about-high-blood-pressure",
+   "note": "(verify) heart beats about 100,000 times a day; ~2.5 billion in a 70-80 year life"
+  },
+  {
+   "number": "lakh",
+   "source": "https://my.clevelandclinic.org/health/body/21704-heart",
+   "note": "about 100,000 beats a day (Cleveland Clinic)"
+  },
+  {
+   "number": "hazaar",
+   "source": "https://my.clevelandclinic.org/health/body/21704-heart",
+   "note": "about 7,500 litres a day"
+  },
+  {
+   "number": "saat",
+   "source": "https://my.clevelandclinic.org/health/body/21704-heart",
+   "note": "about 2,000 gallons = about 7,500 litres blood pumped per day"
+  },
+  {
+   "number": "arab",
+   "source": "https://en.wikipedia.org/wiki/Heart",
+   "note": "100,000 x 365 x 70 = 2.55 billion beats"
+  },
+  {
+   "number": "dori",
+   "source": "https://en.wikipedia.org/wiki/Chordae_tendineae",
+   "note": "chordae tendineae (heart strings) tether valve leaflets to papillary muscles, stop prolapse"
+  },
+  {
+   "number": "naaliyan",
+   "source": "https://en.wikipedia.org/wiki/Coronary_arteries",
+   "note": "coronary arteries arise from the aortic root and wrap the outside of the heart"
+  },
+  {
+   "number": "switch",
+   "source": "https://en.wikipedia.org/wiki/Sinoatrial_node",
+   "note": "sinoatrial node = natural pacemaker, electrical impulse starts atria then ventricles"
+  },
+  {
+   "number": "ek",
+   "source": "https://my.clevelandclinic.org/health/body/21704-heart",
+   "note": "one lakh beats a day"
+  }
+ ],
+ "note": "WebSearch tool not available to this agent: facts from known references, URLs NOT live-fetched; verify before final.",
+ "segments": [
+  {
+   "id": "s1",
+   "text": "अगर आप पूरे शरीर के लिए सिर्फ़ एक pump बनाओ, तो आपके फेफड़े पानी से भर जाएँगे।",
+   "roman": "Agar aap poore sharir ke liye sirf ek pump banao, toh aapke phephde paani se bhar jaayenge.",
+   "phrases": [
+    {
+     "hi": "अगर आप पूरे शरीर के लिए सिर्फ़ एक pump बनाओ,",
+     "roman": "Agar aap poore sharir ke liye sirf ek pump banao,",
+     "en": "If you build one pump for your whole body,"
+    },
+    {
+     "hi": "तो आपके फेफड़े पानी से भर जाएँगे।",
+     "roman": "toh aapke phephde paani se bhar jaayenge.",
+     "en": "your lungs flood with water."
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "text": "तो आप बीच में दीवार उठा देते हो। एक फेफड़ों के लिए हल्का, एक शरीर के लिए ज़ोरदार।",
+   "roman": "Toh aap beech mein deewar utha dete ho. Ek phephdon ke liye halka, ek sharir ke liye zordaar.",
+   "phrases": [
+    {
+     "hi": "तो आप बीच में दीवार उठा देते हो।",
+     "roman": "Toh aap beech mein deewar utha dete ho.",
+     "en": "So you raise a wall in the middle."
+    },
+    {
+     "hi": "एक फेफड़ों के लिए हल्का, एक शरीर के लिए ज़ोरदार।",
+     "roman": "Ek phephdon ke liye halka, ek sharir ke liye zordaar.",
+     "en": "Gentle pump for lungs, strong pump for body."
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "text": "पर pump ढीला पड़ते ही, खून पीछे भागता है। तो आप चार one-way दरवाज़े लगाते हो।",
+   "roman": "Par pump dheela padte hi, khoon peeche bhaagta hai. Toh aap chaar one-way darwaaze lagate ho.",
+   "phrases": [
+    {
+     "hi": "पर pump ढीला पड़ते ही, खून पीछे भागता है।",
+     "roman": "Par pump dheela padte hi, khoon peeche bhaagta hai.",
+     "en": "But when it relaxes, blood runs backward."
+    },
+    {
+     "hi": "तो आप चार one-way दरवाज़े लगाते हो।",
+     "roman": "Toh aap chaar one-way darwaaze lagate ho.",
+     "en": "So you add four one-way doors."
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "text": "पर दबाव में, दरवाज़े उलटे हो जाते हैं। तो आप उन्हें डोरियों से बाँध देते हो।",
+   "roman": "Par dabaav mein, darwaaze ulte ho jaate hain. Toh aap unhe doriyon se baandh dete ho.",
+   "phrases": [
+    {
+     "hi": "पर दबाव में, दरवाज़े उलटे हो जाते हैं।",
+     "roman": "Par dabaav mein, darwaaze ulte ho jaate hain.",
+     "en": "Under pressure, the doors flip inside out."
+    },
+    {
+     "hi": "तो आप उन्हें डोरियों से बाँध देते हो।",
+     "roman": "Toh aap unhe doriyon se baandh dete ho.",
+     "en": "So you tie them down with strings."
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "text": "दिल की muscle को, अंदर के खून से खाना नहीं मिलता। तो आप बाहर से नालियाँ लपेट देते हो।",
+   "roman": "Dil ki muscle ko, andar ke khoon se khaana nahi milta. Toh aap bahar se naaliyan lapet dete ho.",
+   "phrases": [
+    {
+     "hi": "दिल की muscle को, अंदर के खून से खाना नहीं मिलता।",
+     "roman": "Dil ki muscle ko, andar ke khoon se khaana nahi milta.",
+     "en": "The thick muscle can't feed from inside."
+    },
+    {
+     "hi": "तो आप बाहर से नालियाँ लपेट देते हो।",
+     "roman": "Toh aap bahar se naaliyan lapet dete ho.",
+     "en": "So you wrap pipes around the outside."
+    }
+   ]
+  },
+  {
+   "id": "s6",
+   "text": "अब कमरे आगे-पीछे दबे, तो खून नहीं निकलता। तो आप एक छोटा बिजली का switch लगाते हो।",
+   "roman": "Ab kamre aage-peeche dabe, toh khoon nahi nikalta. Toh aap ek chhota bijli ka switch lagate ho.",
+   "phrases": [
+    {
+     "hi": "अब कमरे आगे-पीछे दबे, तो खून नहीं निकलता।",
+     "roman": "Ab kamre aage-peeche dabe, toh khoon nahi nikalta.",
+     "en": "Rooms squeeze out of order? Nothing moves."
+    },
+    {
+     "hi": "तो आप एक छोटा बिजली का switch लगाते हो।",
+     "roman": "Toh aap ek chhota bijli ka switch lagate ho.",
+     "en": "So you add a tiny electric switch."
+    }
+   ]
+  },
+  {
+   "id": "s7",
+   "text": "ये एक दिन में, एक लाख बार धड़कता है, और सात हज़ार लीटर खून धकेलता है।",
+   "roman": "Ye ek din mein, ek lakh baar dhadakta hai, aur saat hazaar litre khoon dhakelta hai.",
+   "phrases": [
+    {
+     "hi": "ये एक दिन में, एक लाख बार धड़कता है,",
+     "roman": "Ye ek din mein, ek lakh baar dhadakta hai,",
+     "en": "It beats 100,000 times a day,"
+    },
+    {
+     "hi": "और सात हज़ार लीटर खून धकेलता है।",
+     "roman": "aur saat hazaar litre khoon dhakelta hai.",
+     "en": "pushing 7,500 litres of blood."
+    }
+   ]
+  },
+  {
+   "id": "s8",
+   "text": "पूरी ज़िंदगी में, ढाई अरब धड़कन, बिना रुके।",
+   "roman": "Poori zindagi mein, dhai arab dhadkan, bina ruke.",
+   "phrases": [
+    {
+     "hi": "पूरी ज़िंदगी में, ढाई अरब धड़कन, बिना रुके।",
+     "roman": "Poori zindagi mein, dhai arab dhadkan, bina ruke.",
+     "en": "A lifetime: 2.5 billion beats. Non-stop."
+    }
+   ]
+  },
+  {
+   "id": "s9",
+   "text": "इसीलिए दिल, चार कमरे, चार दरवाज़े, और अपनी wiring वाला pump है।",
+   "roman": "Isliye dil, chaar kamre, chaar darwaaze, aur apni wiring wala pump hai.",
+   "phrases": [
+    {
+     "hi": "इसीलिए दिल, चार कमरे, चार दरवाज़े,",
+     "roman": "Isliye dil, chaar kamre, chaar darwaaze,",
+     "en": "That's why the heart is four rooms, four doors,"
+    },
+    {
+     "hi": "और अपनी wiring वाला pump है।",
+     "roman": "aur apni wiring wala pump hai.",
+     "en": "and its own wiring."
+    }
+   ]
+  },
+  {
+   "id": "s10",
+   "text": "ऐसे और content के लिए, Integrity Hospital को follow करो।",
+   "roman": "Aise aur content ke liye, Integrity Hospital ko follow karo.",
+   "phrases": [
+    {
+     "hi": "ऐसे और content के लिए, Integrity Hospital को follow करो।",
+     "roman": "Aise aur content ke liye, Integrity Hospital ko follow karo.",
+     "en": "Follow Integrity Hospital for more content like this."
+    }
+   ]
+  }
+ ],
+ "ref": {
+  "available": true,
+  "pass_used": "auto",
+  "coverage_ratio": 0.99,
+  "complete": true,
+  "words": 181,
+  "words_per_min_speaking": 219.9,
+  "words_per_min_overall": 195.2,
+  "speech_ratio": 0.888,
+  "pauses": {
+   "count_gt_0_5s": 8,
+   "mean_s": 0.59,
+   "max_s": 0.76
+  },
+  "sentences": {
+   "count": 13,
+   "words_mean": 13.9,
+   "words_median": 13.0,
+   "words_p90": 17.6
+  },
+  "questions_per_min": 0.0,
+  "exclamations_per_min": 0.0,
+  "numbers_per_min": 4.31,
+  "script_mix": {
+   "devanagari_share": 0.0,
+   "latin_share": 1.0
+  },
+  "second_person_per_100w": 5.52,
+  "first_person_per_100w": 0.0,
+  "fillers_per_100w": 3.31,
+  "cta_words": [
+   "like"
+  ],
+  "repeated_phrases": [
+   {
+    "phrase": "cut steps down",
+    "count": 2
+   },
+   {
+    "phrase": "on your steps",
+    "count": 2
+   },
+   {
+    "phrase": "so you cut",
+    "count": 2
+   },
+   {
+    "phrase": "the whole town",
+    "count": 2
+   },
+   {
+    "phrase": "whole town comes",
+    "count": 2
+   },
+   {
+    "phrase": "you cut steps",
+    "count": 2
+   }
+  ],
+  "repeated_sentences": [],
+  "unique_sentence_share": 1.0,
+  "hook": {
+   "first_word_s": 0.0,
+   "words_in_first_3s": 12.4,
+   "words_in_first_5s": 19.7,
+   "first_12_words": "If you dig a well in the desert the water keeps sinking"
+  },
+  "vocabulary_note": "roman"
+ }
+}
