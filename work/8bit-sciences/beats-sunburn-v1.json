@@ -1,0 +1,286 @@
+{
+ "video": "8bit-sunburn-v1",
+ "creator": "8bit_sciences",
+ "topic": "Sunburn: dhoop se skin jalti kyun hai, phir chhilti kyun hai",
+ "format": {
+  "w": 1080,
+  "h": 1920,
+  "fps": 30,
+  "seconds": 60,
+  "approved": false
+ },
+ "bar_s": 0.511,
+ "note": "27 beats / 60 s = 0.45 per s (gate limit 0.5). Cuts on 0.511 s grid. Every beat labelled on screen; sound per motion.",
+ "beats": [
+  {
+   "id": "b1",
+   "t": [
+    0.0,
+    1.533
+   ],
+   "what": "Boy sleeps on beach, big sun. Text SUNBURN? (hook)",
+   "sound": "sun-hum + blip",
+   "label": "SUNBURN?"
+  },
+  {
+   "id": "b2",
+   "t": [
+    1.533,
+    4.088
+   ],
+   "what": "Sun beams pixel UV rays down on boy",
+   "sound": "zap rays",
+   "label": "UV RAYS"
+  },
+  {
+   "id": "b3",
+   "t": [
+    4.088,
+    6.643
+   ],
+   "what": "Zoom into skin cross-section, rays hit surface",
+   "sound": "whoosh zoom + hit",
+   "label": "UV"
+  },
+  {
+   "id": "b4",
+   "t": [
+    6.643,
+    8.176
+   ],
+   "what": "Rays pass the top layer, reach the cells below",
+   "sound": "low zap",
+   "label": "DEEP"
+  },
+  {
+   "id": "b5",
+   "t": [
+    8.176,
+    10.731
+   ],
+   "what": "UV breaks DNA in a skin cell (DNA ladder cracks)",
+   "sound": "glass-crack",
+   "label": "DNA DAMAGE"
+  },
+  {
+   "id": "b6",
+   "t": [
+    10.731,
+    11.753
+   ],
+   "what": "Glitch + fast-forward",
+   "sound": "tape ff blip",
+   "counter": "HOUR 2"
+  },
+  {
+   "id": "b7",
+   "t": [
+    11.753,
+    14.308
+   ],
+   "what": "Damaged cell sends alarm signal (flashing)",
+   "sound": "alarm pop",
+   "label": "ALARM"
+  },
+  {
+   "id": "b8",
+   "t": [
+    14.308,
+    16.863
+   ],
+   "what": "Blood vessels widen",
+   "sound": "stretch pop",
+   "label": "VESSELS WIDEN"
+  },
+  {
+   "id": "b9",
+   "t": [
+    16.863,
+    19.929
+   ],
+   "what": "Blood rushes in, skin turns red, heat waves",
+   "sound": "riser",
+   "label": "RED + HOT"
+  },
+  {
+   "id": "b10",
+   "t": [
+    19.929,
+    20.951
+   ],
+   "what": "Glitch + fast-forward",
+   "sound": "ff blip",
+   "counter": "HOUR 6"
+  },
+  {
+   "id": "b11",
+   "t": [
+    20.951,
+    23.506
+   ],
+   "what": "Nerves flash and send pain signal up",
+   "sound": "zap blips",
+   "label": "NERVES"
+  },
+  {
+   "id": "b12",
+   "t": [
+    23.506,
+    26.061
+   ],
+   "what": "Boy touches back, ouch",
+   "sound": "ouch pop",
+   "label": "PAIN"
+  },
+  {
+   "id": "b13",
+   "t": [
+    26.061,
+    29.127
+   ],
+   "what": "Immune cells arrive to clean damaged cells",
+   "sound": "drift + gulp",
+   "label": "IMMUNE CELLS"
+  },
+  {
+   "id": "b14",
+   "t": [
+    29.127,
+    30.149
+   ],
+   "what": "Glitch + fast-forward",
+   "sound": "ff blip",
+   "counter": "DAY 2"
+  },
+  {
+   "id": "b15",
+   "t": [
+    30.149,
+    32.704
+   ],
+   "what": "Cells that cannot be repaired self-destruct",
+   "sound": "pop-pop-pop",
+   "label": "CELLS DIE"
+  },
+  {
+   "id": "b16",
+   "t": [
+    32.704,
+    35.259
+   ],
+   "what": "Dead cells loosen, skin tight and dry",
+   "sound": "stretch creak",
+   "label": "TIGHT"
+  },
+  {
+   "id": "b17",
+   "t": [
+    35.259,
+    36.792
+   ],
+   "what": "Skin itches, boy scratches",
+   "sound": "scratch ticks",
+   "label": "ITCHY"
+  },
+  {
+   "id": "b18",
+   "t": [
+    36.792,
+    37.814
+   ],
+   "what": "Glitch + fast-forward",
+   "sound": "ff blip",
+   "counter": "DAY 4"
+  },
+  {
+   "id": "b19",
+   "t": [
+    37.814,
+    40.88
+   ],
+   "what": "Fresh melanin cells darken (tan builds)",
+   "sound": "soft chime",
+   "label": "MELANIN"
+  },
+  {
+   "id": "b20",
+   "t": [
+    40.88,
+    43.435
+   ],
+   "what": "Top layer lifts at the edges",
+   "sound": "paper rustle",
+   "label": "LIFTING"
+  },
+  {
+   "id": "b21",
+   "t": [
+    43.435,
+    44.457
+   ],
+   "what": "Glitch + fast-forward",
+   "sound": "ff blip",
+   "counter": "DAY 6"
+  },
+  {
+   "id": "b22",
+   "t": [
+    44.457,
+    47.523
+   ],
+   "what": "Dead layer peels off in a sheet",
+   "sound": "peel rip",
+   "label": "PEELING"
+  },
+  {
+   "id": "b23",
+   "t": [
+    47.523,
+    49.056
+   ],
+   "what": "Peel falls away to the sand",
+   "sound": "drop thud",
+   "label": "FALLS"
+  },
+  {
+   "id": "b24",
+   "t": [
+    49.056,
+    51.611
+   ],
+   "what": "Fresh pink skin underneath, healthy",
+   "sound": "sparkle chime",
+   "label": "NEW SKIN"
+  },
+  {
+   "id": "b25",
+   "t": [
+    51.611,
+    54.677
+   ],
+   "what": "UV damage stays remembered in DNA after healing",
+   "sound": "low hit",
+   "label": "DNA REMEMBERS"
+  },
+  {
+   "id": "b26",
+   "t": [
+    54.677,
+    57.232
+   ],
+   "what": "Boy puts on sunscreen",
+   "sound": "squirt pop",
+   "label": "SUNSCREEN"
+  },
+  {
+   "id": "b27",
+   "t": [
+    57.232,
+    60.0
+   ],
+   "what": "Boy puts on hat, rays bounce off",
+   "sound": "bounce blip",
+   "label": "HAT"
+  }
+ ]
+}

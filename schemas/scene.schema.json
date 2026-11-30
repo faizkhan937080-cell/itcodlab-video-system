@@ -1,0 +1,799 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Scene plan (input of the Remotion render)",
+  "type": "object",
+  "required": [
+    "title",
+    "fps",
+    "orientation",
+    "scenes"
+  ],
+  "properties": {
+    "title": {
+      "type": "string"
+    },
+    "fps": {
+      "type": "integer",
+      "minimum": 24,
+      "maximum": 120
+    },
+    "orientation": {
+      "enum": [
+        "portrait",
+        "landscape"
+      ]
+    },
+    "dna": {
+      "type": "object",
+      "properties": {
+        "editing": {
+          "type": "string"
+        },
+        "scripting": {
+          "type": "string"
+        },
+        "sound": {
+          "type": "string"
+        }
+      }
+    },
+    "brand": {
+      "type": "object",
+      "properties": {
+        "colors": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "string",
+            "pattern": "^#[0-9A-Fa-f]{6}$"
+          }
+        },
+        "font": {
+          "type": "string"
+        }
+      }
+    },
+    "grain": {
+      "type": "boolean"
+    },
+    "scenes": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 60,
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "duration_s",
+          "template"
+        ],
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "duration_s": {
+            "type": "number",
+            "exclusiveMinimum": 0,
+            "maximum": 120
+          },
+          "template": {
+            "enum": [
+              "title",
+              "kinetic_text",
+              "banner",
+              "image",
+              "lower_third",
+              "video",
+              "three3d",
+              "counter",
+              "bar_chart",
+              "checklist",
+              "split_compare",
+              "quote",
+              "stroke",
+              "paper_cutout",
+              "lottie",
+              "audio_bars",
+              "meme_text",
+              "sticker",
+              "med",
+              "body", "skilltest", "eightbit", "sunburn",
+              "clean_bg",
+              "clean_card", "potter", "cutaway",
+              "nt_bg",
+              "nt_card",
+              "ext",
+              "clone"
+            ]
+          },
+          "props": {
+            "type": "object"
+          },
+          "transition_in": {
+            "type": "object",
+            "properties": {
+              "type": {
+                "enum": [
+                  "cut",
+                  "fade",
+                  "slide",
+                  "zoom",
+                  "wipe",
+                  "slide_up",
+                  "flip",
+                  "iris",
+                  "clock_wipe",
+                  "whip"
+                ]
+              },
+              "duration_s": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 2
+              },
+              "overlap": {
+                "type": "boolean"
+              }
+            }
+          },
+          "zoom": {
+            "type": "array",
+            "maxItems": 200,
+            "description": "Zoom/punch-in keyframes (scene seconds). Remotion interpolates; scripts/fx.py punch_keys() builds beat-synced ones.",
+            "items": {
+              "type": "object",
+              "required": [
+                "at_s",
+                "scale"
+              ],
+              "properties": {
+                "at_s": {
+                  "type": "number",
+                  "minimum": 0
+                },
+                "scale": {
+                  "type": "number",
+                  "minimum": 1,
+                  "maximum": 1.6
+                },
+                "x": {
+                  "type": "number",
+                  "minimum": 0,
+                  "maximum": 1
+                },
+                "y": {
+                  "type": "number",
+                  "minimum": 0,
+                  "maximum": 1
+                },
+                "ease": {
+                  "enum": [
+                    "linear",
+                    "out",
+                    "in",
+                    "inout"
+                  ]
+                }
+              }
+            }
+          },
+          "overlays": {
+            "type": "array",
+            "maxItems": 12,
+            "items": {
+              "type": "object",
+              "required": [
+                "template"
+              ],
+              "properties": {
+                "template": {
+                  "enum": [
+                    "title",
+                    "kinetic_text",
+                    "banner",
+                    "image",
+                    "lower_third",
+                    "video",
+                    "counter",
+                    "bar_chart",
+                    "checklist",
+                    "split_compare",
+                    "quote",
+                    "stroke",
+                    "paper_cutout",
+                    "lottie",
+                    "audio_bars",
+                    "meme_text",
+                    "sticker",
+                    "clean_bg",
+                    "clean_card", "potter", "cutaway",
+                    "nt_bg",
+                    "nt_card",
+                    "ext",
+                    "clone"
+                  ]
+                },
+                "props": {
+                  "type": "object"
+                },
+                "start_s": {
+                  "type": "number",
+                  "minimum": 0
+                },
+                "end_s": {
+                  "type": "number",
+                  "minimum": 0
+                },
+                "box": {
+                  "type": "object",
+                  "required": [
+                    "x",
+                    "y",
+                    "w",
+                    "h"
+                  ],
+                  "properties": {
+                    "x": {
+                      "type": "number",
+                      "minimum": 0,
+                      "maximum": 1
+                    },
+                    "y": {
+                      "type": "number",
+                      "minimum": 0,
+                      "maximum": 1
+                    },
+                    "w": {
+                      "type": "number",
+                      "minimum": 0,
+                      "maximum": 1
+                    },
+                    "h": {
+                      "type": "number",
+                      "minimum": 0,
+                      "maximum": 1
+                    }
+                  }
+                },
+                "follow": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "required": [
+                      "t",
+                      "x",
+                      "y",
+                      "w",
+                      "h"
+                    ]
+                  }
+                }
+              }
+            }
+          },
+          "fx": {
+            "type": "array",
+            "maxItems": 24,
+            "items": {
+              "type": "object",
+              "required": [
+                "type",
+                "start_s"
+              ],
+              "properties": {
+                "type": {
+                  "enum": [
+                    "shake",
+                    "zoom_punch",
+                    "flash",
+                    "rgb_split",
+                    "glitch",
+                    "freeze"
+                  ]
+                },
+                "start_s": {
+                  "type": "number",
+                  "minimum": 0
+                },
+                "dur_s": {
+                  "type": "number",
+                  "exclusiveMinimum": 0,
+                  "maximum": 10
+                },
+                "strength": {
+                  "type": "number",
+                  "minimum": 0,
+                  "maximum": 2
+                },
+                "auto": {
+                  "type": "boolean"
+                }
+              }
+            }
+          },
+          "underlays": {
+            "type": "array",
+            "maxItems": 24,
+            "items": {
+              "type": "object",
+              "required": [
+                "template"
+              ],
+              "properties": {
+                "template": {
+                  "enum": [
+                    "title",
+                    "kinetic_text",
+                    "banner",
+                    "image",
+                    "lower_third",
+                    "video",
+                    "counter",
+                    "bar_chart",
+                    "checklist",
+                    "split_compare",
+                    "quote",
+                    "stroke",
+                    "paper_cutout",
+                    "lottie",
+                    "audio_bars",
+                    "meme_text",
+                    "sticker",
+                    "clean_bg",
+                    "clean_card", "potter", "cutaway",
+                    "nt_bg",
+                    "nt_card",
+                    "ext",
+                    "clone"
+                  ]
+                },
+                "props": {
+                  "type": "object"
+                },
+                "start_s": {
+                  "type": "number",
+                  "minimum": 0
+                },
+                "end_s": {
+                  "type": "number",
+                  "minimum": 0
+                },
+                "box": {
+                  "type": "object",
+                  "required": [
+                    "x",
+                    "y",
+                    "w",
+                    "h"
+                  ],
+                  "properties": {
+                    "x": {
+                      "type": "number",
+                      "minimum": 0,
+                      "maximum": 1
+                    },
+                    "y": {
+                      "type": "number",
+                      "minimum": 0,
+                      "maximum": 1
+                    },
+                    "w": {
+                      "type": "number",
+                      "minimum": 0,
+                      "maximum": 1
+                    },
+                    "h": {
+                      "type": "number",
+                      "minimum": 0,
+                      "maximum": 1
+                    }
+                  }
+                },
+                "follow": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "required": [
+                      "t",
+                      "x",
+                      "y",
+                      "w",
+                      "h"
+                    ]
+                  }
+                }
+              }
+            },
+            "description": "graphics drawn UNDER the scene body (e.g. behind a green-screen keyed person)"
+          }
+        }
+      }
+    },
+    "output": {
+      "type": "object",
+      "required": [
+        "width",
+        "height"
+      ],
+      "description": "Optional explicit output size; normally derived from raw video clips.",
+      "properties": {
+        "width": {
+          "type": "integer",
+          "minimum": 256,
+          "maximum": 7680,
+          "multipleOf": 2
+        },
+        "height": {
+          "type": "integer",
+          "minimum": 256,
+          "maximum": 7680,
+          "multipleOf": 2
+        }
+      }
+    },
+    "audio": {
+      "type": "array",
+      "maxItems": 40,
+      "items": {
+        "type": "object",
+        "required": [
+          "src"
+        ],
+        "properties": {
+          "src": {
+            "type": "string"
+          },
+          "at_s": {
+            "type": "number",
+            "minimum": 0
+          },
+          "trim_start_s": {
+            "type": "number",
+            "minimum": 0
+          },
+          "duration_s": {
+            "type": "number",
+            "exclusiveMinimum": 0
+          },
+          "volume": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 1
+          },
+          "fade_in_s": {
+            "type": "number",
+            "minimum": 0
+          },
+          "fade_out_s": {
+            "type": "number",
+            "minimum": 0
+          },
+          "role": {
+            "enum": [
+              "voice",
+              "music",
+              "sfx"
+            ]
+          },
+          "clean": {
+            "type": "boolean",
+            "description": "voice only: run the voice clean-up chain (default true)"
+          },
+          "clean_level": {
+            "enum": [
+              "normal",
+              "light"
+            ]
+          },
+          "duck_gain": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 1
+          },
+          "duck": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "from_s",
+                "to_s"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "audio_target_lufs": {
+      "type": "number",
+      "minimum": -40,
+      "maximum": -5
+    },
+    "captions": {
+      "type": "array",
+      "maxItems": 2000,
+      "items": {
+        "type": "object",
+        "required": [
+          "text",
+          "start_s",
+          "end_s"
+        ],
+        "properties": {
+          "text": {
+            "type": "string"
+          },
+          "start_s": {
+            "type": "number",
+            "minimum": 0
+          },
+          "end_s": {
+            "type": "number",
+            "minimum": 0
+          },
+          "words": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "text",
+                "start_s",
+                "end_s"
+              ],
+              "properties": {
+                "text": {
+                  "type": "string"
+                },
+                "start_s": {
+                  "type": "number",
+                  "minimum": 0
+                },
+                "end_s": {
+                  "type": "number",
+                  "minimum": 0
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "caption_style": {
+      "type": "object",
+      "properties": {
+        "position": {
+          "enum": [
+            "bottom",
+            "center",
+            "top"
+          ]
+        },
+        "max_words": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 8
+        },
+        "highlight": {
+          "type": "string"
+        },
+        "size": {
+          "type": "number",
+          "minimum": 0.4,
+          "maximum": 2.5
+        },
+        "look": {
+          "enum": [
+            "clean",
+            "ext",
+            "nt",
+            "tiktok"
+          ],
+          "description": "clean = dark bold word on light page, no stroke (ref reel-Dfj6PH9tIBB); nt = white bold, spoken word heavy (neuraltech.ai)"
+        },
+        "y": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1,
+          "description": "clean look: centre of the caption line, fraction of height"
+        },
+        "y_by_time": {
+          "type": "array",
+          "description": "nt look: caption line centre (fraction of height) from a time on",
+          "items": {
+            "type": "object",
+            "required": [
+              "from_s",
+              "y"
+            ],
+            "properties": {
+              "from_s": {
+                "type": "number",
+                "minimum": 0
+              },
+              "y": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 1
+              }
+            }
+          }
+        },
+        "component": {
+          "type": "string",
+          "description": "look ext: outside caption component (remotion/src/ext/REGISTRY.json), e.g. caption-weight"
+        },
+        "font": {
+          "type": "string",
+          "description": "look ext: Google font family name (@remotion/google-fonts)"
+        },
+        "props": {
+          "type": "object",
+          "description": "look ext: props passed to the caption component (fontSize, fontWeight, color...)"
+        },
+        "max_width": {
+          "type": "number",
+          "minimum": 0.3,
+          "maximum": 1,
+          "description": "ext look: caption block width, fraction of frame width (wraps to lines)"
+        }
+      }
+    },
+    "step_fps": {
+      "type": "number",
+      "minimum": 4,
+      "maximum": 24
+    },
+    "texture": {
+      "type": "object",
+      "required": [
+        "src"
+      ],
+      "properties": {
+        "src": {
+          "type": "string"
+        },
+        "opacity": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "blend": {
+          "enum": [
+            "multiply",
+            "overlay",
+            "soft-light"
+          ]
+        }
+      }
+    },
+    "grade": {
+      "type": "object",
+      "description": "Colour grade of the FOOTAGE and pictures (never text/graphics). Default when absent = auto.",
+      "additionalProperties": false,
+      "properties": {
+        "mode": {
+          "enum": [
+            "auto",
+            "natural",
+            "off"
+          ]
+        },
+        "ref": {
+          "type": "string",
+          "description": "Drive path of a reel's grade.json (the look to match)"
+        },
+        "strength": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        }
+      }
+    },
+    "vignette": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 1
+    },
+    "grain_src": {
+      "type": "string"
+    },
+    "protocol": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "digest",
+        "kind",
+        "reference"
+      ],
+      "properties": {
+        "digest": {
+          "type": "string"
+        },
+        "kind": {
+          "enum": [
+            "sample",
+            "full"
+          ]
+        },
+        "reference": {
+          "type": "string"
+        },
+        "reference_reason": {
+          "type": "string"
+        },
+        "sample_job": {
+          "type": "string"
+        },
+        "clone": {
+          "type": "object",
+          "required": [
+            "reel",
+            "ref_video",
+            "shots"
+          ],
+          "properties": {
+            "reel": {
+              "type": "string"
+            },
+            "ref_video": {
+              "type": "string"
+            },
+            "min_score": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 1
+            },
+            "shots": {
+              "type": "array",
+              "minItems": 1,
+              "items": {
+                "type": "object",
+                "required": [
+                  "out",
+                  "ref"
+                ],
+                "properties": {
+                  "out": {
+                    "type": "array",
+                    "items": {
+                      "type": "number"
+                    },
+                    "minItems": 2,
+                    "maxItems": 2
+                  },
+                  "ref": {
+                    "type": "array",
+                    "items": {
+                      "type": "number"
+                    },
+                    "minItems": 2,
+                    "maxItems": 2
+                  },
+                  "what": {
+                    "type": "string"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "grade_off_reason": {
+          "type": "string"
+        },
+        "sample_skip": {
+          "type": "string",
+          "minLength": 12,
+          "description": "full plan without a sample: Faiz's own words in chat asking to skip it"
+        }
+      }
+    },
+    "gl": {
+      "enum": [
+        "swangle",
+        "angle",
+        "egl",
+        "swiftshader",
+        "vulkan"
+      ],
+      "description": "Chromium GL backend for @remotion/effects (WebGL). CPU worker: swangle."
+    }
+  }
+}

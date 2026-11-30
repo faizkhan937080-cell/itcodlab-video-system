@@ -1,0 +1,2184 @@
+{
+ "type": "corpus",
+ "schema_version": 2,
+ "dna_type": "editing",
+ "creator": "sansser.ai",
+ "n_videos": 7,
+ "job_ids": [
+  "reel-DfMDZKfNER2",
+  "reel-DfBQ1AgOC1S",
+  "reel-Dfi6kGuOemV",
+  "reel-DgNJdLjB5Mq",
+  "reel-DfuYIvZA4Cd",
+  "reel-DfkbSDuB04k",
+  "reel-DfzNJuKB5PA"
+ ],
+ "fields": {
+  "color.grade.brightness_mean": {
+   "kind": "number",
+   "n": 7,
+   "median": 0.905,
+   "mean": 0.783,
+   "p25": 0.777,
+   "p75": 0.932,
+   "min": 0.218,
+   "max": 0.943,
+   "cv": 0.317,
+   "coverage": 1.0
+  },
+  "color.grade.contrast": {
+   "kind": "word",
+   "n": 7,
+   "mode": "low",
+   "agreement": 0.571,
+   "top": [
+    [
+     "low",
+     4
+    ],
+    [
+     "high",
+     2
+    ],
+    [
+     "medium",
+     1
+    ]
+   ],
+   "coverage": 1.0
+  },
+  "color.grade.look": {
+   "kind": "word",
+   "n": 1,
+   "mode": "flat clean white ui, no grade",
+   "agreement": 1.0,
+   "top": [
+    [
+     "flat clean white ui, no grade",
+     1
+    ]
+   ],
+   "coverage": 0.143
+  },
+  "color.grade.saturation_mean": {
+   "kind": "number",
+   "n": 7,
+   "median": 0.035,
+   "mean": 0.148,
+   "p25": 0.032,
+   "p75": 0.116,
+   "min": 0.025,
+   "max": 0.679,
+   "cv": 1.513,
+   "coverage": 1.0
+  },
+  "color.grade.temperature": {
+   "kind": "word",
+   "n": 7,
+   "mode": "neutral",
+   "agreement": 0.714,
+   "top": [
+    [
+     "neutral",
+     5
+    ],
+    [
+     "warm",
+     1
+    ],
+    [
+     "cool",
+     1
+    ]
+   ],
+   "coverage": 1.0
+  },
+  "color.palette[#06140E].hex": {
+   "kind": "word",
+   "n": 1,
+   "mode": "#06140e",
+   "agreement": 1.0,
+   "top": [
+    [
+     "#06140e",
+     1
+    ]
+   ],
+   "coverage": 0.143
+  },
+  "color.palette[#06140E].share": {
+   "kind": "number",
+   "n": 1,
+   "median": 0.55,
+   "mean": 0.55,
+   "p25": 0.55,
+   "p75": 0.55,
+   "min": 0.55,
+   "max": 0.55,
+   "cv": 0.0,
+   "coverage": 0.143
+  },
+  "color.palette[#101416].hex": {
+   "kind": "word",
+   "n": 1,
+   "mode": "#101416",
+   "agreement": 1.0,
+   "top": [
+    [
+     "#101416",
+     1
+    ]
+   ],
+   "coverage": 0.143
+  },
+  "color.palette[#101416].share": {
+   "kind": "number",
+   "n": 1,
+   "median": 0.073,
+   "mean": 0.073,
+   "p25": 0.073,
+   "p75": 0.073,
+   "min": 0.073,
+   "max": 0.073,
+   "cv": 0.0,
+   "coverage": 0.143
+  },
+  "color.palette[#111516].hex": {
+   "kind": "word",
+   "n": 1,
+   "mode": "#111516",
+   "agreement": 1.0,
+   "top": [
+    [
+     "#111516",
+     1
+    ]
+   ],
+   "coverage": 0.143
+  },
+  "color.palette[#111516].share": {
+   "kind": "number",
+   "n": 1,
+   "median": 0.072,
+   "mean": 0.072,
+   "p25": 0.072,
+   "p75": 0.072,
+   "min": 0.072,
+   "max": 0.072,
+   "cv": 0.0,
+   "coverage": 0.143
+  },
+  "color.palette[#121617].hex": {
+   "kind": "word",
+   "n": 1,
+   "mode": "#121617",
+   "agreement": 1.0,
+   "top": [
+    [
+     "#121617",
+     1
+    ]
+   ],
+   "coverage": 0.143
+  },
+  "color.palette[#121617].share": {
+   "kind": "number",
+   "n": 1,
+   "median": 0.073,
+   "mean": 0.073,
+   "p25": 0.073,
+   "p75": 0.073,
+   "min": 0.073,
+   "max": 0.073,
+   "cv": 0.0,
+   "coverage": 0.143
+  },
+  "color.palette[#181C18].hex": {
+   "kind": "word",
+   "n": 1,
+   "mode": "#181c18",
+   "agreement": 1.0,
+   "top": [
+    [
+     "#181c18",
+     1
+    ]
+   ],
+   "coverage": 0.143
+  },
+  "color.palette[#181C18].share": {
+   "kind": "number",
+   "n": 1,
+   "median": 0.035,
+   "mean": 0.035,
+   "p25": 0.035,
+   "p75": 0.035,
+   "min": 0.035,
+   "max": 0.035,
+   "cv": 0.0,
+   "coverage": 0.143
+  },
+  "color.palette[#201D21].hex": {
+   "kind": "word",
+   "n": 1,
+   "mode": "#201d21",
+   "agreement": 1.0,
+   "top": [
+    [
+     "#201d21",
+     1
+    ]
+   ],
+   "coverage": 0.143
+  },
+  "color.palette[#201D21].share": {
+   "kind": "number",
+   "n": 1,
+   "median": 0.182,
+   "mean": 0.182,
+   "p25": 0.182,
+   "p75": 0.182,
+   "min": 0.182,
+   "max": 0.182,
+   "cv": 0.0,
+   "coverage": 0.143
+  },
+  "color.palette[#414345].hex": {
+   "kind": "word",
+   "n": 1,
+   "mode": "#414345",
+   "agreement": 1.0,
+   "top": [
+    [
+     "#414345",
+     1
+    ]
+   ],
+   "coverage": 0.143
+  },
+  "color.palette[#414345].share": {
+   "kind": "number",
+   "n": 1,
+   "median": 0.005,
+   "mean": 0.005,
+   "p25": 0.005,
+   "p75": 0.005,
+   "min": 0.005,
+   "max": 0.005,
+   "cv": 0.0,
+   "coverage": 0.143
+  },
+  "color.palette[#427B5C].hex": {
+   "kind": "word",
+   "n": 1,
+   "mode": "#427b5c",
+   "agreement": 1.0,
+   "top": [
+    [
+     "#427b5c",
+     1
+    ]
+   ],
+   "coverage": 0.143
+  },
+  "color.palette[#427B5C].share": {
+   "kind": "number",
+   "n": 1,
+   "median": 0.247,
+   "mean": 0.247,
+   "p25": 0.247,
+   "p75": 0.247,
+   "min": 0.247,
+   "max": 0.247,
+   "cv": 0.0,
+   "coverage": 0.143
+  },
+  "color.palette[#87A99C].hex": {
+   "kind": "word",
+   "n": 1,
+   "mode": "#87a99c",
+   "agreement": 1.0,
+   "top": [
+    [
+     "#87a99c",
+     1
+    ]
+   ],
+   "coverage": 0.143
+  },
+  "color.palette[#87A99C].share": {
+   "kind": "number",
+   "n": 1,
+   "median": 0.025,
+   "mean": 0.025,
+   "p25": 0.025,
+   "p75": 0.025,
+   "min": 0.025,
+   "max": 0.025,
+   "cv": 0.0,
+   "coverage": 0.143
+  },
+  "color.palette[#A09BA3].hex": {
+   "kind": "word",
+   "n": 1,
+   "mode": "#a09ba3",
+   "agreement": 1.0,
+   "top": [
+    [
+     "#a09ba3",
+     1
+    ]
+   ],
+   "coverage": 0.143
+  },
+  "color.palette[#A09BA3].share": {
+   "kind": "number",
+   "n": 1,
+   "median": 0.011,
+   "mean": 0.011,
+   "p25": 0.011,
+   "p75": 0.011,
+   "min": 0.011,
+   "max": 0.011,
+   "cv": 0.0,
+   "coverage": 0.143
+  },
+  "color.palette[#A7A9A8].hex": {
+   "kind": "word",
+   "n": 1,
+   "mode": "#a7a9a8",
+   "agreement": 1.0,
+   "top": [
+    [
+     "#a7a9a8",
+     1
+    ]
+   ],
+   "coverage": 0.143
+  },
+  "color.palette[#A7A9A8].share": {
+   "kind": "number",
+   "n": 1,
+   "median": 0.08,
+   "mean": 0.08,
+   "p25": 0.08,
+   "p75": 0.08,
+   "min": 0.08,
+   "max": 0.08,
+   "cv": 0.0,
+   "coverage": 0.143
+  },
+  "color.palette[#ACA8A7].hex": {
+   "kind": "word",
+   "n": 1,
+   "mode": "#aca8a7",
+   "agreement": 1.0,
+   "top": [
+    [
+     "#aca8a7",
+     1
+    ]
+   ],
+   "coverage": 0.143
+  },
+  "color.palette[#ACA8A7].share": {
+   "kind": "number",
+   "n": 1,
+   "median": 0.012,
+   "mean": 0.012,
+   "p25": 0.012,
+   "p75": 0.012,
+   "min": 0.012,
+   "max": 0.012,
+   "cv": 0.0,
+   "coverage": 0.143
+  },
+  "color.palette[#B3ADAD].hex": {
+   "kind": "word",
+   "n": 1,
+   "mode": "#b3adad",
+   "agreement": 1.0,
+   "top": [
+    [
+     "#b3adad",
+     1
+    ]
+   ],
+   "coverage": 0.143
+  },
+  "color.palette[#B3ADAD].share": {
+   "kind": "number",
+   "n": 1,
+   "median": 0.029,
+   "mean": 0.029,
+   "p25": 0.029,
+   "p75": 0.029,
+   "min": 0.029,
+   "max": 0.029,
+   "cv": 0.0,
+   "coverage": 0.143
+  },
+  "color.palette[#C4C3BF].hex": {
+   "kind": "word",
+   "n": 1,
+   "mode": "#c4c3bf",
+   "agreement": 1.0,
+   "top": [
+    [
+     "#c4c3bf",
+     1
+    ]
+   ],
+   "coverage": 0.143
+  },
+  "color.palette[#C4C3BF].share": {
+   "kind": "number",
+   "n": 1,
+   "median": 0.036,
+   "mean": 0.036,
+   "p25": 0.036,
+   "p75": 0.036,
+   "min": 0.036,
+   "max": 0.036,
+   "cv": 0.0,
+   "coverage": 0.143
+  },
+  "color.palette[#C7D8D2].hex": {
+   "kind": "word",
+   "n": 1,
+   "mode": "#c7d8d2",
+   "agreement": 1.0,
+   "top": [
+    [
+     "#c7d8d2",
+     1
+    ]
+   ],
+   "coverage": 0.143
+  },
+  "color.palette[#C7D8D2].share": {
+   "kind": "number",
+   "n": 1,
+   "median": 0.018,
+   "mean": 0.018,
+   "p25": 0.018,
+   "p75": 0.018,
+   "min": 0.018,
+   "max": 0.018,
+   "cv": 0.0,
+   "coverage": 0.143
+  },
+  "color.palette[#CCD6D1].hex": {
+   "kind": "word",
+   "n": 1,
+   "mode": "#ccd6d1",
+   "agreement": 1.0,
+   "top": [
+    [
+     "#ccd6d1",
+     1
+    ]
+   ],
+   "coverage": 0.143
+  },
+  "color.palette[#CCD6D1].share": {
+   "kind": "number",
+   "n": 1,
+   "median": 0.102,
+   "mean": 0.102,
+   "p25": 0.102,
+   "p75": 0.102,
+   "min": 0.102,
+   "max": 0.102,
+   "cv": 0.0,
+   "coverage": 0.143
+  },
+  "color.palette[#CDD5CB].hex": {
+   "kind": "word",
+   "n": 1,
+   "mode": "#cdd5cb",
+   "agreement": 1.0,
+   "top": [
+    [
+     "#cdd5cb",
+     1
+    ]
+   ],
+   "coverage": 0.143
+  },
+  "color.palette[#CDD5CB].share": {
+   "kind": "number",
+   "n": 1,
+   "median": 0.203,
+   "mean": 0.203,
+   "p25": 0.203,
+   "p75": 0.203,
+   "min": 0.203,
+   "max": 0.203,
+   "cv": 0.0,
+   "coverage": 0.143
+  },
+  "color.palette[#D5DAD3].hex": {
+   "kind": "word",
+   "n": 1,
+   "mode": "#d5dad3",
+   "agreement": 1.0,
+   "top": [
+    [
+     "#d5dad3",
+     1
+    ]
+   ],
+   "coverage": 0.143
+  },
+  "color.palette[#D5DAD3].share": {
+   "kind": "number",
+   "n": 1,
+   "median": 0.017,
+   "mean": 0.017,
+   "p25": 0.017,
+   "p75": 0.017,
+   "min": 0.017,
+   "max": 0.017,
+   "cv": 0.0,
+   "coverage": 0.143
+  },
+  "color.palette[#D68268].hex": {
+   "kind": "word",
+   "n": 1,
+   "mode": "#d68268",
+   "agreement": 1.0,
+   "top": [
+    [
+     "#d68268",
+     1
+    ]
+   ],
+   "coverage": 0.143
+  },
+  "color.palette[#D68268].share": {
+   "kind": "number",
+   "n": 1,
+   "median": 0.019,
+   "mean": 0.019,
+   "p25": 0.019,
+   "p75": 0.019,
+   "min": 0.019,
+   "max": 0.019,
+   "cv": 0.0,
+   "coverage": 0.143
+  },
+  "color.palette[#DDDAE1].hex": {
+   "kind": "word",
+   "n": 1,
+   "mode": "#dddae1",
+   "agreement": 1.0,
+   "top": [
+    [
+     "#dddae1",
+     1
+    ]
+   ],
+   "coverage": 0.143
+  },
+  "color.palette[#DDDAE1].share": {
+   "kind": "number",
+   "n": 1,
+   "median": 0.076,
+   "mean": 0.076,
+   "p25": 0.076,
+   "p75": 0.076,
+   "min": 0.076,
+   "max": 0.076,
+   "cv": 0.0,
+   "coverage": 0.143
+  },
+  "color.palette[#EFEFEA].hex": {
+   "kind": "word",
+   "n": 1,
+   "mode": "#efefea",
+   "agreement": 1.0,
+   "top": [
+    [
+     "#efefea",
+     1
+    ]
+   ],
+   "coverage": 0.143
+  },
+  "color.palette[#EFEFEA].share": {
+   "kind": "number",
+   "n": 1,
+   "median": 0.257,
+   "mean": 0.257,
+   "p25": 0.257,
+   "p75": 0.257,
+   "min": 0.257,
+   "max": 0.257,
+   "cv": 0.0,
+   "coverage": 0.143
+  },
+  "color.palette[#F1F2ED].hex": {
+   "kind": "word",
+   "n": 1,
+   "mode": "#f1f2ed",
+   "agreement": 1.0,
+   "top": [
+    [
+     "#f1f2ed",
+     1
+    ]
+   ],
+   "coverage": 0.143
+  },
+  "color.palette[#F1F2ED].share": {
+   "kind": "number",
+   "n": 1,
+   "median": 0.647,
+   "mean": 0.647,
+   "p25": 0.647,
+   "p75": 0.647,
+   "min": 0.647,
+   "max": 0.647,
+   "cv": 0.0,
+   "coverage": 0.143
+  },
+  "color.palette[#F5F8F5].hex": {
+   "kind": "word",
+   "n": 1,
+   "mode": "#f5f8f5",
+   "agreement": 1.0,
+   "top": [
+    [
+     "#f5f8f5",
+     1
+    ]
+   ],
+   "coverage": 0.143
+  },
+  "color.palette[#F5F8F5].share": {
+   "kind": "number",
+   "n": 1,
+   "median": 0.738,
+   "mean": 0.738,
+   "p25": 0.738,
+   "p75": 0.738,
+   "min": 0.738,
+   "max": 0.738,
+   "cv": 0.0,
+   "coverage": 0.143
+  },
+  "color.palette[#F5F9F8].hex": {
+   "kind": "word",
+   "n": 1,
+   "mode": "#f5f9f8",
+   "agreement": 1.0,
+   "top": [
+    [
+     "#f5f9f8",
+     1
+    ]
+   ],
+   "coverage": 0.143
+  },
+  "color.palette[#F5F9F8].share": {
+   "kind": "number",
+   "n": 1,
+   "median": 0.095,
+   "mean": 0.095,
+   "p25": 0.095,
+   "p75": 0.095,
+   "min": 0.095,
+   "max": 0.095,
+   "cv": 0.0,
+   "coverage": 0.143
+  },
+  "color.palette[#F6F9F8].hex": {
+   "kind": "word",
+   "n": 1,
+   "mode": "#f6f9f8",
+   "agreement": 1.0,
+   "top": [
+    [
+     "#f6f9f8",
+     1
+    ]
+   ],
+   "coverage": 0.143
+  },
+  "color.palette[#F6F9F8].share": {
+   "kind": "number",
+   "n": 1,
+   "median": 0.873,
+   "mean": 0.873,
+   "p25": 0.873,
+   "p75": 0.873,
+   "min": 0.873,
+   "max": 0.873,
+   "cv": 0.0,
+   "coverage": 0.143
+  },
+  "color.palette[#F85F31].hex": {
+   "kind": "word",
+   "n": 1,
+   "mode": "#f85f31",
+   "agreement": 1.0,
+   "top": [
+    [
+     "#f85f31",
+     1
+    ]
+   ],
+   "coverage": 0.143
+  },
+  "color.palette[#F85F31].share": {
+   "kind": "number",
+   "n": 1,
+   "median": 0.011,
+   "mean": 0.011,
+   "p25": 0.011,
+   "p75": 0.011,
+   "min": 0.011,
+   "max": 0.011,
+   "cv": 0.0,
+   "coverage": 0.143
+  },
+  "color.palette[#F8FAF9].hex": {
+   "kind": "word",
+   "n": 1,
+   "mode": "#f8faf9",
+   "agreement": 1.0,
+   "top": [
+    [
+     "#f8faf9",
+     1
+    ]
+   ],
+   "coverage": 0.143
+  },
+  "color.palette[#F8FAF9].share": {
+   "kind": "number",
+   "n": 1,
+   "median": 0.093,
+   "mean": 0.093,
+   "p25": 0.093,
+   "p75": 0.093,
+   "min": 0.093,
+   "max": 0.093,
+   "cv": 0.0,
+   "coverage": 0.143
+  },
+  "color.palette[#F8FBFA].hex": {
+   "kind": "word",
+   "n": 1,
+   "mode": "#f8fbfa",
+   "agreement": 1.0,
+   "top": [
+    [
+     "#f8fbfa",
+     1
+    ]
+   ],
+   "coverage": 0.143
+  },
+  "color.palette[#F8FBFA].share": {
+   "kind": "number",
+   "n": 1,
+   "median": 0.138,
+   "mean": 0.138,
+   "p25": 0.138,
+   "p75": 0.138,
+   "min": 0.138,
+   "max": 0.138,
+   "cv": 0.0,
+   "coverage": 0.143
+  },
+  "color.palette[#FBFBFB].hex": {
+   "kind": "word",
+   "n": 1,
+   "mode": "#fbfbfb",
+   "agreement": 1.0,
+   "top": [
+    [
+     "#fbfbfb",
+     1
+    ]
+   ],
+   "coverage": 0.143
+  },
+  "color.palette[#FBFBFB].share": {
+   "kind": "number",
+   "n": 1,
+   "median": 0.095,
+   "mean": 0.095,
+   "p25": 0.095,
+   "p75": 0.095,
+   "min": 0.095,
+   "max": 0.095,
+   "cv": 0.0,
+   "coverage": 0.143
+  },
+  "color.palette[#FCFCFC].hex": {
+   "kind": "word",
+   "n": 1,
+   "mode": "#fcfcfc",
+   "agreement": 1.0,
+   "top": [
+    [
+     "#fcfcfc",
+     1
+    ]
+   ],
+   "coverage": 0.143
+  },
+  "color.palette[#FCFCFC].share": {
+   "kind": "number",
+   "n": 1,
+   "median": 0.384,
+   "mean": 0.384,
+   "p25": 0.384,
+   "p75": 0.384,
+   "min": 0.384,
+   "max": 0.384,
+   "cv": 0.0,
+   "coverage": 0.143
+  },
+  "color.palette[#FCFDFD].hex": {
+   "kind": "word",
+   "n": 1,
+   "mode": "#fcfdfd",
+   "agreement": 1.0,
+   "top": [
+    [
+     "#fcfdfd",
+     1
+    ]
+   ],
+   "coverage": 0.143
+  },
+  "color.palette[#FCFDFD].share": {
+   "kind": "number",
+   "n": 1,
+   "median": 0.172,
+   "mean": 0.172,
+   "p25": 0.172,
+   "p75": 0.172,
+   "min": 0.172,
+   "max": 0.172,
+   "cv": 0.0,
+   "coverage": 0.143
+  },
+  "color.palette[#FCFEFD].hex": {
+   "kind": "word",
+   "n": 1,
+   "mode": "#fcfefd",
+   "agreement": 1.0,
+   "top": [
+    [
+     "#fcfefd",
+     1
+    ]
+   ],
+   "coverage": 0.143
+  },
+  "color.palette[#FCFEFD].share": {
+   "kind": "number",
+   "n": 1,
+   "median": 0.332,
+   "mean": 0.332,
+   "p25": 0.332,
+   "p75": 0.332,
+   "min": 0.332,
+   "max": 0.332,
+   "cv": 0.0,
+   "coverage": 0.143
+  },
+  "color.palette[#FDFDFD].hex": {
+   "kind": "word",
+   "n": 1,
+   "mode": "#fdfdfd",
+   "agreement": 1.0,
+   "top": [
+    [
+     "#fdfdfd",
+     1
+    ]
+   ],
+   "coverage": 0.143
+  },
+  "color.palette[#FDFDFD].share": {
+   "kind": "number",
+   "n": 1,
+   "median": 0.801,
+   "mean": 0.801,
+   "p25": 0.801,
+   "p75": 0.801,
+   "min": 0.801,
+   "max": 0.801,
+   "cv": 0.0,
+   "coverage": 0.143
+  },
+  "cut_rhythm.asl_s": {
+   "kind": "number",
+   "n": 7,
+   "median": 29.209,
+   "mean": 27.345,
+   "p25": 17.351,
+   "p75": 36.021,
+   "min": 3.365,
+   "max": 52.1,
+   "cv": 0.547,
+   "coverage": 1.0
+  },
+  "cut_rhythm.beat_synced_share": {
+   "kind": "number",
+   "n": 4,
+   "median": 0.0,
+   "mean": 0.025,
+   "p25": 0.0,
+   "p75": 0.025,
+   "min": 0.0,
+   "max": 0.1,
+   "cv": 1.732,
+   "coverage": 0.571
+  },
+  "cut_rhythm.cuts_per_min": {
+   "kind": "number",
+   "n": 7,
+   "median": 1.03,
+   "mean": 3.077,
+   "p25": 0.0,
+   "p75": 2.15,
+   "min": 0.0,
+   "max": 16.21,
+   "cv": 1.768,
+   "coverage": 1.0
+  },
+  "cut_rhythm.max_shot_s": {
+   "kind": "number",
+   "n": 7,
+   "median": 32.725,
+   "mean": 33.048,
+   "p25": 24.673,
+   "p75": 45.584,
+   "min": 6.0,
+   "max": 52.1,
+   "cv": 0.462,
+   "coverage": 1.0
+  },
+  "cut_rhythm.median_shot_s": {
+   "kind": "number",
+   "n": 7,
+   "median": 29.209,
+   "mean": 27.438,
+   "p25": 17.742,
+   "p75": 36.021,
+   "min": 3.234,
+   "max": 52.1,
+   "cv": 0.543,
+   "coverage": 1.0
+  },
+  "cut_rhythm.min_shot_s": {
+   "kind": "number",
+   "n": 7,
+   "median": 10.117,
+   "mean": 21.376,
+   "p25": 7.471,
+   "p75": 36.021,
+   "min": 0.434,
+   "max": 52.1,
+   "cv": 0.857,
+   "coverage": 1.0
+  },
+  "cut_rhythm.pace_curve[closing third (47.2-70.8 s)].cuts_per_min": {
+   "kind": "number",
+   "n": 1,
+   "median": 5.09,
+   "mean": 5.09,
+   "p25": 5.09,
+   "p75": 5.09,
+   "min": 5.09,
+   "max": 5.09,
+   "cv": 0.0,
+   "coverage": 0.143
+  },
+  "cut_rhythm.pace_curve[closing third (47.2-70.8 s)].part": {
+   "kind": "word",
+   "n": 1,
+   "mode": "closing third (47.2-70.8 s)",
+   "agreement": 1.0,
+   "top": [
+    [
+     "closing third (47.2-70.8 s)",
+     1
+    ]
+   ],
+   "coverage": 0.143
+  },
+  "cut_rhythm.pace_curve[closing third].cuts_per_min": {
+   "kind": "number",
+   "n": 2,
+   "median": 0.0,
+   "mean": 0.0,
+   "p25": 0.0,
+   "p75": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "cv": 0.0,
+   "coverage": 0.286
+  },
+  "cut_rhythm.pace_curve[closing third].part": {
+   "kind": "word",
+   "n": 2,
+   "mode": "closing third",
+   "agreement": 1.0,
+   "top": [
+    [
+     "closing third",
+     2
+    ]
+   ],
+   "coverage": 0.286
+  },
+  "cut_rhythm.pace_curve[closing].cuts_per_min": {
+   "kind": "number",
+   "n": 4,
+   "median": 0.0,
+   "mean": 3.65,
+   "p25": 0.0,
+   "p75": 3.65,
+   "min": 0.0,
+   "max": 14.6,
+   "cv": 1.732,
+   "coverage": 0.571
+  },
+  "cut_rhythm.pace_curve[closing].part": {
+   "kind": "word",
+   "n": 4,
+   "mode": "closing",
+   "agreement": 1.0,
+   "top": [
+    [
+     "closing",
+     4
+    ]
+   ],
+   "coverage": 0.571
+  },
+  "cut_rhythm.pace_curve[middle third (23.6-47.2 s)].cuts_per_min": {
+   "kind": "number",
+   "n": 1,
+   "median": 0.0,
+   "mean": 0.0,
+   "p25": 0.0,
+   "p75": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "cv": 0.0,
+   "coverage": 0.143
+  },
+  "cut_rhythm.pace_curve[middle third (23.6-47.2 s)].part": {
+   "kind": "word",
+   "n": 1,
+   "mode": "middle third (23.6-47.2 s)",
+   "agreement": 1.0,
+   "top": [
+    [
+     "middle third (23.6-47.2 s)",
+     1
+    ]
+   ],
+   "coverage": 0.143
+  },
+  "cut_rhythm.pace_curve[middle third].cuts_per_min": {
+   "kind": "number",
+   "n": 2,
+   "median": 0.0,
+   "mean": 0.0,
+   "p25": 0.0,
+   "p75": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "cv": 0.0,
+   "coverage": 0.286
+  },
+  "cut_rhythm.pace_curve[middle third].part": {
+   "kind": "word",
+   "n": 2,
+   "mode": "middle third",
+   "agreement": 1.0,
+   "top": [
+    [
+     "middle third",
+     2
+    ]
+   ],
+   "coverage": 0.286
+  },
+  "cut_rhythm.pace_curve[middle].cuts_per_min": {
+   "kind": "number",
+   "n": 4,
+   "median": 0.0,
+   "mean": 2.425,
+   "p25": 0.0,
+   "p75": 2.425,
+   "min": 0.0,
+   "max": 9.7,
+   "cv": 1.732,
+   "coverage": 0.571
+  },
+  "cut_rhythm.pace_curve[middle].part": {
+   "kind": "word",
+   "n": 4,
+   "mode": "middle",
+   "agreement": 1.0,
+   "top": [
+    [
+     "middle",
+     4
+    ]
+   ],
+   "coverage": 0.571
+  },
+  "cut_rhythm.pace_curve[opening third (0-23.6 s)].cuts_per_min": {
+   "kind": "number",
+   "n": 1,
+   "median": 2.54,
+   "mean": 2.54,
+   "p25": 2.54,
+   "p75": 2.54,
+   "min": 2.54,
+   "max": 2.54,
+   "cv": 0.0,
+   "coverage": 0.143
+  },
+  "cut_rhythm.pace_curve[opening third (0-23.6 s)].part": {
+   "kind": "word",
+   "n": 1,
+   "mode": "opening third (0-23.6 s)",
+   "agreement": 1.0,
+   "top": [
+    [
+     "opening third (0-23.6 s)",
+     1
+    ]
+   ],
+   "coverage": 0.143
+  },
+  "cut_rhythm.pace_curve[opening third].cuts_per_min": {
+   "kind": "number",
+   "n": 2,
+   "median": 0.0,
+   "mean": 0.0,
+   "p25": 0.0,
+   "p75": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "cv": 0.0,
+   "coverage": 0.286
+  },
+  "cut_rhythm.pace_curve[opening third].part": {
+   "kind": "word",
+   "n": 2,
+   "mode": "opening third",
+   "agreement": 1.0,
+   "top": [
+    [
+     "opening third",
+     2
+    ]
+   ],
+   "coverage": 0.286
+  },
+  "cut_rhythm.pace_curve[opening].cuts_per_min": {
+   "kind": "number",
+   "n": 4,
+   "median": 4.185,
+   "mean": 8.168,
+   "p25": 2.31,
+   "p75": 10.043,
+   "min": 0.0,
+   "max": 24.3,
+   "cv": 1.163,
+   "coverage": 0.571
+  },
+  "cut_rhythm.pace_curve[opening].part": {
+   "kind": "word",
+   "n": 4,
+   "mode": "opening",
+   "agreement": 1.0,
+   "top": [
+    [
+     "opening",
+     4
+    ]
+   ],
+   "coverage": 0.571
+  },
+  "cut_rhythm.std_shot_s": {
+   "kind": "number",
+   "n": 7,
+   "median": 1.604,
+   "mean": 5.436,
+   "p25": 0.0,
+   "p75": 6.903,
+   "min": 0.0,
+   "max": 22.642,
+   "cv": 1.397,
+   "coverage": 1.0
+  },
+  "format.aspect": {
+   "kind": "word",
+   "n": 7,
+   "mode": "9:16",
+   "agreement": 1.0,
+   "top": [
+    [
+     "9:16",
+     7
+    ]
+   ],
+   "coverage": 1.0
+  },
+  "format.duration_s": {
+   "kind": "number",
+   "n": 7,
+   "median": 39.317,
+   "mean": 46.338,
+   "p25": 35.509,
+   "p75": 55.258,
+   "min": 32.725,
+   "max": 70.792,
+   "cv": 0.288,
+   "coverage": 1.0
+  },
+  "format.fps": {
+   "kind": "number",
+   "n": 7,
+   "median": 60.0,
+   "mean": 49.714,
+   "p25": 42.0,
+   "p75": 60.0,
+   "min": 24.0,
+   "max": 60.0,
+   "cv": 0.327,
+   "coverage": 1.0
+  },
+  "format.height": {
+   "kind": "number",
+   "n": 7,
+   "median": 1920.0,
+   "mean": 1920.0,
+   "p25": 1920.0,
+   "p75": 1920.0,
+   "min": 1920.0,
+   "max": 1920.0,
+   "cv": 0.0,
+   "coverage": 1.0
+  },
+  "format.orientation": {
+   "kind": "word",
+   "n": 7,
+   "mode": "portrait",
+   "agreement": 1.0,
+   "top": [
+    [
+     "portrait",
+     7
+    ]
+   ],
+   "coverage": 1.0
+  },
+  "format.width": {
+   "kind": "number",
+   "n": 7,
+   "median": 1080.0,
+   "mean": 1080.0,
+   "p25": 1080.0,
+   "p75": 1080.0,
+   "min": 1080.0,
+   "max": 1080.0,
+   "cv": 0.0,
+   "coverage": 1.0
+  },
+  "layout.framing_notes": {
+   "kind": "word",
+   "n": 1,
+   "mode": "footer handles stay fixed across the whole reel",
+   "agreement": 1.0,
+   "top": [
+    [
+     "footer handles stay fixed across the whole reel",
+     1
+    ]
+   ],
+   "coverage": 0.143
+  },
+  "layout.orientation": {
+   "kind": "word",
+   "n": 7,
+   "mode": "portrait",
+   "agreement": 1.0,
+   "top": [
+    [
+     "portrait",
+     7
+    ]
+   ],
+   "coverage": 1.0
+  },
+  "layout.safe_zones": {
+   "kind": "word",
+   "n": 3,
+   "mode": "logo top ~5%; content card 12-45%; caption ~63%; footer ~81%",
+   "agreement": 1.0,
+   "top": [
+    [
+     "logo top ~5%; content card 12-45%; caption ~63%; footer ~81%",
+     3
+    ]
+   ],
+   "coverage": 0.429
+  },
+  "motion.camera.intensity": {
+   "kind": "word",
+   "n": 7,
+   "mode": "static",
+   "agreement": 0.714,
+   "top": [
+    [
+     "static",
+     5
+    ],
+    [
+     "slow",
+     1
+    ],
+    [
+     "medium",
+     1
+    ]
+   ],
+   "coverage": 1.0
+  },
+  "motion.camera.moves": {
+   "kind": "items",
+   "n": 7,
+   "top": [
+    [
+     "none",
+     0.571
+    ],
+    [
+     "static",
+     0.286
+    ],
+    [
+     "whip-style swipe between scenes (measured)",
+     0.143
+    ],
+    [
+     "lateral dolly along bars",
+     0.143
+    ],
+    [
+     "pull-back to full chart at end",
+     0.143
+    ],
+    [
+     "push-in",
+     0.143
+    ]
+   ],
+   "coverage": 1.0
+  },
+  "motion.elements.easing": {
+   "kind": "word",
+   "n": 1,
+   "mode": "ease in-out camera glide; value labels pop with glow",
+   "agreement": 1.0,
+   "top": [
+    [
+     "ease in-out camera glide; value labels pop with glow",
+     1
+    ]
+   ],
+   "coverage": 0.143
+  },
+  "motion.elements.stagger_s": {
+   "kind": "number",
+   "n": 6,
+   "median": 0.1,
+   "mean": 0.125,
+   "p25": 0.1,
+   "p75": 0.138,
+   "min": 0.1,
+   "max": 0.2,
+   "cv": 0.306,
+   "coverage": 0.857
+  },
+  "motion.elements.typical_duration_s": {
+   "kind": "number",
+   "n": 7,
+   "median": 0.4,
+   "mean": 0.486,
+   "p25": 0.4,
+   "p75": 0.55,
+   "min": 0.3,
+   "max": 0.8,
+   "cv": 0.319,
+   "coverage": 1.0
+  },
+  "motion.speed_ramps": {
+   "kind": "word",
+   "n": 7,
+   "mode": "none seen",
+   "agreement": 0.571,
+   "top": [
+    [
+     "none seen",
+     4
+    ],
+    [
+     "none",
+     3
+    ]
+   ],
+   "coverage": 1.0
+  },
+  "recipe.remotion_templates": {
+   "kind": "items",
+   "n": 7,
+   "top": [
+    [
+     "banner",
+     1.0
+    ],
+    [
+     "kinetic_text",
+     1.0
+    ],
+    [
+     "image",
+     0.857
+    ],
+    [
+     "lower_third",
+     0.429
+    ],
+    [
+     "video",
+     0.429
+    ]
+   ],
+   "coverage": 1.0
+  },
+  "recipe.spring.damping": {
+   "kind": "number",
+   "n": 7,
+   "median": 18.0,
+   "mean": 16.0,
+   "p25": 14.0,
+   "p75": 18.0,
+   "min": 12.0,
+   "max": 18.0,
+   "cv": 0.149,
+   "coverage": 1.0
+  },
+  "recipe.spring.mass": {
+   "kind": "number",
+   "n": 4,
+   "median": 1.0,
+   "mean": 1.0,
+   "p25": 1.0,
+   "p75": 1.0,
+   "min": 1.0,
+   "max": 1.0,
+   "cv": 0.0,
+   "coverage": 0.571
+  },
+  "recipe.spring.note": {
+   "kind": "word",
+   "n": 3,
+   "mode": "estimated, not recoverable",
+   "agreement": 1.0,
+   "top": [
+    [
+     "estimated, not recoverable",
+     3
+    ]
+   ],
+   "coverage": 0.429
+  },
+  "recipe.spring.stiffness": {
+   "kind": "number",
+   "n": 7,
+   "median": 140.0,
+   "mean": 128.571,
+   "p25": 120.0,
+   "p75": 140.0,
+   "min": 100.0,
+   "max": 140.0,
+   "cv": 0.113,
+   "coverage": 1.0
+  },
+  "recipe.typical_scene_s": {
+   "kind": "number",
+   "n": 7,
+   "median": 17.0,
+   "mean": 15.114,
+   "p25": 3.1,
+   "p75": 23.45,
+   "min": 3.0,
+   "max": 32.7,
+   "cv": 0.772,
+   "coverage": 1.0
+  },
+  "shots.broll_share": {
+   "kind": "number",
+   "n": 7,
+   "median": 0.0,
+   "mean": 0.0,
+   "p25": 0.0,
+   "p75": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "cv": 0.0,
+   "coverage": 1.0
+  },
+  "shots.camera_angle": {
+   "kind": "word",
+   "n": 6,
+   "mode": "none: flat designed graphics, no camera",
+   "agreement": 0.5,
+   "top": [
+    [
+     "none: flat designed graphics, no camera",
+     3
+    ],
+    [
+     "none: flat motion-graphics board, no camera footage",
+     1
+    ],
+    [
+     "flat frontal graphic, no camera footage",
+     1
+    ],
+    [
+     "flat frontal vector ui illustrations",
+     1
+    ]
+   ],
+   "coverage": 0.857
+  },
+  "shots.scale_mix.cu": {
+   "kind": "number",
+   "n": 1,
+   "median": 0.0,
+   "mean": 0.0,
+   "p25": 0.0,
+   "p75": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "cv": 0.0,
+   "coverage": 0.143
+  },
+  "shots.scale_mix.ecu": {
+   "kind": "number",
+   "n": 1,
+   "median": 0.0,
+   "mean": 0.0,
+   "p25": 0.0,
+   "p75": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "cv": 0.0,
+   "coverage": 0.143
+  },
+  "shots.scale_mix.ews": {
+   "kind": "number",
+   "n": 1,
+   "median": 1.0,
+   "mean": 1.0,
+   "p25": 1.0,
+   "p75": 1.0,
+   "min": 1.0,
+   "max": 1.0,
+   "cv": 0.0,
+   "coverage": 0.143
+  },
+  "shots.scale_mix.mcu": {
+   "kind": "number",
+   "n": 1,
+   "median": 0.0,
+   "mean": 0.0,
+   "p25": 0.0,
+   "p75": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "cv": 0.0,
+   "coverage": 0.143
+  },
+  "shots.scale_mix.ms": {
+   "kind": "number",
+   "n": 5,
+   "median": 1.0,
+   "mean": 0.74,
+   "p25": 0.7,
+   "p75": 1.0,
+   "min": 0.0,
+   "max": 1.0,
+   "cv": 0.524,
+   "coverage": 0.714
+  },
+  "shots.scale_mix.ws": {
+   "kind": "number",
+   "n": 4,
+   "median": 0.65,
+   "mean": 0.575,
+   "p25": 0.225,
+   "p75": 1.0,
+   "min": 0.0,
+   "max": 1.0,
+   "cv": 0.762,
+   "coverage": 0.571
+  },
+  "shots.screen_recording_share": {
+   "kind": "number",
+   "n": 7,
+   "median": 0.0,
+   "mean": 0.129,
+   "p25": 0.0,
+   "p75": 0.1,
+   "min": 0.0,
+   "max": 0.7,
+   "cv": 1.892,
+   "coverage": 1.0
+  },
+  "text.animation_in": {
+   "kind": "word",
+   "n": 1,
+   "mode": "words blur-in and fade up one by one, active word brighter",
+   "agreement": 1.0,
+   "top": [
+    [
+     "words blur-in and fade up one by one, active word brighter",
+     1
+    ]
+   ],
+   "coverage": 0.143
+  },
+  "text.animation_out": {
+   "kind": "word",
+   "n": 7,
+   "mode": "whole caption line blur-fades out between sentences",
+   "agreement": 0.286,
+   "top": [
+    [
+     "whole caption line blur-fades out between sentences",
+     2
+    ],
+    [
+     "fade",
+     2
+    ],
+    [
+     "replaced at next cut/phrase; some phrases swap in place",
+     1
+    ],
+    [
+     "blur and fade",
+     1
+    ],
+    [
+     "card dissolve/slide out",
+     1
+    ]
+   ],
+   "coverage": 1.0
+  },
+  "text.avg_on_screen_s": {
+   "kind": "number",
+   "n": 7,
+   "median": 1.5,
+   "mean": 1.9,
+   "p25": 1.35,
+   "p75": 2.25,
+   "min": 1.2,
+   "max": 3.4,
+   "cv": 0.394,
+   "coverage": 1.0
+  },
+  "text.case": {
+   "kind": "word",
+   "n": 6,
+   "mode": "sentence case",
+   "agreement": 0.667,
+   "top": [
+    [
+     "sentence case",
+     4
+    ],
+    [
+     "sentence case; tab labels title case",
+     1
+    ],
+    [
+     "sentence case captions, all-caps tracked header pill",
+     1
+    ]
+   ],
+   "coverage": 0.857
+  },
+  "text.font_class": {
+   "kind": "word",
+   "n": 7,
+   "mode": "sans",
+   "agreement": 1.0,
+   "top": [
+    [
+     "sans",
+     7
+    ]
+   ],
+   "coverage": 1.0
+  },
+  "text.position": {
+   "kind": "word",
+   "n": 4,
+   "mode": "caption centered ~63% of frame height; footer links ~81%",
+   "agreement": 0.5,
+   "top": [
+    [
+     "caption centered ~63% of frame height; footer links ~81%",
+     2
+    ],
+    [
+     "top-left aligned, upper ~8-22% of frame",
+     1
+    ],
+    [
+     "tab nav ~12% height, content mid-frame, footer links ~81%",
+     1
+    ]
+   ],
+   "coverage": 0.571
+  },
+  "text.present": {
+   "kind": "bool",
+   "n": 7,
+   "mode": true,
+   "agreement": 1.0,
+   "coverage": 1.0
+  },
+  "text.role": {
+   "kind": "word",
+   "n": 3,
+   "mode": "word-by-word caption + card titles + big numeral",
+   "agreement": 0.667,
+   "top": [
+    [
+     "word-by-word caption + card titles + big numeral",
+     2
+    ],
+    [
+     "karaoke captions plus on-object ui labels",
+     1
+    ]
+   ],
+   "coverage": 0.429
+  },
+  "text.safe_zone_respected": {
+   "kind": "bool",
+   "n": 7,
+   "mode": true,
+   "agreement": 0.571,
+   "coverage": 1.0
+  },
+  "text.size_class": {
+   "kind": "word",
+   "n": 7,
+   "mode": "caption ~4% of frame height; numeral ~8%",
+   "agreement": 0.286,
+   "top": [
+    [
+     "caption ~4% of frame height; numeral ~8%",
+     2
+    ],
+    [
+     "large captions",
+     2
+    ],
+    [
+     "very large (cap height ~5% of frame height)",
+     1
+    ],
+    [
+     "large headline, medium card title, small mono repo",
+     1
+    ],
+    [
+     "titles ~3%, big \"50%\"/\"17\" ~4-6%",
+     1
+    ]
+   ],
+   "coverage": 1.0
+  },
+  "text.weight": {
+   "kind": "word",
+   "n": 7,
+   "mode": "bold captions (~700), light (~300) big numerals",
+   "agreement": 0.286,
+   "top": [
+    [
+     "bold captions (~700), light (~300) big numerals",
+     2
+    ],
+    [
+     "extra-bold/black, tight tracking",
+     1
+    ],
+    [
+     "bold headline, regular body, mono for repo path",
+     1
+    ],
+    [
+     "semibold titles, mono in terminal",
+     1
+    ],
+    [
+     "bold captions, regular labels",
+     1
+    ]
+   ],
+   "coverage": 1.0
+  },
+  "text.words_per_caption": {
+   "kind": "number",
+   "n": 6,
+   "median": 3.5,
+   "mean": 3.583,
+   "p25": 3.0,
+   "p75": 4.0,
+   "min": 3.0,
+   "max": 4.5,
+   "cv": 0.169,
+   "coverage": 0.857
+  },
+  "transitions[dissolve].share": {
+   "kind": "number",
+   "n": 2,
+   "median": 0.834,
+   "mean": 0.834,
+   "p25": 0.75,
+   "p75": 0.917,
+   "min": 0.667,
+   "max": 1.0,
+   "cv": 0.2,
+   "coverage": 0.286
+  },
+  "transitions[dissolve].type": {
+   "kind": "word",
+   "n": 2,
+   "mode": "dissolve",
+   "agreement": 1.0,
+   "top": [
+    [
+     "dissolve",
+     2
+    ]
+   ],
+   "coverage": 0.286
+  },
+  "transitions[dissolve].typical_duration_s": {
+   "kind": "number",
+   "n": 2,
+   "median": 0.5,
+   "mean": 0.5,
+   "p25": 0.5,
+   "p75": 0.5,
+   "min": 0.5,
+   "max": 0.5,
+   "cv": 0.0,
+   "coverage": 0.286
+  },
+  "transitions[hard_cut].share": {
+   "kind": "number",
+   "n": 2,
+   "median": 0.666,
+   "mean": 0.666,
+   "p25": 0.5,
+   "p75": 0.833,
+   "min": 0.333,
+   "max": 1.0,
+   "cv": 0.5,
+   "coverage": 0.286
+  },
+  "transitions[hard_cut].type": {
+   "kind": "word",
+   "n": 2,
+   "mode": "hard_cut",
+   "agreement": 1.0,
+   "top": [
+    [
+     "hard_cut",
+     2
+    ]
+   ],
+   "coverage": 0.286
+  },
+  "transitions[other].share": {
+   "kind": "number",
+   "n": 3,
+   "median": 1.0,
+   "mean": 1.0,
+   "p25": 1.0,
+   "p75": 1.0,
+   "min": 1.0,
+   "max": 1.0,
+   "cv": 0.0,
+   "coverage": 0.429
+  },
+  "transitions[other].type": {
+   "kind": "word",
+   "n": 3,
+   "mode": "other",
+   "agreement": 1.0,
+   "top": [
+    [
+     "other",
+     3
+    ]
+   ],
+   "coverage": 0.429
+  },
+  "transitions[other].typical_duration_s": {
+   "kind": "number",
+   "n": 3,
+   "median": 0.4,
+   "mean": 0.533,
+   "p25": 0.4,
+   "p75": 0.6,
+   "min": 0.4,
+   "max": 0.8,
+   "cv": 0.354,
+   "coverage": 0.429
+  },
+  "transitions[whip_pan].share": {
+   "kind": "number",
+   "n": 1,
+   "median": 1.0,
+   "mean": 1.0,
+   "p25": 1.0,
+   "p75": 1.0,
+   "min": 1.0,
+   "max": 1.0,
+   "cv": 0.0,
+   "coverage": 0.143
+  },
+  "transitions[whip_pan].type": {
+   "kind": "word",
+   "n": 1,
+   "mode": "whip_pan",
+   "agreement": 1.0,
+   "top": [
+    [
+     "whip_pan",
+     1
+    ]
+   ],
+   "coverage": 0.143
+  },
+  "transitions[whip_pan].typical_duration_s": {
+   "kind": "number",
+   "n": 1,
+   "median": 0.3,
+   "mean": 0.3,
+   "p25": 0.3,
+   "p75": 0.3,
+   "min": 0.3,
+   "max": 0.3,
+   "cv": 0.0,
+   "coverage": 0.143
+  }
+ },
+ "signature": [
+  "color.grade.temperature",
+  "format.aspect",
+  "format.height",
+  "format.orientation",
+  "format.width",
+  "layout.orientation",
+  "motion.camera.intensity",
+  "motion.camera.moves",
+  "recipe.remotion_templates",
+  "recipe.spring.damping",
+  "recipe.spring.stiffness",
+  "shots.broll_share",
+  "text.case",
+  "text.font_class",
+  "text.present",
+  "text.words_per_caption"
+ ],
+ "situational": [
+  "color.grade.brightness_mean",
+  "color.grade.contrast",
+  "color.grade.look",
+  "color.grade.saturation_mean",
+  "color.palette[#06140E].hex",
+  "color.palette[#06140E].share",
+  "color.palette[#101416].hex",
+  "color.palette[#101416].share",
+  "color.palette[#111516].hex",
+  "color.palette[#111516].share",
+  "color.palette[#121617].hex",
+  "color.palette[#121617].share",
+  "color.palette[#181C18].hex",
+  "color.palette[#181C18].share",
+  "color.palette[#201D21].hex",
+  "color.palette[#201D21].share",
+  "color.palette[#414345].hex",
+  "color.palette[#414345].share",
+  "color.palette[#427B5C].hex",
+  "color.palette[#427B5C].share",
+  "color.palette[#87A99C].hex",
+  "color.palette[#87A99C].share",
+  "color.palette[#A09BA3].hex",
+  "color.palette[#A09BA3].share",
+  "color.palette[#A7A9A8].hex",
+  "color.palette[#A7A9A8].share",
+  "color.palette[#ACA8A7].hex",
+  "color.palette[#ACA8A7].share",
+  "color.palette[#B3ADAD].hex",
+  "color.palette[#B3ADAD].share",
+  "color.palette[#C4C3BF].hex",
+  "color.palette[#C4C3BF].share",
+  "color.palette[#C7D8D2].hex",
+  "color.palette[#C7D8D2].share",
+  "color.palette[#CCD6D1].hex",
+  "color.palette[#CCD6D1].share",
+  "color.palette[#CDD5CB].hex",
+  "color.palette[#CDD5CB].share",
+  "color.palette[#D5DAD3].hex",
+  "color.palette[#D5DAD3].share",
+  "color.palette[#D68268].hex",
+  "color.palette[#D68268].share",
+  "color.palette[#DDDAE1].hex",
+  "color.palette[#DDDAE1].share",
+  "color.palette[#EFEFEA].hex",
+  "color.palette[#EFEFEA].share",
+  "color.palette[#F1F2ED].hex",
+  "color.palette[#F1F2ED].share",
+  "color.palette[#F5F8F5].hex",
+  "color.palette[#F5F8F5].share",
+  "color.palette[#F5F9F8].hex",
+  "color.palette[#F5F9F8].share",
+  "color.palette[#F6F9F8].hex",
+  "color.palette[#F6F9F8].share",
+  "color.palette[#F85F31].hex",
+  "color.palette[#F85F31].share",
+  "color.palette[#F8FAF9].hex",
+  "color.palette[#F8FAF9].share",
+  "color.palette[#F8FBFA].hex",
+  "color.palette[#F8FBFA].share",
+  "color.palette[#FBFBFB].hex",
+  "color.palette[#FBFBFB].share",
+  "color.palette[#FCFCFC].hex",
+  "color.palette[#FCFCFC].share",
+  "color.palette[#FCFDFD].hex",
+  "color.palette[#FCFDFD].share",
+  "color.palette[#FCFEFD].hex",
+  "color.palette[#FCFEFD].share",
+  "color.palette[#FDFDFD].hex",
+  "color.palette[#FDFDFD].share",
+  "cut_rhythm.asl_s",
+  "cut_rhythm.beat_synced_share",
+  "cut_rhythm.cuts_per_min",
+  "cut_rhythm.max_shot_s",
+  "cut_rhythm.median_shot_s",
+  "cut_rhythm.min_shot_s",
+  "cut_rhythm.pace_curve[closing third (47.2-70.8 s)].cuts_per_min",
+  "cut_rhythm.pace_curve[closing third (47.2-70.8 s)].part",
+  "cut_rhythm.pace_curve[closing third].cuts_per_min",
+  "cut_rhythm.pace_curve[closing third].part",
+  "cut_rhythm.pace_curve[closing].cuts_per_min",
+  "cut_rhythm.pace_curve[closing].part",
+  "cut_rhythm.pace_curve[middle third (23.6-47.2 s)].cuts_per_min",
+  "cut_rhythm.pace_curve[middle third (23.6-47.2 s)].part",
+  "cut_rhythm.pace_curve[middle third].cuts_per_min",
+  "cut_rhythm.pace_curve[middle third].part",
+  "cut_rhythm.pace_curve[middle].cuts_per_min",
+  "cut_rhythm.pace_curve[middle].part",
+  "cut_rhythm.pace_curve[opening third (0-23.6 s)].cuts_per_min",
+  "cut_rhythm.pace_curve[opening third (0-23.6 s)].part",
+  "cut_rhythm.pace_curve[opening third].cuts_per_min",
+  "cut_rhythm.pace_curve[opening third].part",
+  "cut_rhythm.pace_curve[opening].cuts_per_min",
+  "cut_rhythm.pace_curve[opening].part",
+  "cut_rhythm.std_shot_s",
+  "format.duration_s",
+  "format.fps",
+  "layout.framing_notes",
+  "layout.safe_zones",
+  "motion.elements.easing",
+  "motion.elements.stagger_s",
+  "motion.elements.typical_duration_s",
+  "motion.speed_ramps",
+  "recipe.spring.mass",
+  "recipe.spring.note",
+  "recipe.typical_scene_s",
+  "shots.camera_angle",
+  "shots.scale_mix.cu",
+  "shots.scale_mix.ecu",
+  "shots.scale_mix.ews",
+  "shots.scale_mix.mcu",
+  "shots.scale_mix.ms",
+  "shots.scale_mix.ws",
+  "shots.screen_recording_share",
+  "text.animation_in",
+  "text.animation_out",
+  "text.avg_on_screen_s",
+  "text.position",
+  "text.role",
+  "text.safe_zone_respected",
+  "text.size_class",
+  "text.weight",
+  "transitions[dissolve].share",
+  "transitions[dissolve].type",
+  "transitions[dissolve].typical_duration_s",
+  "transitions[hard_cut].share",
+  "transitions[hard_cut].type",
+  "transitions[other].share",
+  "transitions[other].type",
+  "transitions[other].typical_duration_s",
+  "transitions[whip_pan].share",
+  "transitions[whip_pan].type",
+  "transitions[whip_pan].typical_duration_s"
+ ],
+ "targets": {
+  "color.grade.temperature": "neutral",
+  "format.aspect": "9:16",
+  "format.height": 1920.0,
+  "format.orientation": "portrait",
+  "format.width": 1080.0,
+  "layout.orientation": "portrait",
+  "motion.camera.intensity": "static",
+  "motion.camera.moves": [
+   "none"
+  ],
+  "recipe.remotion_templates": [
+   "banner",
+   "kinetic_text",
+   "image"
+  ],
+  "recipe.spring.damping": 18.0,
+  "recipe.spring.stiffness": 140.0,
+  "shots.broll_share": 0.0,
+  "text.case": "sentence case",
+  "text.font_class": "sans",
+  "text.present": true,
+  "text.words_per_caption": 3.5
+ },
+ "provisional": true,
+ "min_videos_stable": 10
+}

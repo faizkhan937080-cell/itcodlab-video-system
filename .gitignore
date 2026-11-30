@@ -1,0 +1,23 @@
+work/
+node_modules/
+__pycache__/
+.pytest_cache/
+*.pyc
+*.mp4
+*.mov
+*.mkv
+*.webm
+*.wav
+*.mp3
+out/
+.env
+*.pem
+*.key
+cookies.txt
+costs/local/
+
+# private half (rules, lessons, memory, router): lives in the private brain repo, loaded with ./run brain load
+rulebooks/
+lessons/
+memory/
+CLAUDE.local.md
