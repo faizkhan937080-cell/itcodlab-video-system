@@ -777,8 +777,8 @@
   "y": 0.68,
   "max_width": 0.94,
   "props": {
-   "fontSize": 80,
-   "fontWeight": 800,
+   "fontSize": 104,
+   "fontWeight": 900,
    "activeColor": "#19E3B5",
    "combineTokensWithinMilliseconds": 900,
    "popScale": 1.1

@@ -32,7 +32,7 @@ for s, (_, a, b) in zip(S, SEG):
         words.append({"text": w, "start_s": round(t0, 3), "end_s": round(a + (b - a) * cum / tot, 3)})
     caps.append({"text": " ".join(ws), "start_s": words[0]["start_s"], "end_s": words[-1]["end_s"], "words": words})
 caps_style = {"look": "ext", "component": "caption-active-pop", "font": "Montserrat", "y": 0.68, "max_width": 0.94,
-              "props": {"fontSize": 80, "fontWeight": 800, "activeColor": "#19E3B5", "combineTokensWithinMilliseconds": 900, "popScale": 1.1}}
+              "props": {"fontSize": 104, "fontWeight": 900, "activeColor": "#19E3B5", "combineTokensWithinMilliseconds": 900, "popScale": 1.1}}
 props = {"ev": ev, "end_s": END, "logo": {"src": "brand/integrity-logo.jpg", "t0": LOGO_T}}
 total = SAMPLE or END
 scenes = [{"id": "s1", "duration_s": total, "template": "rankbars", "props": props, "transition_in": {"type": "cut"}}]

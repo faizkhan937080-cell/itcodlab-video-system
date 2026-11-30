@@ -13,7 +13,7 @@ ROOT = Path(__file__).resolve().parent.parent
 SPEC = ROOT / "remotion" / "src" / "components" / "rankbars" / "rankbars.json"
 TSX = ROOT / "remotion" / "src" / "components" / "RankBars.tsx"
 W, H = 1080, 1920
-CAP_BAND = (0.64 * H, 0.76 * H)   # captions: centre at 68 % of the height, two lines
+CAP_BAND = (0.61 * H, 0.75 * H)   # captions: centre at 68 % of the height, two lines
 
 
 def load(path=SPEC):

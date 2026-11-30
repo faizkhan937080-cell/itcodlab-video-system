@@ -49,7 +49,8 @@ const Rig: React.FC<{pos: V3; look: V3}> = ({pos, look}) => {
 
 const GlassBar: React.FC<{b: Bar; h: number; t: number; mirror?: boolean}> = ({b, h, t, mirror}) => {
   const w = R.bar_w;
-  const hh = Math.max(0.001, h);
+  if (h < 0.01) return null;
+  const hh = h;
   const pulse = 0.5 + 0.5 * Math.sin(t * 3 + b.x);
   const op = mirror ? 0.16 : 1;
   const post = 0.045;
@@ -57,11 +58,11 @@ const GlassBar: React.FC<{b: Bar; h: number; t: number; mirror?: boolean}> = ({b
     <group position={[b.x, 0, 0]} scale={[1, mirror ? -1 : 1, 1]}>
       <mesh position={[0, hh / 2, 0]}>
         <boxGeometry args={[w, hh, w]} />
-        <meshStandardMaterial color={b.color} transparent opacity={0.34 * op} emissive={b.color} emissiveIntensity={0.55 + 0.35 * pulse} roughness={0.12} metalness={0.35} depthWrite={false} />
+        <meshStandardMaterial color={b.color} transparent opacity={0.5 * op} emissive={b.color} emissiveIntensity={0.7 + 0.4 * pulse} roughness={0.12} metalness={0.35} depthWrite={false} />
       </mesh>
       <mesh position={[0, hh / 2, 0]}>
         <boxGeometry args={[w * 0.4, hh, w * 0.4]} />
-        <meshBasicMaterial color="#E9FFFA" transparent opacity={(0.42 + 0.2 * pulse) * op} depthWrite={false} />
+        <meshBasicMaterial color="#E9FFFA" transparent opacity={(0.16 + 0.1 * pulse) * op} depthWrite={false} />
       </mesh>
       {[[-1, -1], [1, -1], [-1, 1], [1, 1]].map(([sx, sz], i) => (
         <mesh key={i} position={[(sx * w) / 2, hh / 2, (sz * w) / 2]}>
@@ -98,14 +99,14 @@ const Scene3D: React.FC<{t: number; ev: Record<string, number>; cam: {pos: V3; l
       <fog attach="fog" args={['#05141B', 20, 46]} />
       <ambientLight intensity={0.55} />
       <pointLight position={[0, 7, 6]} intensity={80} color="#BFFFF0" distance={30} />
-      {BARS.map((b) => <pointLight key={b.id} position={[b.x, 1.2 + barH(b, t, ev) * 0.5, 3]} intensity={barH(b, t, ev) > 0 ? 10 : 0} color={b.color} distance={9} />)}
+      {BARS.map((b) => <pointLight key={b.id} position={[b.x, 1.2 + barH(b, t, ev) * 0.5, 3]} intensity={barH(b, t, ev) > 0 ? 3 : 0} color={b.color} distance={7} />)}
       {/* floor: dark glass plate over the mirrored bars + grid */}
       {BARS.map((b) => <GlassBar key={`m${b.id}`} b={b} h={barH(b, t, ev)} t={t} mirror />)}
       <mesh position={[0, -0.005, 0]} rotation={[-Math.PI / 2, 0, 0]}>
         <planeGeometry args={[60, 60]} />
         <meshStandardMaterial color="#06161D" transparent opacity={0.86} roughness={0.35} metalness={0.4} />
       </mesh>
-      <gridHelper args={[60, 60, '#1E6B73', '#0E3A44']} position={[0, 0.003, 0]} />
+      <gridHelper args={[60, 60, '#2FB5B0', '#17636B']} position={[0, 0.003, 0]} />
       {/* ghost plinths: where the three bars will stand */}
       {BARS.map((b) => (
         <group key={`g${b.id}`} position={[b.x, 0.01, 0]}>
@@ -156,7 +157,7 @@ const Label: React.FC<{b: Bar; t: number; ev: Record<string, number>; proj: (p: 
   const h = barH(b, t, ev);
   const top = proj([b.x, h, 0]);
   const x = Math.min(800, Math.max(280, top.x));
-  const y = Math.min(1020, Math.max(330, top.y - 175));
+  const y = Math.min(960, Math.max(300, top.y - 300));
   const pop = a < 0.4 ? back(a / 0.4) : 1;
   const val = Math.round(b.pct * ease(a / Math.max(0.6, b.grow)));
   const fade = clamp01((end - t) / 0.3);
@@ -169,7 +170,6 @@ const Label: React.FC<{b: Bar; t: number; ev: Record<string, number>; proj: (p: 
       <div style={{fontWeight: 900, fontSize: 150 * sc, lineHeight: 1.0, color: '#FFFFFF', fontFamily: HEAD(), textShadow: `0 0 ${34 * sc}px ${b.color}, 0 ${6 * sc}px ${14 * sc}px rgba(0,0,0,0.6)`}}>
         {`${val}%`}
       </div>
-      <div style={{fontWeight: 700, fontSize: 30 * sc, letterSpacing: 2 * sc, color: b.color, marginTop: 2 * sc, textShadow: '0 2px 6px rgba(0,0,0,0.7)'}}>{b.tag}</div>
     </div>
   );
 };
@@ -177,7 +177,7 @@ const Label: React.FC<{b: Bar; t: number; ev: Record<string, number>; proj: (p: 
 const Big: React.FC<{t: number; t0: number; t1: number; target: number; suffix: string; line1: string; line2: string; sc: number; top: number; color?: string; fmt?: (n: number) => string}> = ({t, t0, t1, target, suffix, line1, line2, sc, top, color = '#19E3B5', fmt}) => {
   if (t < t0 || t > t1) return null;
   const a = t - t0;
-  const k = ease(a / 1.4);
+  const k = ease(a / 1.0);
   const val = Math.round(target * k);
   const op = clamp01(a / 0.25) * clamp01((t1 - t) / 0.35);
   const pop = a < 0.4 ? back(a / 0.4) : 1;
@@ -215,6 +215,21 @@ const Chip: React.FC<{b: Bar; t: number; ev: Record<string, number>; sc: number;
   );
 };
 
+const GhostTag: React.FC<{b: Bar; t: number; ev: Record<string, number>; proj: (p: V3) => {x: number; y: number}; sc: number}> = ({b, t, ev, proj, sc}) => {
+  const t0 = ev.ghosts ?? 1e9, t1 = ev[b.ev] ?? 1e9;
+  if (t < t0 || t > t1 + 0.05) return null;
+  const a = t - t0;
+  const pop = a < 0.5 ? back((a - 0.1 * (3 - b.rank)) / 0.4) : 1;
+  const p = proj([b.x, 0.1, 0]);
+  const x = Math.min(860, Math.max(220, p.x));
+  return (
+    <div style={{position: 'absolute', left: (x - 150) * sc, top: (p.y - 250) * sc, width: 300 * sc, textAlign: 'center', transform: `scale(${Math.max(0, pop)})`, fontFamily: HEAD(), opacity: clamp01((t1 - t) / 0.2)}}>
+      <div style={{fontWeight: 900, fontSize: 130 * sc, lineHeight: 1, color: b.color, textShadow: `0 0 ${30 * sc}px ${b.color}`}}>{`#${b.rank}`}</div>
+      <div style={{fontWeight: 800, fontSize: 30 * sc, letterSpacing: 1 * sc, color: '#FFFFFF'}}>{b.name}</div>
+    </div>
+  );
+};
+
 const FollowCard: React.FC<{t: number; t0: number; t1: number; sc: number}> = ({t, t0, t1, sc}) => {
   if (t < t0 || t > t1) return null;
   const a = t - t0, pop = a < 0.45 ? back(a / 0.45) : 1, glow = 0.5 + 0.5 * Math.sin(a * 6);
@@ -235,7 +250,7 @@ const LogoEnd: React.FC<{t: number; logo: {src: string; t0: number}; fps: number
   return (
     <AbsoluteFill style={{background: '#FFFFFF', opacity: bg}}>
       <div style={{position: 'absolute', inset: 0, display: 'flex', alignItems: 'center', justifyContent: 'center'}}>
-        <Img src={staticFile(logo.src)} style={{width: 1080, height: 1080, opacity: op, transform: `scale(${0.82 + 0.18 * Math.min(1.08, sp)})`}} />
+        <Img src={staticFile(logo.src)} style={{width: 1400, height: 1400, opacity: op, transform: `scale(${0.82 + 0.18 * Math.min(1.08, sp)})`}} />
       </div>
     </AbsoluteFill>
   );
@@ -265,6 +280,7 @@ export const RankBars: React.FC<RankProps> = ({ev, logo}) => {
       <HookQ t={t} t1={E('hook2') + 0.1} sc={sc} />
       <Big t={t} t0={E('hook2')} t1={E('ghosts') + 0.2} target={76} suffix="%" line1="OF ALL FDA-CLEARED MEDICAL AI" line2="DOES JUST ONE JOB" sc={sc} top={360} />
       {BARS.map((b) => <Chip key={`c${b.id}`} b={b} t={t} ev={ev} sc={sc} end={b.id === 'n1' ? E('wrap') + 0.1 : E(BARS[BARS.indexOf(b) + 1].ev) - 0.1} />)}
+      {BARS.map((b) => <GhostTag key={`gt${b.id}`} b={b} t={t} ev={ev} proj={proj} sc={sc} />)}
       {BARS.map((b, i) => <Label key={b.id} b={b} t={t} ev={ev} proj={proj} sc={sc} end={i < BARS.length - 1 ? E(BARS[i + 1].ev) - 0.1 : E('wrap') + 0.2} />)}
       <Big t={t} t0={E('wrap')} t1={E('follow') - 0.1} target={1000} suffix="+" line1="AI TOOLS ALREADY FDA-CLEARED" line2="THEY ASSIST DOCTORS" sc={sc} top={330} color="#FFD36B" fmt={(n) => (n >= 1000 ? '1,000' : String(n))} />
       <FollowCard t={t} t0={E('follow')} t1={logo ? logo.t0 : 1e9} sc={sc} />
