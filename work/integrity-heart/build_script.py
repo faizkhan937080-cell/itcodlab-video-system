@@ -22,6 +22,10 @@ S = [
   ("और अपनी wiring वाला pump है।", "aur apni wiring wala pump hai.", "and its own wiring.")],
  [("ऐसे और content के लिए, Integrity Hospital को follow करो।", "Aise aur content ke liye, Integrity Hospital ko follow karo.", "Follow Integrity Hospital for more content like this.")],
 ]
+for _s in S:
+    if len(_s) == 2:
+        a, b = _s
+        _s[0] = (a[0].rstrip('।').rstrip(',') + ',', a[1].rstrip('.').rstrip(',') + ',', a[2])
 roman = " ".join(p[1] for s in S for p in s)
 facts = [
  {"number": "ek", "source": "https://en.wikipedia.org/wiki/Pulmonary_circulation", "note": "one pump; pulmonary artery pressure about 25/10 mmHg vs systemic 120/80 - lungs run at about a fifth of body pressure; high pressure floods lungs (pulmonary oedema)"},

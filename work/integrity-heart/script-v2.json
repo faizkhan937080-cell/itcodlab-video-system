@@ -2,7 +2,7 @@
  "topic": "heart as an engineering cutaway: build a pump for the body (chain problem -> fix)",
  "hook_formula": "if-you-build-X-consequence (same type as ref 'If you dig a well in the desert the water keeps sinking'): second-person conditional + stakes",
  "creator_ref": "mildly.elsewhere reel-Df9trJcGWZO",
- "text": "Agar aap poore sharir ke liye sirf ek pump banao, toh aapke phephde paani se bhar jaayenge. Toh aap beech mein deewar utha dete ho. Ek phephdon ke liye halka, ek sharir ke liye zordaar. Par pump dheela padte hi, khoon peeche bhaagta hai. Toh aap chaar one-way darwaaze lagate ho. Par dabaav mein, darwaaze ulte ho jaate hain. Toh aap unhe doriyon se baandh dete ho. Dil ki muscle ko, andar ke khoon se khaana nahi milta. Toh aap bahar se naaliyan lapet dete ho. Ab kamre aage-peeche dabe, toh khoon nahi nikalta. Toh aap ek chhota bijli ka switch lagate ho. Ye ek din mein, ek lakh baar dhadakta hai, aur saat hazaar litre khoon dhakelta hai. Poori zindagi mein, dhai arab dhadkan, bina ruke. Isliye dil, chaar kamre, chaar darwaaze, aur apni wiring wala pump hai. Aise aur content ke liye, Integrity Hospital ko follow karo.",
+ "text": "Agar aap poore sharir ke liye sirf ek pump banao, toh aapke phephde paani se bhar jaayenge. Toh aap beech mein deewar utha dete ho, Ek phephdon ke liye halka, ek sharir ke liye zordaar. Par pump dheela padte hi, khoon peeche bhaagta hai, Toh aap chaar one-way darwaaze lagate ho. Par dabaav mein, darwaaze ulte ho jaate hain, Toh aap unhe doriyon se baandh dete ho. Dil ki muscle ko, andar ke khoon se khaana nahi milta, Toh aap bahar se naaliyan lapet dete ho. Ab kamre aage-peeche dabe, toh khoon nahi nikalta, Toh aap ek chhota bijli ka switch lagate ho. Ye ek din mein, ek lakh baar dhadakta hai, aur saat hazaar litre khoon dhakelta hai. Poori zindagi mein, dhai arab dhadkan, bina ruke. Isliye dil, chaar kamre, chaar darwaaze, aur apni wiring wala pump hai. Aise aur content ke liye, Integrity Hospital ko follow karo.",
  "facts": [
   {
    "number": "ek",
@@ -58,11 +58,6 @@
    "number": "switch",
    "source": "https://en.wikipedia.org/wiki/Sinoatrial_node",
    "note": "sinoatrial node = natural pacemaker, electrical impulse starts atria then ventricles"
-  },
-  {
-   "number": "ek",
-   "source": "https://my.clevelandclinic.org/health/body/21704-heart",
-   "note": "one lakh beats a day"
   }
  ],
  "note": "WebSearch tool not available to this agent: facts from known references, URLs NOT live-fetched; verify before final.",
@@ -86,12 +81,12 @@
   },
   {
    "id": "s2",
-   "text": "तो आप बीच में दीवार उठा देते हो। एक फेफड़ों के लिए हल्का, एक शरीर के लिए ज़ोरदार।",
-   "roman": "Toh aap beech mein deewar utha dete ho. Ek phephdon ke liye halka, ek sharir ke liye zordaar.",
+   "text": "तो आप बीच में दीवार उठा देते हो, एक फेफड़ों के लिए हल्का, एक शरीर के लिए ज़ोरदार।",
+   "roman": "Toh aap beech mein deewar utha dete ho, Ek phephdon ke liye halka, ek sharir ke liye zordaar.",
    "phrases": [
     {
-     "hi": "तो आप बीच में दीवार उठा देते हो।",
-     "roman": "Toh aap beech mein deewar utha dete ho.",
+     "hi": "तो आप बीच में दीवार उठा देते हो,",
+     "roman": "Toh aap beech mein deewar utha dete ho,",
      "en": "So you raise a wall in the middle."
     },
     {
@@ -103,12 +98,12 @@
   },
   {
    "id": "s3",
-   "text": "पर pump ढीला पड़ते ही, खून पीछे भागता है। तो आप चार one-way दरवाज़े लगाते हो।",
-   "roman": "Par pump dheela padte hi, khoon peeche bhaagta hai. Toh aap chaar one-way darwaaze lagate ho.",
+   "text": "पर pump ढीला पड़ते ही, खून पीछे भागता है, तो आप चार one-way दरवाज़े लगाते हो।",
+   "roman": "Par pump dheela padte hi, khoon peeche bhaagta hai, Toh aap chaar one-way darwaaze lagate ho.",
    "phrases": [
     {
-     "hi": "पर pump ढीला पड़ते ही, खून पीछे भागता है।",
-     "roman": "Par pump dheela padte hi, khoon peeche bhaagta hai.",
+     "hi": "पर pump ढीला पड़ते ही, खून पीछे भागता है,",
+     "roman": "Par pump dheela padte hi, khoon peeche bhaagta hai,",
      "en": "But when it relaxes, blood runs backward."
     },
     {
@@ -120,12 +115,12 @@
   },
   {
    "id": "s4",
-   "text": "पर दबाव में, दरवाज़े उलटे हो जाते हैं। तो आप उन्हें डोरियों से बाँध देते हो।",
-   "roman": "Par dabaav mein, darwaaze ulte ho jaate hain. Toh aap unhe doriyon se baandh dete ho.",
+   "text": "पर दबाव में, दरवाज़े उलटे हो जाते हैं, तो आप उन्हें डोरियों से बाँध देते हो।",
+   "roman": "Par dabaav mein, darwaaze ulte ho jaate hain, Toh aap unhe doriyon se baandh dete ho.",
    "phrases": [
     {
-     "hi": "पर दबाव में, दरवाज़े उलटे हो जाते हैं।",
-     "roman": "Par dabaav mein, darwaaze ulte ho jaate hain.",
+     "hi": "पर दबाव में, दरवाज़े उलटे हो जाते हैं,",
+     "roman": "Par dabaav mein, darwaaze ulte ho jaate hain,",
      "en": "Under pressure, the doors flip inside out."
     },
     {
@@ -137,12 +132,12 @@
   },
   {
    "id": "s5",
-   "text": "दिल की muscle को, अंदर के खून से खाना नहीं मिलता। तो आप बाहर से नालियाँ लपेट देते हो।",
-   "roman": "Dil ki muscle ko, andar ke khoon se khaana nahi milta. Toh aap bahar se naaliyan lapet dete ho.",
+   "text": "दिल की muscle को, अंदर के खून से खाना नहीं मिलता, तो आप बाहर से नालियाँ लपेट देते हो।",
+   "roman": "Dil ki muscle ko, andar ke khoon se khaana nahi milta, Toh aap bahar se naaliyan lapet dete ho.",
    "phrases": [
     {
-     "hi": "दिल की muscle को, अंदर के खून से खाना नहीं मिलता।",
-     "roman": "Dil ki muscle ko, andar ke khoon se khaana nahi milta.",
+     "hi": "दिल की muscle को, अंदर के खून से खाना नहीं मिलता,",
+     "roman": "Dil ki muscle ko, andar ke khoon se khaana nahi milta,",
      "en": "The thick muscle can't feed from inside."
     },
     {
@@ -154,12 +149,12 @@
   },
   {
    "id": "s6",
-   "text": "अब कमरे आगे-पीछे दबे, तो खून नहीं निकलता। तो आप एक छोटा बिजली का switch लगाते हो।",
-   "roman": "Ab kamre aage-peeche dabe, toh khoon nahi nikalta. Toh aap ek chhota bijli ka switch lagate ho.",
+   "text": "अब कमरे आगे-पीछे दबे, तो खून नहीं निकलता, तो आप एक छोटा बिजली का switch लगाते हो।",
+   "roman": "Ab kamre aage-peeche dabe, toh khoon nahi nikalta, Toh aap ek chhota bijli ka switch lagate ho.",
    "phrases": [
     {
-     "hi": "अब कमरे आगे-पीछे दबे, तो खून नहीं निकलता।",
-     "roman": "Ab kamre aage-peeche dabe, toh khoon nahi nikalta.",
+     "hi": "अब कमरे आगे-पीछे दबे, तो खून नहीं निकलता,",
+     "roman": "Ab kamre aage-peeche dabe, toh khoon nahi nikalta,",
      "en": "Rooms squeeze out of order? Nothing moves."
     },
     {
