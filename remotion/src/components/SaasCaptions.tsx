@@ -32,7 +32,7 @@ export const SaasCaptions: React.FC<{captions: CaptionDef[]; style: Record<strin
   const tNow = st.timeMs / 1000;
   const seg = yBy.filter((z) => z.from_s <= tNow).pop();
   const y = seg?.y ?? style.y ?? 0.72;
-  const fs = style.fontSize ?? 88;
+  const fs = (style.fontSize ?? 88) * (width / 1080);
   return (
     <AbsoluteFill style={{fontFamily: FONTS['Inter'], pointerEvents: 'none'}}>
       <div style={{position: 'absolute', left: 0, right: 0, top: y * height, transform: 'translateY(-50%)', display: 'flex', justifyContent: 'center', opacity: exit}}>

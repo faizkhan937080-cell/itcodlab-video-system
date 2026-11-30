@@ -478,7 +478,8 @@ const Finale: React.FC<{t: number; fps: number; part: 'back' | 'front'}> = ({t, 
 // ---------- scene ----------
 export const Saas30: React.FC<{end_s?: number; t0?: number}> = ({t0 = 0}) => {
   const frame = useCurrentFrame();
-  const {fps} = useVideoConfig();
+  const {fps, width: vw} = useVideoConfig();
+  const k = vw / 1080; // all layout numbers are in 1080 x 1920 units; the 4K master just scales them
   const t = frame / fps + t0; // t0 only for montage samples (jump to a later part of the timeline)
   const deep = easeIO((t - 26.9) / 0.7) * (1 - easeIO((t - 34.9) / 0.6));
   const breathe = 1 + 0.05 * Math.sin(t * 1.4);
@@ -500,7 +501,8 @@ export const Saas30: React.FC<{end_s?: number; t0?: number}> = ({t0 = 0}) => {
   })();
   const mw = 5 * C.matrix.cell + 4 * C.matrix.gap;
   return (
-    <AbsoluteFill style={{background: '#FFFFFF', fontFamily: FONTS['Inter'], overflow: 'hidden'}}>
+    <AbsoluteFill style={{background: '#FFFFFF', overflow: 'hidden'}}>
+    <div style={{position: 'absolute', left: 0, top: 0, width: 1080, height: 1920, transform: `scale(${k})`, transformOrigin: '0 0', fontFamily: FONTS['Inter'], overflow: 'hidden'}}>
       <AbsoluteFill style={{backgroundImage: 'radial-gradient(circle, rgba(17,24,39,0.075) 1.6px, transparent 2.2px)', backgroundSize: '36px 36px', backgroundPosition: '18px 18px'}} />
       <div style={{position: 'absolute', left: 540 - 760, top: 880 - 760, width: 1520, height: 1520, borderRadius: 1520, transform: `scale(${breathe})`,
         background: 'radial-gradient(circle, rgba(110,231,183,0.18) 0%, rgba(110,231,183,0.09) 38%, rgba(110,231,183,0) 68%)'}} />
@@ -540,6 +542,7 @@ export const Saas30: React.FC<{end_s?: number; t0?: number}> = ({t0 = 0}) => {
           </div>
         ))}
       </div>
+    </div>
     </AbsoluteFill>
   );
 };
