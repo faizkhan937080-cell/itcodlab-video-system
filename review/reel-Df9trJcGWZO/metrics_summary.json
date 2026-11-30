@@ -1,0 +1,427 @@
+{
+  "generated": "2026-11-21T20:13:27Z",
+  "video": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 24.0,
+    "duration_s": 55.637,
+    "has_audio": true,
+    "total_frames": 1335,
+    "analysis_step": 1
+  },
+  "cut_rhythm": {
+    "scene_count": 2,
+    "cuts_per_min": 1.08,
+    "shot_length_s": {
+      "mean": 27.819,
+      "median": 27.819,
+      "std": 20.276,
+      "min": 7.542,
+      "max": 48.095
+    },
+    "transitions": {
+      "hard_cut": 1
+    }
+  },
+  "motion_classes": {
+    "fast": 2
+  },
+  "palette": [
+    {
+      "hex": "#A0732F",
+      "share": 0.353
+    },
+    {
+      "hex": "#492C08",
+      "share": 0.32
+    },
+    {
+      "hex": "#1C684A",
+      "share": 0.192
+    },
+    {
+      "hex": "#5A3D23",
+      "share": 0.059
+    },
+    {
+      "hex": "#A58F72",
+      "share": 0.045
+    },
+    {
+      "hex": "#875E42",
+      "share": 0.031
+    }
+  ],
+  "brightness": {
+    "mean": 0.382,
+    "median": 0.382,
+    "std": 0.045,
+    "min": 0.336,
+    "max": 0.427
+  },
+  "saturation": {
+    "mean": 0.547,
+    "median": 0.547,
+    "std": 0.054,
+    "min": 0.493,
+    "max": 0.602
+  },
+  "ocr": "available",
+  "dedup": {
+    "phash_hamming_max": 10,
+    "ssim_min": 0.8,
+    "relax_rounds": 0,
+    "scenes_total": 2,
+    "clusters": 2,
+    "capacity": 20,
+    "scenes_not_in_collage_clusters": []
+  },
+  "clusters": [
+    {
+      "cluster": 1,
+      "rep_scene": 1,
+      "members": [
+        1
+      ],
+      "count": 1,
+      "total_duration_s": 7.542,
+      "in_collage": true
+    },
+    {
+      "cluster": 2,
+      "rep_scene": 2,
+      "members": [
+        2
+      ],
+      "count": 1,
+      "total_duration_s": 48.095,
+      "in_collage": true
+    }
+  ],
+  "collages": [
+    {
+      "file": "collage_01.jpg",
+      "tiles": 2
+    },
+    {
+      "file": "collage_02.jpg",
+      "tiles": 2
+    },
+    {
+      "file": "collage_03.jpg",
+      "tiles": 2
+    }
+  ],
+  "scenes": [
+    {
+      "id": 1,
+      "t": [
+        0.0,
+        7.542
+      ],
+      "in": "start",
+      "motion": "fast",
+      "pan": "up",
+      "zoom": "in",
+      "cluster": 1,
+      "colors": [
+        "#5A3D23",
+        "#A58F72"
+      ],
+      "text": "away from you."
+    },
+    {
+      "id": 2,
+      "t": [
+        7.542,
+        55.637
+      ],
+      "in": "hard_cut",
+      "motion": "fast",
+      "pan": "none",
+      "zoom": "none",
+      "cluster": 2,
+      "colors": [
+        "#A0732F",
+        "#492C08"
+      ],
+      "text": "|"
+    }
+  ],
+  "audio": {
+    "has_audio": true,
+    "duration_s": 55.66,
+    "bpm": 129.2,
+    "beat_count": 120,
+    "beat_times_first_20": [
+      0.09,
+      0.53,
+      0.98,
+      1.42,
+      1.86,
+      2.3,
+      2.72,
+      3.16,
+      3.65,
+      4.13,
+      4.55,
+      5.02,
+      5.48,
+      5.97,
+      6.46,
+      6.92,
+      7.38,
+      7.85,
+      8.34,
+      8.8
+    ],
+    "loudness_db_mean": -22.4,
+    "loudness_db_max": -8.9,
+    "silences": [],
+    "cut_beat_sync": {
+      "cuts_checked": 1,
+      "share_within_80ms": 0.0,
+      "median_offset_s": 0.158
+    },
+    "ebu_r128": {
+      "integrated_lufs": -17.2,
+      "true_peak_dbtp": -0.9,
+      "short_term_max_lufs": -15.4,
+      "lra_lu": 2.5,
+      "method": "pyloudnorm BS.1770, mono mix"
+    },
+    "stems": {
+      "vocals_lufs": -17.2,
+      "music_lufs": -43.1,
+      "voice_minus_music_lu": 25.9,
+      "engine": "demucs htdemucs"
+    },
+    "silence_share": 0.0
+  },
+  "transcript": {
+    "language": "en",
+    "coverage_ratio": 0.99,
+    "text": "If you dig a well in the desert, the water keeps sinking away from you. | In the rainy season, it's right at the top, and you just scoop it up. | But by summer, it's ten floors down, and your rope can't reach. | So you cut steps down the side of the pit and walk down to the water. | But the sandy walls cave in on your steps. | So you line the whole pit with stone blocks, stacked without any cement. | Now water seeps in through the cracks, and the well fills even faster. | Then the whole town comes for water, and one staircase turns into a traffic jam. | So you cut steps down three whole sides in a zigzag, and hundreds of people can climb | at once. | By the end, it's 13 floors deep, with 3,500 steps. | You see, at the bottom, it's about 10 degrees cooler than up top. | So on the hottest days, the whole town comes down and sits on your steps to cool off. | That's why this well in India looks like an upside down pyramid."
+  },
+  "script_metrics": {
+    "available": true,
+    "pass_used": "auto",
+    "coverage_ratio": 0.99,
+    "complete": true,
+    "words": 181,
+    "words_per_min_speaking": 219.9,
+    "words_per_min_overall": 195.2,
+    "speech_ratio": 0.888,
+    "pauses": {
+      "count_gt_0_5s": 8,
+      "mean_s": 0.59,
+      "max_s": 0.76
+    },
+    "sentences": {
+      "count": 13,
+      "words_mean": 13.9,
+      "words_median": 13.0,
+      "words_p90": 17.6
+    },
+    "questions_per_min": 0.0,
+    "exclamations_per_min": 0.0,
+    "numbers_per_min": 4.31,
+    "script_mix": {
+      "devanagari_share": 0.0,
+      "latin_share": 1.0
+    },
+    "second_person_per_100w": 5.52,
+    "first_person_per_100w": 0.0,
+    "fillers_per_100w": 3.31,
+    "cta_words": [
+      "like"
+    ],
+    "repeated_phrases": [
+      {
+        "phrase": "cut steps down",
+        "count": 2
+      },
+      {
+        "phrase": "on your steps",
+        "count": 2
+      },
+      {
+        "phrase": "so you cut",
+        "count": 2
+      },
+      {
+        "phrase": "the whole town",
+        "count": 2
+      },
+      {
+        "phrase": "whole town comes",
+        "count": 2
+      },
+      {
+        "phrase": "you cut steps",
+        "count": 2
+      }
+    ],
+    "repeated_sentences": [],
+    "unique_sentence_share": 1.0,
+    "hook": {
+      "first_word_s": 0.0,
+      "words_in_first_3s": 12.4,
+      "words_in_first_5s": 19.7,
+      "first_12_words": "If you dig a well in the desert the water keeps sinking"
+    },
+    "vocabulary_note": "roman"
+  },
+  "voice": {
+    "available": true,
+    "backend": "praat",
+    "global": {
+      "pitch_median_hz": 144.8,
+      "pitch_p10_hz": 111.3,
+      "pitch_p90_hz": 205.5,
+      "pitch_med_st": 0.0,
+      "pitch_range_st": 10.61,
+      "pitch_std_st": 4.46,
+      "voiced_share": 0.51,
+      "energy_db_mean": 75.26,
+      "energy_range_db": 15.19,
+      "expressiveness": "very expressive",
+      "voice_quality": {
+        "jitter_local": 0.029,
+        "shimmer_local": 0.1059,
+        "hnr_db": 9.8
+      }
+    },
+    "tempo": {
+      "wpm_mean": 223.4,
+      "wpm_min": 149.3,
+      "wpm_max": 284.8,
+      "wpm_cv": 0.16,
+      "rate": "very fast",
+      "fastest_sentence": 1,
+      "slowest_sentence": 10
+    },
+    "gaps": {
+      "count": 24,
+      "total_s": 9.46,
+      "mean_s": 0.39,
+      "max_s": 0.76,
+      "bins": {
+        "0.15-0.3": 11,
+        "0.3-0.6": 8,
+        "0.6-1.0": 5,
+        "1.0-up": 0
+      }
+    },
+    "sentence_endings": {
+      "rising": 3,
+      "falling": 6,
+      "flat": 4
+    },
+    "emphasis_top": [
+      {
+        "w": "a",
+        "t": 0.48,
+        "z_pitch": 1.7,
+        "z_energy": 0.81,
+        "z_len": 2.31,
+        "score": 1.61
+      },
+      {
+        "w": "So",
+        "t": 32.38,
+        "z_pitch": 0.69,
+        "z_energy": 1.64,
+        "z_len": 1.3,
+        "score": 1.21
+      },
+      {
+        "w": "So",
+        "t": 11.7,
+        "z_pitch": 0.66,
+        "z_energy": 1.03,
+        "z_len": 1.8,
+        "score": 1.17
+      },
+      {
+        "w": "10",
+        "t": 44.98,
+        "z_pitch": 1.26,
+        "z_energy": -0.75,
+        "z_len": 2.82,
+        "score": 1.11
+      },
+      {
+        "w": "So",
+        "t": 18.48,
+        "z_pitch": 0.11,
+        "z_energy": 1.56,
+        "z_len": 1.55,
+        "score": 1.07
+      },
+      {
+        "w": "in",
+        "t": 17.02,
+        "z_pitch": -0.31,
+        "z_energy": 1.8,
+        "z_len": 1.3,
+        "score": 0.93
+      },
+      {
+        "w": "pit",
+        "t": 19.72,
+        "z_pitch": 0.83,
+        "z_energy": 0.56,
+        "z_len": 1.13,
+        "score": 0.84
+      },
+      {
+        "w": "why",
+        "t": 52.5,
+        "z_pitch": 1.21,
+        "z_energy": 1.69,
+        "z_len": -0.56,
+        "score": 0.78
+      }
+    ],
+    "words_timed": true
+  },
+  "audit": {
+    "frames": {
+      "total": 1335,
+      "expected_analysed": 1335,
+      "analysed": 1335,
+      "step": 1,
+      "coverage": 1.0
+    },
+    "scenes": {
+      "count": 2,
+      "timeline_gap_s": 0.0,
+      "keyframe_coverage": 1.0,
+      "cluster_coverage": 1.0,
+      "in_collage": 2,
+      "ocr_coverage": 1.0
+    },
+    "transcript_coverage": 0.99,
+    "lufs_measured": true,
+    "warnings": [],
+    "pass": true,
+    "per_minute": [
+      {
+        "minute": 1,
+        "from_s": 0.0,
+        "to_s": 55.6,
+        "scenes": 2,
+        "cuts": 1,
+        "cuts_per_min": 1.08,
+        "avg_shot_s": 27.82,
+        "words": 180,
+        "speech_ratio": 0.89,
+        "ocr_scenes": 2,
+        "motion": {
+          "fast": 2
+        }
+      }
+    ]
+  }
+}
