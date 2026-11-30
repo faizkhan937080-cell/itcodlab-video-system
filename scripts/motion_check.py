@@ -156,6 +156,9 @@ def check_plan(plan, spec=None, caps_scene=0):
     if any(s.get("template") == "cutaway" for s in plan.get("scenes", [])):
         from . import cutaway_check
         return cutaway_check.check_plan(plan, None, {k: v for k, v in limits().items() if k in cutaway_check.DEF})
+    if any(s.get("template") == "rankbars" for s in plan.get("scenes", [])):
+        from . import rankbars_check
+        return rankbars_check.check_plan(plan)
     spec = spec or load_spec()
     L = limits()
     sc = next(s for s in plan["scenes"] if s.get("template") == "potter")["props"]
@@ -196,7 +199,7 @@ def render(res):
 
 def gate(plan, log=print):
     """Render-time gate: plans without a potter scene pass; any BLOCK beat stops the render (raises)."""
-    if not any(s.get("template") in ("potter", "cutaway") for s in plan.get("scenes", [])):
+    if not any(s.get("template") in ("potter", "cutaway", "rankbars") for s in plan.get("scenes", [])):
         return True
     ok, text = render(check_plan(plan))
     log(text)
@@ -211,6 +214,9 @@ def beat_times(plan, per=3):
     if any(s.get("template") == "cutaway" for s in plan.get("scenes", [])):
         from . import cutaway_check
         return cutaway_check.beat_times(plan, per)
+    if any(s.get("template") == "rankbars" for s in plan.get("scenes", [])):
+        from . import rankbars_check
+        return rankbars_check.beat_times(plan, per)
     sc = next((s for s in plan.get("scenes", []) if s.get("template") == "potter"), None)
     if not sc:
         return []

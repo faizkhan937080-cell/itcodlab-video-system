@@ -29,6 +29,7 @@ import {Title} from './components/Title';
 import {VideoScene} from './components/VideoScene';
 import {Three3D} from './components/Three3D';
 import {HeartCutaway} from './components/HeartCutaway';
+import {RankBars} from './components/RankBars';
 import {PotterScene} from './components/PotterScene';
 import {SkillTest} from './components/SkillTest';
 import {EightBitShots} from './components/EightBitShots';
@@ -73,6 +74,8 @@ const SceneBody: React.FC<{scene: SceneDef; colors: Colors}> = ({scene, colors})
       return <PotterScene {...(p as any)} />;
     case 'cutaway':
       return <HeartCutaway {...(p as any)} />;
+    case 'rankbars':
+      return <RankBars {...(p as any)} />;
     case 'three3d':
       return <Three3D shot={p.shot ?? 'cup_cig'} seed={p.seed} />;
     case 'clean_bg':
