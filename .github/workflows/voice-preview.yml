@@ -1,0 +1,41 @@
+# Voice preview: Drive voice wav -> small mp3 -> review branch (review/<name>-voice/voice.mp3). Nothing else saved.
+name: voice-preview
+on:
+  workflow_dispatch:
+    inputs:
+      name:
+        description: 'voice name, e.g. saas30-v2'
+        required: true
+permissions:
+  contents: write
+concurrency:
+  group: voice-preview
+  cancel-in-progress: false
+defaults:
+  run:
+    shell: bash
+jobs:
+  preview:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      ITCOD_RCLONE_REMOTE: 'gdrive,root_folder_id=1l9hOcWgtrDiYmqLMeLw9I8HjEW_BAJ1c:'
+      RCLONE_TOKEN: ${{ secrets.RCLONE_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+          cache: pip
+      - name: Tools and packages
+        run: |
+          sudo apt-get -qq update; sudo apt-get -qq install -y ffmpeg rclone > /dev/null
+          pip install -q --prefer-binary -r requirements.txt
+          mkdir -p ~/.config/rclone
+          printf '[gdrive]\ntype = drive\nscope = drive\ntoken = %s\n' "$RCLONE_TOKEN" > ~/.config/rclone/rclone.conf
+          git remote set-url origin "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git"
+          git config user.name itcod-worker; git config user.email worker@users.noreply.github.com
+      - name: Make mp3 and publish
+        run: ./run voice-preview "${{ github.event.inputs.name }}" | tail -5

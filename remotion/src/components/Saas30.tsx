@@ -181,10 +181,10 @@ const DeployCard: React.FC<{t: number; fps: number}> = ({t, fps}) => {
       <div style={{position: 'relative', margin: '34px 48px 0', height: 120, borderRadius: 24, background: fixed > 0.5 ? '#F0FDF4' : '#FEF2F2', padding: '0 30px', display: 'flex', alignItems: 'center', gap: 20}}>
         <Dot c={fixed > 0.5 ? green : red} />
         <div style={{position: 'relative', flex: 1, height: 44}}>
-          <div style={{position: 'absolute', inset: 0, display: 'flex', alignItems: 'center', fontSize: 29, fontWeight: 700, color: '#991B1B', opacity: 1 - fixed, filter: `blur(${fixed * 6}px)`, whiteSpace: 'nowrap'}}>
+          <div style={{position: 'absolute', inset: 0, display: 'flex', alignItems: 'center', fontSize: 27, fontWeight: 700, color: '#991B1B', opacity: 1 - fixed, filter: `blur(${fixed * 6}px)`, whiteSpace: 'nowrap'}}>
             {'Build failed — TypeError: cannot read \'user\''}
           </div>
-          <div style={{position: 'absolute', inset: 0, display: 'flex', alignItems: 'center', fontSize: 29, fontWeight: 700, color: '#166534', opacity: fixed, filter: `blur(${(1 - fixed) * 6}px)`, whiteSpace: 'nowrap'}}>
+          <div style={{position: 'absolute', inset: 0, display: 'flex', alignItems: 'center', fontSize: 27, fontWeight: 700, color: '#166534', opacity: fixed, filter: `blur(${(1 - fixed) * 6}px)`, whiteSpace: 'nowrap'}}>
             {'Live — my-app.vercel.app · 0 errors'}
           </div>
         </div>

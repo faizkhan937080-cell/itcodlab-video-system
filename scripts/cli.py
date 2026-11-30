@@ -1281,6 +1281,24 @@ def cmd_republish(a):
     return 0
 
 
+def cmd_voice_preview(a):
+    """Worker: Drive output/voice/<name>/<name>.wav -> small mp3 -> review branch (review/<name>-voice/voice.mp3) so Faiz can listen."""
+    import subprocess
+    import tempfile
+    from pathlib import Path
+    from . import review
+    st = _storage()
+    tmp = Path(tempfile.mkdtemp())
+    st.fetch(f"output/voice/{a.name}/{a.name}.wav", tmp / "in.wav")
+    pack = tmp / "pack"
+    pack.mkdir()
+    r = subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", str(tmp / "in.wav"), "-ac", "1", "-b:a", "64k", str(pack / "voice.mp3")], capture_output=True, text=True)
+    if r.returncode != 0:
+        raise RuntimeError("mp3 failed: " + r.stderr[-300:])
+    print("REVIEW", json.dumps(review.publish(pack, f"{a.name}-voice")))
+    return 0
+
+
 def cmd_cand_upload(a):
     """Worker: copy Claude's candidate files (git folder trigger/cand/<code>/) to the reel folder on Drive."""
     from pathlib import Path
@@ -1677,6 +1695,9 @@ def build_parser():
     s = sub.add_parser("republish", help="worker: publish finished packs to review-<job> branches again")
     s.add_argument("jobs", nargs="+")
     s.set_defaults(fn=cmd_republish)
+    s = sub.add_parser("voice-preview", help="worker: voice wav on Drive -> small mp3 on the review branch")
+    s.add_argument("name")
+    s.set_defaults(fn=cmd_voice_preview)
     s = sub.add_parser("cand-upload", help="worker: upload trigger/cand/<code>/*.json to each reel folder on Drive")
     s.add_argument("jobs", nargs="+")
     s.set_defaults(fn=cmd_cand_upload)

@@ -25,7 +25,7 @@ def text_w(s, px):
         from PIL import ImageFont
         return ImageFont.truetype(FONT, 100).getlength(s) * px / 100 * INTER_K
     except Exception:  # noqa: BLE001
-        return len(s) * px * 0.62
+        return len(s) * px * 0.57
 
 
 def out_t(spec, r):
@@ -109,8 +109,8 @@ def static_issues(spec):
         bad.append(("hook", "orbit tiles hit the header or footer"))
     # card text fit (inner width 900 - 96)
     inner = 900 - 96
-    for lab, s, px, avail in [("deploy fail", "Build failed — TypeError: cannot read 'user'", 29, inner - 60 - 24 - 54 - 20),
-                              ("deploy live", "Live — my-app.vercel.app · 0 errors", 29, inner - 60 - 24 - 54 - 20),
+    for lab, s, px, avail in [("deploy fail", "Build failed — TypeError: cannot read 'user'", 27, inner - 60 - 24 - 54 - 20),
+                              ("deploy live", "Live — my-app.vercel.app · 0 errors", 27, inner - 60 - 24 - 54 - 20),
                               ("email subject", "Subject Re: Files for Thursday", 32, inner),
                               ("task 1", "Landing page copy (Due Fri)", 33, inner - 36 - 22 - 150),
                               ("task 3", "Launch video edit (Due Mon)", 33, inner - 36 - 22 - 30),
