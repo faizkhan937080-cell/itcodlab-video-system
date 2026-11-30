@@ -8,7 +8,7 @@ from pathlib import Path
 VOICE = sys.argv[1]
 SEG = json.loads(sys.argv[2])
 SAMPLE = float(sys.argv[3]) if len(sys.argv) > 3 else None
-S = json.load(open("work/integrity-heart/script-v1.json", encoding="utf-8"))["segments"]
+S = json.load(open("work/integrity-heart/script-v2.json", encoding="utf-8"))["segments"]
 assert len(SEG) == len(S), (len(SEG), len(S))
 LEAD = 0.15
 ph = []          # (seg idx, phrase idx, t0, t1, english)
@@ -20,9 +20,9 @@ for i, (s, (_, a, b)) in enumerate(zip(S, SEG)):
         cum += w
 T = {(i, j): t0 for i, j, t0, _, _ in ph}
 sp_end = SEG[-1][2]
-ev = {"start": 0.0, "flood": T[(0, 1)], "wall": T[(2, 0)], "two": T[(2, 1)], "back": T[(3, 0)], "valves": T[(3, 1)], "flip": T[(4, 0)],
-      "strings": T[(4, 1)], "starve": T[(5, 0)], "coronary": T[(5, 1)], "desync": T[(6, 0)], "node": T[(6, 1)], "count": T[(7, 0)],
-      "life": T[(8, 0)], "closer": T[(9, 0)], "follow": T[(10, 0)]}
+ev = {"start": 0.0, "flood": T[(0, 1)], "wall": T[(1, 0)], "two": T[(1, 1)], "back": T[(2, 0)], "valves": T[(2, 1)], "flip": T[(3, 0)],
+      "strings": T[(3, 1)], "starve": T[(4, 0)], "coronary": T[(4, 1)], "desync": T[(5, 0)], "node": T[(5, 1)], "count": T[(6, 0)],
+      "life": T[(7, 0)], "closer": T[(8, 0)], "follow": T[(9, 0)]}
 ev = {k: round(max(0.0, v - (LEAD if k != "start" else 0)), 3) for k, v in ev.items()}
 ev["end"] = ev["follow"]
 LOGO_T = round(sp_end + 0.55, 2)
@@ -42,7 +42,7 @@ def sfx(name, at, vol, dur=0.8):
     return {"src": f"{SFX}/{name}.wav", "at_s": round(max(0.0, at), 3), "duration_s": dur, "role": "sfx", "volume": vol}
 
 
-sf = [sfx("softpop", ev[k] + 0.12, 0.45) for k in ("flood", "wall", "valves", "flip", "strings", "starve", "coronary", "desync", "node")]
+sf = [sfx("softpop", ev[k] + 0.12, 0.45) for k in ("flood", "wall", "valves", "flip", "strings", "starve", "coronary", "desync", "node", "life")]
 sf += [sfx("swish", ev[k] - 0.05, 0.22, 0.5) for k in ("wall", "valves", "coronary", "node", "closer")]
 sf.append(sfx("softpop", LOGO_T + 0.25, 0.6))
 sf = [s for s in sf if s["at_s"] < total]
@@ -51,7 +51,7 @@ music = {"src": "assets/library/music/groove-143.mp3", "at_s": 0, "duration_s": 
          "duck": [{"from_s": a, "to_s": b, "gain": 0.6} for _, a, b in SEG]}
 plan = {"title": "Integrity heart cutaway (mildly.elsewhere style)", "fps": 30, "orientation": "portrait", "width": 1080, "height": 1920,
         "scenes": scenes, "captions": [], "audio": [voice, music] + sf, "audio_target_lufs": -14, "vignette": 0.0, "grain": False}
-name = "heart-sample" if SAMPLE else "heart-full"
+name = "heart2-sample" if SAMPLE else "heart2-full"
 d = Path("trigger/sample")
 (d / f"{name}-plan.json").write_text(json.dumps(plan, indent=1, ensure_ascii=False), encoding="utf-8")
 from scripts import motion_check as mc  # noqa: E402

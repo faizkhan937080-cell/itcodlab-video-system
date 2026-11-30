@@ -1,0 +1,321 @@
+{
+ "title": "Integrity heart cutaway (mildly.elsewhere style)",
+ "fps": 30,
+ "orientation": "portrait",
+ "width": 1080,
+ "height": 1920,
+ "scenes": [
+  {
+   "id": "s1",
+   "duration_s": 55.79,
+   "template": "cutaway",
+   "props": {
+    "ev": {
+     "start": 0.0,
+     "flood": 2.535,
+     "wall": 4.575,
+     "two": 7.012,
+     "back": 10.358,
+     "valves": 13.07,
+     "flip": 15.48,
+     "strings": 18.429,
+     "starve": 21.677,
+     "coronary": 24.919,
+     "desync": 27.577,
+     "node": 30.889,
+     "count": 34.915,
+     "life": 40.184,
+     "closer": 43.359,
+     "follow": 48.546,
+     "end": 48.546
+    },
+    "caps": [
+     {
+      "t0": 0.0,
+      "t1": 2.665,
+      "text": "If you build one pump for your whole body,"
+     },
+     {
+      "t0": 2.635,
+      "t1": 4.705,
+      "text": "your lungs flood with water."
+     },
+     {
+      "t0": 4.675,
+      "t1": 7.142,
+      "text": "So you raise a wall in the middle."
+     },
+     {
+      "t0": 7.112,
+      "t1": 10.488,
+      "text": "Gentle pump for lungs, strong pump for body."
+     },
+     {
+      "t0": 10.458,
+      "t1": 13.2,
+      "text": "But when it relaxes, blood runs backward."
+     },
+     {
+      "t0": 13.17,
+      "t1": 15.61,
+      "text": "So you add four one-way doors."
+     },
+     {
+      "t0": 15.58,
+      "t1": 18.559,
+      "text": "Under pressure, the doors flip inside out."
+     },
+     {
+      "t0": 18.529,
+      "t1": 21.807,
+      "text": "So you tie them down with strings."
+     },
+     {
+      "t0": 21.777,
+      "t1": 25.049,
+      "text": "The thick muscle can't feed from inside."
+     },
+     {
+      "t0": 25.019,
+      "t1": 27.707,
+      "text": "So you wrap pipes around the outside."
+     },
+     {
+      "t0": 27.677,
+      "t1": 31.019,
+      "text": "Rooms squeeze out of order? Nothing moves."
+     },
+     {
+      "t0": 30.989,
+      "t1": 35.045,
+      "text": "So you add a tiny electric switch."
+     },
+     {
+      "t0": 35.015,
+      "t1": 37.84,
+      "text": "It beats 100,000 times a day,"
+     },
+     {
+      "t0": 37.81,
+      "t1": 40.314,
+      "text": "pushing 7,500 litres of blood."
+     },
+     {
+      "t0": 40.284,
+      "t1": 43.489,
+      "text": "A lifetime: 2.5 billion beats. Non-stop."
+     },
+     {
+      "t0": 43.459,
+      "t1": 45.932,
+      "text": "That's why the heart is four rooms, four doors,"
+     },
+     {
+      "t0": 45.902,
+      "t1": 48.676,
+      "text": "and its own wiring."
+     },
+     {
+      "t0": 48.646,
+      "t1": 53.036,
+      "text": "Follow Integrity Hospital for more content like this."
+     }
+    ],
+    "end_s": 55.79,
+    "logo": {
+     "src": "brand/integrity-logo.jpg",
+     "t0": 53.19
+    },
+    "cap_bottom": 262
+   },
+   "transition_in": {
+    "type": "cut"
+   }
+  }
+ ],
+ "captions": [],
+ "audio": [
+  {
+   "src": "output/voice/integrity-heart-s3/integrity-heart-s3.wav",
+   "at_s": 0,
+   "role": "voice",
+   "volume": 1.0
+  },
+  {
+   "src": "assets/library/music/groove-143.mp3",
+   "at_s": 0,
+   "duration_s": 55.79,
+   "role": "music",
+   "volume": 0.16,
+   "fade_in_s": 0.4,
+   "fade_out_s": 2.2,
+   "duck": [
+    {
+     "from_s": 0.2,
+     "to_s": 4.425,
+     "gain": 0.6
+    },
+    {
+     "from_s": 4.725,
+     "to_s": 10.208,
+     "gain": 0.6
+    },
+    {
+     "from_s": 10.508,
+     "to_s": 15.33,
+     "gain": 0.6
+    },
+    {
+     "from_s": 15.63,
+     "to_s": 21.527,
+     "gain": 0.6
+    },
+    {
+     "from_s": 21.827,
+     "to_s": 27.427,
+     "gain": 0.6
+    },
+    {
+     "from_s": 27.727,
+     "to_s": 34.765,
+     "gain": 0.6
+    },
+    {
+     "from_s": 35.065,
+     "to_s": 40.034,
+     "gain": 0.6
+    },
+    {
+     "from_s": 40.334,
+     "to_s": 43.209,
+     "gain": 0.6
+    },
+    {
+     "from_s": 43.509,
+     "to_s": 48.395,
+     "gain": 0.6
+    },
+    {
+     "from_s": 48.696,
+     "to_s": 52.636,
+     "gain": 0.6
+    }
+   ]
+  },
+  {
+   "src": "assets/library/sfx/softpop.wav",
+   "at_s": 2.655,
+   "duration_s": 0.8,
+   "role": "sfx",
+   "volume": 0.45
+  },
+  {
+   "src": "assets/library/sfx/softpop.wav",
+   "at_s": 4.695,
+   "duration_s": 0.8,
+   "role": "sfx",
+   "volume": 0.45
+  },
+  {
+   "src": "assets/library/sfx/softpop.wav",
+   "at_s": 13.19,
+   "duration_s": 0.8,
+   "role": "sfx",
+   "volume": 0.45
+  },
+  {
+   "src": "assets/library/sfx/softpop.wav",
+   "at_s": 15.6,
+   "duration_s": 0.8,
+   "role": "sfx",
+   "volume": 0.45
+  },
+  {
+   "src": "assets/library/sfx/softpop.wav",
+   "at_s": 18.549,
+   "duration_s": 0.8,
+   "role": "sfx",
+   "volume": 0.45
+  },
+  {
+   "src": "assets/library/sfx/softpop.wav",
+   "at_s": 21.797,
+   "duration_s": 0.8,
+   "role": "sfx",
+   "volume": 0.45
+  },
+  {
+   "src": "assets/library/sfx/softpop.wav",
+   "at_s": 25.039,
+   "duration_s": 0.8,
+   "role": "sfx",
+   "volume": 0.45
+  },
+  {
+   "src": "assets/library/sfx/softpop.wav",
+   "at_s": 27.697,
+   "duration_s": 0.8,
+   "role": "sfx",
+   "volume": 0.45
+  },
+  {
+   "src": "assets/library/sfx/softpop.wav",
+   "at_s": 31.009,
+   "duration_s": 0.8,
+   "role": "sfx",
+   "volume": 0.45
+  },
+  {
+   "src": "assets/library/sfx/softpop.wav",
+   "at_s": 40.304,
+   "duration_s": 0.8,
+   "role": "sfx",
+   "volume": 0.45
+  },
+  {
+   "src": "assets/library/sfx/swish.wav",
+   "at_s": 4.525,
+   "duration_s": 0.5,
+   "role": "sfx",
+   "volume": 0.22
+  },
+  {
+   "src": "assets/library/sfx/swish.wav",
+   "at_s": 13.02,
+   "duration_s": 0.5,
+   "role": "sfx",
+   "volume": 0.22
+  },
+  {
+   "src": "assets/library/sfx/swish.wav",
+   "at_s": 24.869,
+   "duration_s": 0.5,
+   "role": "sfx",
+   "volume": 0.22
+  },
+  {
+   "src": "assets/library/sfx/swish.wav",
+   "at_s": 30.839,
+   "duration_s": 0.5,
+   "role": "sfx",
+   "volume": 0.22
+  },
+  {
+   "src": "assets/library/sfx/swish.wav",
+   "at_s": 43.309,
+   "duration_s": 0.5,
+   "role": "sfx",
+   "volume": 0.22
+  },
+  {
+   "src": "assets/library/sfx/softpop.wav",
+   "at_s": 53.44,
+   "duration_s": 0.8,
+   "role": "sfx",
+   "volume": 0.6
+  }
+ ],
+ "audio_target_lufs": -14,
+ "vignette": 0.0,
+ "grain": false
+}
