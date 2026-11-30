@@ -1,18 +1,16 @@
 {
- "provider": "gemini",
- "lang": "en-US",
- "voice": "Kore",
- "speed": 1.0,
+ "provider": "sarvam",
+ "lang": "en-IN",
+ "voice": "dev",
+ "speed": 1.12,
  "target_lufs": -14,
  "lead_in_s": 0.2,
  "lexicon": {},
  "fallback": [
-  "google",
-  "sarvam"
+  "gemini"
  ],
  "fallback_voices": {
-  "google": "en-IN-Chirp3-HD-Aoede",
-  "sarvam": "anushka"
+  "gemini": "Kore"
  },
  "segments": [
   {
@@ -63,5 +61,6 @@
    "style": "Speak FAST, brisk and energetic like a tech YouTuber, about two hundred words per minute, no long pauses, but every word crisp and clearly intelligible. Friendly, upbeat call to action",
    "pause_after_s": 0.12
   }
- ]
+ ],
+ "temperature": 1.0
 }
