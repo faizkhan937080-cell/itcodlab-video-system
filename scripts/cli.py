@@ -1295,7 +1295,7 @@ def cmd_voice_preview(a):
     r = subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", str(tmp / "in.wav"), "-ac", "1", "-b:a", "64k", str(pack / "voice.mp3")], capture_output=True, text=True)
     if r.returncode != 0:
         raise RuntimeError("mp3 failed: " + r.stderr[-300:])
-    print("REVIEW", json.dumps(review.publish(pack, f"{a.name}-voice")))
+    print("REVIEW", json.dumps(review.publish(pack, __import__("re").sub(r"-v\d+$", "", a.name) + "-voice")))
     return 0
 
 
