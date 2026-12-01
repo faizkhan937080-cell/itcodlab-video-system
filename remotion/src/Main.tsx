@@ -31,6 +31,8 @@ import {Three3D} from './components/Three3D';
 import {HeartCutaway} from './components/HeartCutaway';
 import {RankBars} from './components/RankBars';
 import {Saas30} from './components/Saas30';
+import {Health30} from './components/Health30';
+import {HealthCaptions} from './components/HealthCaptions';
 import {SaasCaptions} from './components/SaasCaptions';
 import {PotterScene} from './components/PotterScene';
 import {SkillTest} from './components/SkillTest';
@@ -80,6 +82,8 @@ const SceneBody: React.FC<{scene: SceneDef; colors: Colors}> = ({scene, colors})
       return <RankBars {...(p as any)} />;
     case 'saas30':
       return <Saas30 {...(p as any)} />;
+    case 'health30':
+      return <Health30 {...(p as any)} />;
     case 'three3d':
       return <Three3D shot={p.shot ?? 'cup_cig'} seed={p.seed} />;
     case 'clean_bg':
@@ -252,6 +256,8 @@ export const Main: React.FC<Plan> = (plan) => {
       {plan.captions && plan.captions.length ? (
         (plan.caption_style as any)?.look === 'saas' ? (
           <SaasCaptions captions={plan.captions} style={plan.caption_style as any} />
+        ) : (plan.caption_style as any)?.look === 'health' ? (
+          <HealthCaptions captions={plan.captions} style={plan.caption_style as any} />
         ) : plan.caption_style?.look === 'ext' ? (
           <ExtCaptions captions={plan.captions} style={plan.caption_style as any} />
         ) : (

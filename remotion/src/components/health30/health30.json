@@ -1,0 +1,331 @@
+{
+ "W": 1080,
+ "H": 1920,
+ "ev": {
+  "burst": 0.7,
+  "snap": 3.6,
+  "hl": 5.8,
+  "hl_jump": 6.25,
+  "collapse": 6.5,
+  "finale": 48.2,
+  "flash": 48.9,
+  "sweep": 49.3,
+  "pill": 51.2,
+  "type": [
+   51.8,
+   52.0,
+   52.2,
+   52.4,
+   52.6
+  ],
+  "post": 52.8,
+  "end": 54.0,
+  "report": 11.6,
+  "scan": [
+   11.9,
+   13.3
+  ],
+  "fixed": 13.3,
+  "teaser": [
+   14.2,
+   14.75
+  ],
+  "heart": 20.0,
+  "clear": 20.5,
+  "typing": [
+   20.35,
+   21.45
+  ],
+  "gut": 25.6,
+  "flag": 26.3,
+  "bio": 31.2,
+  "count": [
+   31.4,
+   31.65,
+   31.9
+  ],
+  "count_dur": 1.5,
+  "total": 33.8,
+  "consult": 38.6,
+  "fan": 38.9,
+  "annual": 45.9,
+  "bullets": [
+   46.3,
+   46.75,
+   47.15
+  ],
+  "doctor": 47.5
+ },
+ "matrix": {
+  "cell": 140,
+  "gap": 24,
+  "cx": 540,
+  "cy": 740
+ },
+ "final": {
+  "cell": 116,
+  "gap": 20,
+  "cx": 540,
+  "cy": 716
+ },
+ "hero": {
+  "tile": 170,
+  "gap": 24,
+  "y": 500
+ },
+ "orbit": {
+  "cx": 540,
+  "cy": 930,
+  "rx": 400,
+  "ry": 660,
+  "tile": 116
+ },
+ "layout": {
+  "header_y": 115,
+  "badge_y": 330,
+  "names_dy": 112,
+  "card_top": 690,
+  "card_h": 500,
+  "progress_y": 1613,
+  "caption_y": 0.71,
+  "footer_y": 1786,
+  "pill_top": 1150,
+  "pill_h": 112
+ },
+ "rows": [
+  {
+   "id": "fatigue",
+   "cmd": "/fatigue",
+   "in": 6.7,
+   "acts": [
+    7.3,
+    8.2,
+    9.1,
+    10.0,
+    10.9
+   ],
+   "apps": [
+    {
+     "id": "vitd",
+     "name": "Vitamin D",
+     "color": "#F59E0B"
+    },
+    {
+     "id": "b12",
+     "name": "Vitamin B12",
+     "color": "#EC4899"
+    },
+    {
+     "id": "ferritin",
+     "name": "Ferritin",
+     "color": "#EF4444"
+    },
+    {
+     "id": "cbc",
+     "name": "CBC",
+     "color": "#3B82F6"
+    },
+    {
+     "id": "tsh",
+     "name": "Thyroid TSH",
+     "color": "#8B5CF6"
+    }
+   ]
+  },
+  {
+   "id": "heart",
+   "cmd": "/heart",
+   "in": 15.1,
+   "acts": [
+    15.7,
+    16.6,
+    17.5,
+    18.4,
+    19.3
+   ],
+   "apps": [
+    {
+     "id": "lipid",
+     "name": "Lipid Profile",
+     "color": "#F97316"
+    },
+    {
+     "id": "hba1c",
+     "name": "HbA1c",
+     "color": "#DC2626"
+    },
+    {
+     "id": "apob",
+     "name": "ApoB",
+     "color": "#0EA5E9"
+    },
+    {
+     "id": "ecg",
+     "name": "ECG",
+     "color": "#E11D48"
+    },
+    {
+     "id": "crp",
+     "name": "hs-CRP",
+     "color": "#14B8A6"
+    }
+   ]
+  },
+  {
+   "id": "gut",
+   "cmd": "/gut",
+   "in": 21.7,
+   "acts": [
+    22.2,
+    22.9,
+    23.6,
+    24.3,
+    25.0
+   ],
+   "apps": [
+    {
+     "id": "liver",
+     "name": "Liver Panel",
+     "color": "#B45309"
+    },
+    {
+     "id": "pylori",
+     "name": "H. Pylori",
+     "color": "#65A30D"
+    },
+    {
+     "id": "stool",
+     "name": "Stool Test",
+     "color": "#A16207"
+    },
+    {
+     "id": "celiac",
+     "name": "Celiac Panel",
+     "color": "#D97706"
+    },
+    {
+     "id": "ultra",
+     "name": "Ultrasound",
+     "color": "#6366F1"
+    }
+   ]
+  },
+  {
+   "id": "hormones",
+   "cmd": "/hormones",
+   "in": 27.1,
+   "acts": [
+    27.6,
+    28.4,
+    29.2,
+    30.0,
+    30.8
+   ],
+   "apps": [
+    {
+     "id": "t3t4",
+     "name": "Free T3/T4",
+     "color": "#8B5CF6"
+    },
+    {
+     "id": "insulin",
+     "name": "Fasting Insulin",
+     "color": "#2563EB"
+    },
+    {
+     "id": "cortisol",
+     "name": "Cortisol",
+     "color": "#F59E0B"
+    },
+    {
+     "id": "pcos",
+     "name": "PCOS Panel",
+     "color": "#DB2777"
+    },
+    {
+     "id": "prolactin",
+     "name": "Prolactin",
+     "color": "#0D9488"
+    }
+   ]
+  },
+  {
+   "id": "sleep",
+   "cmd": "/sleep",
+   "in": 34.7,
+   "acts": [
+    35.2,
+    35.9,
+    36.6,
+    37.3,
+    38.0
+   ],
+   "apps": [
+    {
+     "id": "magnesium",
+     "name": "Magnesium",
+     "color": "#059669"
+    },
+    {
+     "id": "iron",
+     "name": "Iron Panel",
+     "color": "#475569"
+    },
+    {
+     "id": "sleep",
+     "name": "Sleep Study",
+     "color": "#4F46E5"
+    },
+    {
+     "id": "omega",
+     "name": "Omega-3",
+     "color": "#0891B2"
+    },
+    {
+     "id": "homocys",
+     "name": "Homocysteine",
+     "color": "#C026D3"
+    }
+   ]
+  },
+  {
+   "id": "annual",
+   "cmd": "/annual",
+   "in": 41.1,
+   "acts": [
+    41.7,
+    42.6,
+    43.5,
+    44.4,
+    45.3
+   ],
+   "apps": [
+    {
+     "id": "kidney",
+     "name": "Kidney KFT",
+     "color": "#E11D48"
+    },
+    {
+     "id": "uric",
+     "name": "Uric Acid",
+     "color": "#7C3AED"
+    },
+    {
+     "id": "calcium",
+     "name": "Calcium",
+     "color": "#64748B"
+    },
+    {
+     "id": "urine",
+     "name": "Urine Test",
+     "color": "#EAB308"
+    },
+    {
+     "id": "xray",
+     "name": "Chest X-Ray",
+     "color": "#0284C7"
+    }
+   ]
+  }
+ ]
+}

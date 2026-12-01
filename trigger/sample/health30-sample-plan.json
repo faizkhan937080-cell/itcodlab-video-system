@@ -1,0 +1,118 @@
+{
+ "title": "Integrity Hospital - 30 health tests, 6 rows (clinical 2.5D explainer)",
+ "fps": 60,
+ "orientation": "portrait",
+ "width": 1080,
+ "height": 1920,
+ "scenes": [
+  {
+   "id": "s1",
+   "duration_s": 7.2,
+   "template": "health30",
+   "props": {
+    "t0": 0.0,
+    "end_s": 54.0
+   },
+   "transition_in": {
+    "type": "cut"
+   }
+  },
+  {
+   "id": "s2",
+   "duration_s": 3.6,
+   "template": "health30",
+   "props": {
+    "t0": 11.3,
+    "end_s": 54.0
+   },
+   "transition_in": {
+    "type": "cut"
+   }
+  },
+  {
+   "id": "s3",
+   "duration_s": 2.6,
+   "template": "health30",
+   "props": {
+    "t0": 19.8,
+    "end_s": 54.0
+   },
+   "transition_in": {
+    "type": "cut"
+   }
+  },
+  {
+   "id": "s4",
+   "duration_s": 1.8,
+   "template": "health30",
+   "props": {
+    "t0": 25.4,
+    "end_s": 54.0
+   },
+   "transition_in": {
+    "type": "cut"
+   }
+  },
+  {
+   "id": "s5",
+   "duration_s": 3.4,
+   "template": "health30",
+   "props": {
+    "t0": 31.0,
+    "end_s": 54.0
+   },
+   "transition_in": {
+    "type": "cut"
+   }
+  },
+  {
+   "id": "s6",
+   "duration_s": 2.0,
+   "template": "health30",
+   "props": {
+    "t0": 38.4,
+    "end_s": 54.0
+   },
+   "transition_in": {
+    "type": "cut"
+   }
+  },
+  {
+   "id": "s7",
+   "duration_s": 2.6,
+   "template": "health30",
+   "props": {
+    "t0": 45.6,
+    "end_s": 54.0
+   },
+   "transition_in": {
+    "type": "cut"
+   }
+  },
+  {
+   "id": "s8",
+   "duration_s": 6.1,
+   "template": "health30",
+   "props": {
+    "t0": 47.9,
+    "end_s": 54.0
+   },
+   "transition_in": {
+    "type": "cut"
+   }
+  }
+ ],
+ "captions": [],
+ "audio": [
+  {
+   "src": "assets/library/music/groove-143.mp3",
+   "at_s": 0,
+   "duration_s": 29.3,
+   "role": "music",
+   "volume": 0.08
+  }
+ ],
+ "vignette": 0.0,
+ "grain": false,
+ "audio_target_lufs": -14
+}

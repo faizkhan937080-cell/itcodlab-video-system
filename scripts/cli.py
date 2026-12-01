@@ -1292,6 +1292,10 @@ def cmd_voice_preview(a):
     st.fetch(f"output/voice/{a.name}/{a.name}.wav", tmp / "in.wav")
     pack = tmp / "pack"
     pack.mkdir()
+    try:   # segment times (needed to place graphics on the spoken words); the preview still works without them
+        st.fetch(f"output/voice/{a.name}/{a.name}.json", pack / "voice.json")
+    except Exception as e:  # noqa: BLE001
+        print("no voice json:", str(e)[:120])
     r = subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", str(tmp / "in.wav"), "-ac", "1", "-b:a", "64k", str(pack / "voice.mp3")], capture_output=True, text=True)
     if r.returncode != 0:
         raise RuntimeError("mp3 failed: " + r.stderr[-300:])
