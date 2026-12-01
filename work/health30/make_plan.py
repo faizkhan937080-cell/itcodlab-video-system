@@ -17,7 +17,10 @@ EV, ROWS = C["ev"], C["rows"]
 assert len(SEG) == len(S)
 outs = [R["in"] - 0.1 for R in ROWS[1:]]
 sched, prev = [], 0.0
+SKIP = {"s5", "s7", "s13"}   # lines cut for time (voice is 152 wpm, slots are fixed): the cards already say them
 for s, (sid, a, b) in zip(S, SEG):
+    if sid in SKIP and sys.argv[2] != "est":
+        continue
     d = b - a
     at = max(s["at"], prev + 0.08)
     sched.append({"id": sid, "text": s["text"], "src_a": a, "d": d, "at": round(at, 3), "late": round(at - s["at"], 2)})
@@ -36,10 +39,10 @@ for x in sched:
         t0 = x["at"] + x["d"] * cum / tot
         cum += len(w) + 1
         shown = w
-        if (x["id"], w.lower()) in (("s1", "thirty"),):
+        if (x["id"], w.lower()) in (("s1b", "thirty"),):
             shown = "30"
         words.append({"text": shown, "start_s": round(t0, 3), "end_s": round(x["at"] + x["d"] * cum / tot, 3)})
-        if (x["id"], w if w != "Thirty" else "thirty") in {("s1", "thirty"), ("s1", "row."), ("s8", "hormone:"), ("s14", "body."), ("s14", "CHECK.")}:
+        if (x["id"], w if w != "Thirty" else "thirty") in {("s1b", "thirty"), ("s1b", "row."), ("s8", "hormone:"), ("s14", "body."), ("s14", "CHECK.")}:
             key_at.append(round(t0, 3))
         n_since = i - (brk[-1] + 1 if brk else -1) + 1
         if (w.endswith((",", ":", ".")) and n_since >= 2 and i < len(ws) - 1) or (n_since >= 5 and i < len(ws) - 1):
