@@ -25,8 +25,14 @@
  "segments": [
   {
    "id": "s1",
-   "text": "Thirty health tests can explain how you feel, but you only need one row.",
-   "style": "Speak FAST, brisk and energetic like a short-form health explainer narrator, about one hundred and seventy words per minute, no long pauses, but every word crisp and clearly intelligible. Warm, confident, friendly. A curious, inviting opening",
+   "text": "Hidden risk in your body?",
+   "style": "Speak FAST, brisk and energetic like a short-form health explainer narrator, about one hundred and seventy words per minute, no long pauses, but every word crisp and clearly intelligible. Warm, confident, friendly. A curious, inviting opening question",
+   "pause_after_s": 0.06
+  },
+  {
+   "id": "s1b",
+   "text": "Thirty tests, but you only need one row.",
+   "style": "Speak FAST, brisk and energetic like a short-form health explainer narrator, about one hundred and seventy words per minute, no long pauses, but every word crisp and clearly intelligible. Warm, confident, friendly. Smooth, clear, a light rhythm for lists",
    "pause_after_s": 0.06
   },
   {
@@ -103,7 +109,7 @@
   },
   {
    "id": "s14",
-   "text": "Don't get all thirty. Pick the right row for your body. Comment CHECK.",
+   "text": "Just pick the row for your body. Send this, comment CHECK.",
    "style": "Speak FAST, brisk and energetic like a short-form health explainer narrator, about one hundred and seventy words per minute, no long pauses, but every word crisp and clearly intelligible. Warm, confident, friendly. Calm advice, then a friendly call to action",
    "pause_after_s": 0.06
   }
