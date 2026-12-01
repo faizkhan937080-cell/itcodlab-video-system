@@ -10,7 +10,7 @@ ROOT = Path(__file__).resolve().parent.parent
 SPEC = ROOT / "remotion" / "src" / "components" / "health30" / "health30.json"
 TSX = ROOT / "remotion" / "src" / "components" / "Health30.tsx"
 ICONS = ROOT / "remotion" / "src" / "components" / "health30" / "icons.json"
-LOGO = ROOT / "remotion" / "public" / "brand" / "integrity-logo-v2.png"
+LOGO = ROOT / "remotion" / "public" / "brand" / "integrity-logo-v2-clear.png"
 W, H = 1080, 1920
 MARGIN = 0.03
 FONT = str(ROOT / "config" / "fonts" / "Inter-Bold.otf")   # real Inter Bold (weights 600-800 are within about 3 % of it)
@@ -78,7 +78,7 @@ def static_issues(spec):
         if name == "final" and bot > L["pill_top"] - 14:
             bad.append((name, f"grid bottom {bot:.0f} collides with the comment pill (top {L['pill_top']})"))
     if not LOGO.exists():
-        bad.append(("hook", "logo file missing: brand/integrity-logo-v2.png"))
+        bad.append(("hook", "logo file missing: brand/integrity-logo-v2-clear.png"))
     # shelf
     h = spec["hero"]
     sh = [(540 + (c - 2) * (h["tile"] + h["gap"]), h["y"], h["tile"]) for c in range(5)]

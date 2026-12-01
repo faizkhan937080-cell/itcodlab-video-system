@@ -62,21 +62,16 @@ const Ico: React.FC<{id: string; size: number; color?: string}> = ({id, size, co
   return <svg width={size} height={size} viewBox={`0 0 ${ic.w} ${ic.h}`} style={{color, display: 'block'}} dangerouslySetInnerHTML={{__html: ic.body}} />;
 };
 
-// Logo v2 is a 245x206 PNG with white padding and an opaque white ground: crop to the artwork in CSS, multiply blend removes the white. Colours untouched.
-const LOGO = 'brand/integrity-logo-v2.png';
-const Logo: React.FC<{w: number; style?: React.CSSProperties}> = ({w, style}) => {
-  const bx = 63, by = 84, bw = 120, bh = 40, s = w / bw;
+// Logo v2 (245x206 PNG, artwork on opaque white) -> derived brand/integrity-logo-v2-clear.png (work/health30/logo_clear.py: artwork crop, 4x, white to alpha, colours kept). Original file untouched.
+const LOGO = 'brand/integrity-logo-v2-clear.png';
+const Logo: React.FC<{w: number; style?: React.CSSProperties}> = ({w, style}) => (
+  <Img src={staticFile(LOGO)} style={{display: 'block', width: w, height: w / 3, ...style}} />
+);
+const LogoMark: React.FC<{size: number}> = ({size}) => { // the two-figure symbol only (avatar): left 44 x 30 units of the 120 x 40 artwork
+  const s = (size * 0.8) / 44;
   return (
-    <div style={{position: 'relative', width: w, height: bh * s, overflow: 'hidden', mixBlendMode: 'multiply', ...style}}>
-      <Img src={staticFile(LOGO)} style={{position: 'absolute', left: -bx * s, top: -by * s, width: 245 * s, height: 206 * s, maxWidth: 'none'}} />
-    </div>
-  );
-};
-const LogoMark: React.FC<{size: number}> = ({size}) => { // the two-figure symbol only (avatar)
-  const bx = 64, by = 84, bw = 42, bh = 30, s = (size * 0.8) / bw;
-  return (
-    <div style={{position: 'relative', width: bw * s, height: bh * s, overflow: 'hidden', mixBlendMode: 'multiply'}}>
-      <Img src={staticFile(LOGO)} style={{position: 'absolute', left: -bx * s, top: -by * s, width: 245 * s, height: 206 * s, maxWidth: 'none'}} />
+    <div style={{position: 'relative', width: 44 * s, height: 30 * s, overflow: 'hidden'}}>
+      <Img src={staticFile(LOGO)} style={{position: 'absolute', left: 0, top: 0, width: 120 * s, height: 40 * s, maxWidth: 'none'}} />
     </div>
   );
 };
