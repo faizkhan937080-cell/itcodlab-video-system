@@ -25,10 +25,10 @@ script = {"topic": "Integrity Hospital: thirty health tests in six rows (Faiz sc
  "note": "Prompt by Faiz. Lab numbers on screen (ferritin 8 ng/mL, vitamin D 14, insulin 18.4, cortisol 24.2, TSH 6.4) are demo values from the prompt: VERIFY reference ranges before publishing.",
  "text": text, "facts": facts, "segments": [{"id": i, "text": t, "at": a} for i, a, t in SEG]}
 json.dump(script, open("work/health30/script-v1.json", "w"), indent=1, ensure_ascii=False)
-STYLE = "Speak in a calm, warm, reassuring clinical-explainer tone, clear and not rushed, every word crisp and clearly intelligible, about one hundred and sixty words per minute. "
+STYLE = "Speak FAST, brisk and energetic like a short-form health explainer narrator, about one hundred and seventy words per minute, no long pauses, but every word crisp and clearly intelligible. Warm, confident, friendly. "
 tone = {"s1": "A curious, inviting opening", "s14": "Calm advice, then a friendly call to action"}
 voice = {"provider": "gemini", "lang": "en-IN", "voice": "Sulafat", "speed": 1.0, "target_lufs": -14, "lead_in_s": 0.0, "lexicon": {"CHECK": "check", "HbA1c": "H b A one C", "ApoB": "Apo B", "PCOS": "P C O S", "ECG": "E C G", "CRP": "C R P"},
  "fallback": ["gemini", "sarvam"], "fallback_voices": {"gemini": "Achird", "sarvam": "priya"}, "temperature": 0.9,
- "segments": [{"id": i, "text": t, "style": STYLE + tone.get(i, "Smooth, clear, a light rhythm for lists"), "pause_after_s": 0.1} for i, _, t in SEG]}
-json.dump(voice, open("trigger/voice/health30-v1.json", "w"), indent=1, ensure_ascii=False)
+ "segments": [{"id": i, "text": t, "style": STYLE + tone.get(i, "Smooth, clear, a light rhythm for lists"), "pause_after_s": 0.06} for i, _, t in SEG]}
+json.dump(voice, open("trigger/voice/health30-v2.json", "w"), indent=1, ensure_ascii=False)
 print(len(text.split()), "words")
