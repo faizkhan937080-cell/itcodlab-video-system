@@ -411,7 +411,7 @@ const RowGroup: React.FC<{r: number; t: number; fps: number}> = ({r, t, fps}) =>
   const inShelf = t >= row.in;
   return (
     <AbsoluteFill style={{transform: `translateY(${off}px)`, filter: blur > 0.1 ? `blur(${blur}px)` : undefined, opacity: 1 - clamp01((exitU - 0.55) / 0.45)}}>
-      {inShelf ? (
+      {inShelf && t < EV.finale ? (
         <div style={{position: 'absolute', left: 540 - wBadge / 2, top: L.badge_y - 34, width: wBadge, height: 68, borderRadius: 24, background: GRAD, color: '#fff', fontSize: 44, fontWeight: 800,
           display: 'flex', alignItems: 'center', justifyContent: 'center', opacity: badgeU, transform: `scale(${0.85 + 0.15 * badgeU})`, boxShadow: '0 14px 34px rgba(16,185,129,0.35)', fontFamily: FONTS['Inter']}}>
           {row.cmd}
@@ -419,7 +419,7 @@ const RowGroup: React.FC<{r: number; t: number; fps: number}> = ({r, t, fps}) =>
         </div>
       ) : null}
       {t < EV.finale ? row.apps.map((app, c) => <Tile key={app.id} app={app} p={poses[c]} />) : null}
-      {inShelf ? row.apps.map((app, c) => (
+      {inShelf && t < EV.finale ? row.apps.map((app, c) => (
         <React.Fragment key={app.id}>
           <div style={{position: 'absolute', left: heroPos(c).x - 100, width: 200, top: heroPos(c).y + C.layout.names_dy - 22, textAlign: 'center', fontSize: 22, fontWeight: 700, color: '#065F46', opacity: poses[c].label, whiteSpace: 'nowrap', fontFamily: FONTS['Inter']}}>
             {app.name}
