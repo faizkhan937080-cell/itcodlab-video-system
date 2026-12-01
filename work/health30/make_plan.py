@@ -17,7 +17,7 @@ EV, ROWS = C["ev"], C["rows"]
 assert len(SEG) == len(S)
 outs = [R["in"] - 0.1 for R in ROWS[1:]]
 sched, prev = [], 0.0
-SKIP = {"s5", "s7", "s13"}   # lines cut for time (voice is 152 wpm, slots are fixed): the cards already say them
+SKIP = {"s5"}   # lines cut for time (voice is 152 wpm, slots are fixed): the cards already say them
 for s, (sid, a, b) in zip(S, SEG):
     if sid in SKIP and sys.argv[2] != "est":
         continue
