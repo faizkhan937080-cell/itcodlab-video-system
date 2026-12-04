@@ -1,0 +1,27 @@
+{
+ "mode": "image",
+ "engine": "flux",
+ "width": 720,
+ "height": 1280,
+ "steps": 4,
+ "seed": 21,
+ "test": true,
+ "prompts": [
+  {
+   "id": "a",
+   "prompt": "Aardman-style stop-motion claymation, photoreal handmade plasticine, visible fingerprints in the clay, matte-satin clay surface, macro lens, shallow depth of field, creamy bokeh, vertical 9:16, no text, no logos. Extreme macro close-up in a dark room lit only by one warm candle, a terracotta clay hand with fingerprinted thick fingers rubbing near the tired drooping eye of a clay man, his short thick clay-coil hair half black half grey in focus, large off-white bulbous eyeball with heavy crease-lined eyelid, bead pupil, dramatic warm candle glow, deep shadows."
+  },
+  {
+   "id": "b",
+   "prompt": "Aardman-style stop-motion claymation, photoreal handmade plasticine, visible fingerprints in the clay, matte-satin clay surface, macro lens, shallow depth of field, creamy bokeh, vertical 9:16, no text, no logos. Ramesh: late-40s clay man, terracotta-brown skin, short thick clay-coil hair half black half grey, large bulbous off-white eyeballs, heavy drooping tired eyelids with crease lines, tiny bead pupils, long narrow trapezoid nose, thick notched brows, slit mouth, olive-green kurta. Mid-shot in a bright white plaster room with soft window light. Beside him stands Padosan: 50s clay woman, ochre skin, low bun, dusty teal-blue saree with cream drape, same bulbous eyes and heavy lids, she points one clay finger at him confidently, he looks exhausted, shoulders slumped."
+  },
+  {
+   "id": "c",
+   "prompt": "Aardman-style stop-motion claymation, photoreal handmade plasticine, visible fingerprints in the clay, matte-satin clay surface, macro lens, shallow depth of field, creamy bokeh, vertical 9:16, no text, no logos. Mid close-up in a white plaster room with window light: Chacha, 60s clay man, grey clay-coil hair, thick grey clay moustache, cream kurta with mustard shawl, large bulbous off-white eyeballs with heavy drooping eyelids, bead pupils, long narrow trapezoid nose, thick notched brows, holding up a small brown clay bottle of nuskha with a hand-made label blur, fingerprints on the clay."
+  },
+  {
+   "id": "d",
+   "prompt": "Aardman-style stop-motion claymation, photoreal handmade plasticine, visible fingerprints in the clay, matte-satin clay surface, macro lens, shallow depth of field, creamy bokeh, vertical 9:16, no text, no logos. Mid-shot in a clean bright hospital consultation room: Doctor, 40s clay man, short dark clay hair, white coat over light-blue shirt, clay stethoscope around neck, large bulbous eyes, sitting behind a desk; in front of the desk Ramesh (terracotta-brown clay man, half-grey coil hair, olive-green kurta, tired drooping eyelids) and Beti (early 20s clay woman, black braid over shoulder, sage and sky-blue kurti) sit listening. Soft window light, fingerprints in clay."
+  }
+ ]
+}
