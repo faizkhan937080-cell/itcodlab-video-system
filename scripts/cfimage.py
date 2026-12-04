@@ -10,7 +10,7 @@ from pathlib import Path
 
 BASE = "https://api.cloudflare.com/client/v4/accounts/{a}/ai/run/"
 CHAIN = ["@cf/black-forest-labs/flux-2-dev", "@cf/leonardo/lucid-origin", "@cf/leonardo/phoenix-1.0",
-         "@cf/black-forest-labs/flux-1-schnell"]   # best first; schnell last (steps only, may force square)
+         "@cf/black-forest-labs/flux-1-schnell", "hf-flux-schnell", "sdxl-lightning-cpu"]
 
 
 def _post(url, token, data, ctype, timeout=180):
@@ -40,7 +40,17 @@ def _png(ctype, raw):
     return out.getvalue(), im.size
 
 
-def one(model, prompt, w, h, steps, seed, acct, token, post=_post):
+HF_FLUX = "https://router.huggingface.co/hf-inference/models/black-forest-labs/FLUX.1-schnell"
+
+
+def one(model, prompt, w, h, steps, seed, acct, token, post=_post, hf=None):
+    if model == "hf-flux-schnell":   # same FLUX model through the Hugging Face router (HF_TOKEN)
+        body = {"inputs": prompt, "parameters": {"width": w, "height": h, "num_inference_steps": min(steps, 8), "seed": seed}}
+        return _png(*post(HF_FLUX, hf, json.dumps(body).encode(), "application/json"))
+    if model == "sdxl-lightning-cpu":   # last resort: runner CPU, slow but always available
+        from . import stills_api
+        png = stills_api._lightning(prompt, w, h, seed)
+        return _png("image/png", png)
     url = BASE.format(a=acct) + model
     if model.endswith("flux-2-dev"):
         data, ct = _multipart({"prompt": prompt, "width": w, "height": h, "steps": steps, "seed": seed})
@@ -54,11 +64,14 @@ def make(spec, outdir, env=os.environ, post=_post, chain=None):
     """Returns report list [{id, model, s, size, tried}]. Raises only when every engine failed for a picture."""
     from .common import stage
     import time
-    acct, token = env["CF_ACCOUNT_ID"], env["CF_API_TOKEN"]
+    acct, token, hf = env.get("CF_ACCOUNT_ID", ""), env.get("CF_API_TOKEN", ""), env.get("HF_TOKEN", "")
     out = Path(outdir)
     out.mkdir(parents=True, exist_ok=True)
     w, h = int(spec.get("width", 720)), int(spec.get("height", 1280))
-    rep, order = [], list(chain or CHAIN)
+    rep, order = [], [m for m in (chain or CHAIN) if (m.startswith("@cf/") and acct and token) or (m == "hf-flux-schnell" and hf)
+                      or m == "sdxl-lightning-cpu"]   # engine without its secret is skipped, never a blind 404
+    if not order:
+        raise RuntimeError("no engine available: set CF_ACCOUNT_ID+CF_API_TOKEN or HF_TOKEN")
     for i, it in enumerate(spec["prompts"]):
         f = out / f"key_{it['id']}.png"
         if f.exists() and f.stat().st_size > 0:   # resume
@@ -69,7 +82,7 @@ def make(spec, outdir, env=os.environ, post=_post, chain=None):
             t = time.time()
             try:
                 with stage("cf_image"):
-                    png, size = one(m, it["prompt"], w, h, int(spec.get("steps", 4)), int(spec.get("seed", 7)) + i, acct, token, post)
+                    png, size = one(m, it["prompt"], w, h, int(spec.get("steps", 4)), int(spec.get("seed", 7)) + i, acct, token, post, hf)
                 f.write_bytes(png)
                 rep.append({"id": it["id"], "model": m, "s": round(time.time() - t, 1), "size": list(size), "tried": tried})
                 order.remove(m)

@@ -29,3 +29,13 @@ def test_fallback_resume_and_names_engine(tmp_path):
     assert (tmp_path / "key_a.png").exists()
     n = len(calls)
     assert cfimage.make(spec, tmp_path, env, post)[0]["model"] == "cached" and len(calls) == n
+
+
+def test_no_secrets_skips_cf_and_uses_hf(tmp_path):
+    seen = []
+
+    def post(url, tok, data, ct, timeout=0):
+        seen.append(url)
+        return "image/png", _img()
+    rep = cfimage.make({"width": 72, "height": 128, "prompts": [{"id": "a", "prompt": "x"}]}, tmp_path, {"HF_TOKEN": "h"}, post)
+    assert rep[0]["model"] == "hf-flux-schnell" and "cloudflare" not in seen[0]
