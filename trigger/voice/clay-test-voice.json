@@ -7,7 +7,7 @@
  "temperature": 0.7,
  "target_lufs": -14,
  "lead_in_s": 0.2,
- "test": true,
+ "test": true, "v": 2,
  "segments": [
   {
    "id": "s1",
