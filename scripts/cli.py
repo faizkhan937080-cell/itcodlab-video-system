@@ -509,6 +509,14 @@ def cmd_voice_run(a):
         if a.no_upload:   # test runs: nothing goes to Drive (rule: tests never save)
             print(json.dumps(to_native({k: v for k, v in res.items() if k != "segments"}), ensure_ascii=False))
             print("test run: not uploaded")
+            if script.get("test"):   # test voice: small mp3 -> review branch so Claude/Faiz can listen (never Drive)
+                import subprocess
+                from . import review
+                pk = Path(wd) / "pack"
+                pk.mkdir()
+                subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", str(wav), "-ac", "1", "-b:a", "96k", str(pk / "voice.mp3")], check=True)
+                (pk / "voice.json").write_text(js.read_text(encoding="utf-8"), encoding="utf-8")
+                print("REVIEW", json.dumps(review.publish(pk, f"{name}")))
             return 0
         stg = _storage()
         rel = f"output/voice/{name}"

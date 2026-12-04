@@ -11,7 +11,7 @@ on:
         description: 'script path, e.g. trigger/voice/demo.json'
         required: true
 permissions:
-  contents: read
+  contents: write   # test voice: mp3 to branch review
 concurrency:
   group: voice
   cancel-in-progress: false
@@ -44,6 +44,8 @@ jobs:
           pip install -q --prefer-binary -r requirements.txt
           mkdir -p ~/.config/rclone
           printf '[gdrive]\ntype = drive\nscope = drive\ntoken = %s\n' "$RCLONE_TOKEN" > ~/.config/rclone/rclone.conf
+          git remote set-url origin "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git"
+          git config user.name itcod-worker; git config user.email worker@users.noreply.github.com
       - name: Make the voice
         run: |
           if [ -n "$SCRIPT_IN" ]; then FILES="$SCRIPT_IN"; else FILES=$(git diff --name-only HEAD~1 HEAD -- 'trigger/voice/*.json'); fi
