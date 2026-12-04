@@ -10,7 +10,7 @@ from pathlib import Path
 
 BASE = "https://api.cloudflare.com/client/v4/accounts/{a}/ai/run/"
 CHAIN = ["@cf/black-forest-labs/flux-2-dev", "@cf/leonardo/lucid-origin", "@cf/leonardo/phoenix-1.0",
-         "@cf/black-forest-labs/flux-1-schnell", "hf-flux-schnell", "sdxl-lightning-cpu"]
+         "@cf/black-forest-labs/flux-1-schnell", "hf-flux-schnell", "pollinations-flux", "sdxl-lightning-cpu"]
 
 
 def _post(url, token, data, ctype, timeout=180):
@@ -47,6 +47,13 @@ def one(model, prompt, w, h, steps, seed, acct, token, post=_post, hf=None):
     if model == "hf-flux-schnell":   # same FLUX model through the Hugging Face router (HF_TOKEN)
         body = {"inputs": prompt, "parameters": {"width": w, "height": h, "num_inference_steps": min(steps, 8), "seed": seed}}
         return _png(*post(HF_FLUX, hf, json.dumps(body).encode(), "application/json"))
+    if model == "pollinations-flux":   # free, no key; FLUX model, any size
+        import urllib.parse
+        u = ("https://image.pollinations.ai/prompt/" + urllib.parse.quote(prompt[:1500]) +
+             f"?width={w}&height={h}&model=flux&seed={seed}&nologo=true&private=true")
+        req = urllib.request.Request(u, headers={"User-Agent": "itcodlab/1.0"})
+        with urllib.request.urlopen(req, timeout=240) as r:
+            return _png(r.headers.get("Content-Type", ""), r.read())
     if model == "sdxl-lightning-cpu":   # last resort: runner CPU, slow but always available
         from . import stills_api
         png = stills_api._lightning(prompt, w, h, seed)
@@ -69,7 +76,7 @@ def make(spec, outdir, env=os.environ, post=_post, chain=None):
     out.mkdir(parents=True, exist_ok=True)
     w, h = int(spec.get("width", 720)), int(spec.get("height", 1280))
     rep, order = [], [m for m in (chain or CHAIN) if (m.startswith("@cf/") and acct and token) or (m == "hf-flux-schnell" and hf)
-                      or m == "sdxl-lightning-cpu"]   # engine without its secret is skipped, never a blind 404
+                      or m in ("sdxl-lightning-cpu", "pollinations-flux")]   # engine without its secret is skipped, never a blind 404
     if not order:
         raise RuntimeError("no engine available: set CF_ACCOUNT_ID+CF_API_TOKEN or HF_TOKEN")
     for i, it in enumerate(spec["prompts"]):

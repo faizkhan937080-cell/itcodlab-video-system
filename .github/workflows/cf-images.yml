@@ -29,6 +29,7 @@ jobs:
           python-version: '3.11'
           cache: pip
       - run: pip install -q --prefer-binary -r requirements.txt
+      - run: pip install -q --extra-index-url https://download.pytorch.org/whl/cpu torch diffusers transformers accelerate safetensors huggingface_hub
       - run: git remote set-url origin "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git"
       - name: Make keyframes
         run: ./run cf-images "${{ github.event.inputs.spec }}" | tail -20
