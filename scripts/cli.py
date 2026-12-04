@@ -625,6 +625,28 @@ def _stills_api_run(raw, name, a):
     return 0
 
 
+def cmd_cf_images(a):
+    """Free keyframes from Cloudflare Workers AI (runner only). Spec = trigger/videogen/*.json. Test: collage -> review, not Drive."""
+    import tempfile
+    from . import cfimage, costs, review
+    from .blender3d import contact_sheet
+    raw = json.loads(Path(a.spec).read_text(encoding="utf-8"))
+    name = Path(a.spec).stem
+    with tempfile.TemporaryDirectory(prefix="itcod-cf-") as wd:
+        wd = Path(wd)
+        rep = cfimage.make(raw, wd)
+        print("ENGINES", json.dumps(rep))
+        costs.add("cloudflare_workers_ai", calls=len(rep), images=len(rep), ok=True, paid=False)
+        sheet = wd / "sheet"
+        sheet.mkdir()
+        for f in sorted(wd.glob("key_*.png")):
+            (sheet / f"f_{f.stem[4:]}.png").write_bytes(f.read_bytes())
+        contact_sheet(sheet, max_tiles=10)
+        (sheet / "collage.jpg").rename(wd / "collage_frames.jpg")
+        print("REVIEW", json.dumps(review.publish(wd, f"sample-{name}")))
+    return 0
+
+
 def cmd_health(a):
     """Checker: which free services are alive today (run on the runner: ./run health)."""
     from . import health
@@ -1690,6 +1712,9 @@ def build_parser():
     s.add_argument("--no-smoke", action="store_true", help="skip the automatic preflight test")
     s.set_defaults(fn=cmd_videogen_run)
 
+    s = sub.add_parser("cf-images", help="free keyframes via Cloudflare Workers AI (runner only)")
+    s.add_argument("spec")
+    s.set_defaults(fn=cmd_cf_images)
     s = sub.add_parser("health", help="checker: which free services (voice, image, GPU) are alive today")
     s.set_defaults(fn=cmd_health)
 

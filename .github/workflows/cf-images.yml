@@ -1,0 +1,33 @@
+# Free keyframes from Cloudflare Workers AI (test: collage + pngs to branch review only, nothing to Drive).
+name: cf-images
+on:
+  workflow_dispatch:
+    inputs:
+      spec:
+        description: 'spec path, e.g. trigger/videogen/clay-test-keys.json'
+        required: true
+permissions:
+  contents: write
+concurrency:
+  group: cf-images
+  cancel-in-progress: false
+defaults:
+  run:
+    shell: bash
+jobs:
+  cf:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
+      CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+          cache: pip
+      - run: pip install -q --prefer-binary -r requirements.txt
+      - run: git remote set-url origin "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git"
+      - name: Make keyframes
+        run: ./run cf-images "${{ github.event.inputs.spec }}" | tail -20

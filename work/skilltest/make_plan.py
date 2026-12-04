@@ -28,7 +28,7 @@ d = Path("trigger/sample")
 two = round(starts[2], 3)  # parts 1 and 2
 (d / "skilltest-sample.json").write_text(json.dumps({"name": "skilltest", "plan": "skilltest-plan.json", "seconds": two, "times": [1.0, 3.0, 5.0, 7.0, 9.0, two - 4.5, two - 3.0, two - 1.5, two - 0.3]}), encoding="utf-8")
 # part 6 alone, silent (checks lottie / transitions / light leak / motion blur render on the runner)
-p6 = dict(title="skilltest part 6", **base, scenes=[dict(scenes[5], id="s1", duration_s=round(starts[6] - starts[5], 3))], captions=[], audio=[], audio_target_lufs=-14, vignette=0.0, grain=False)
+p6 = dict(title="skilltest part 6", **base, scenes=[dict(scenes[5], id="s1", duration_s=round(starts[6] - starts[5], 3))], captions=[], audio=[plan["audio"][1]], audio_target_lufs=-14, vignette=0.0, grain=False)
 (d / "skilltest6-plan.json").write_text(json.dumps(p6, indent=1, ensure_ascii=False), encoding="utf-8")
 (d / "skilltest6-sample.json").write_text(json.dumps({"name": "skilltest6", "plan": "skilltest6-plan.json", "seconds": p6["scenes"][0]["duration_s"], "times": [0.5, 1.5, 2.5, 3.5, 4.5, 5.5, 6.5, 7.5]}), encoding="utf-8")
 print(two, [s["duration_s"] for s in scenes])
