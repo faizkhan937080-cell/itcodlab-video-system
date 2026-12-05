@@ -5,6 +5,8 @@ on:
     inputs:
       run_id:
         required: true
+      run_id2:
+        default: ''
 permissions:
   contents: write
   actions: read
@@ -24,6 +26,14 @@ jobs:
         with:
           pattern: frames-*
           run-id: ${{ inputs.run_id }}
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: frames
+          merge-multiple: true
+      - uses: actions/download-artifact@v4
+        if: ${{ inputs.run_id2 != '' }}
+        with:
+          pattern: frames-*
+          run-id: ${{ inputs.run_id2 }}
           github-token: ${{ secrets.GITHUB_TOKEN }}
           path: frames
           merge-multiple: true

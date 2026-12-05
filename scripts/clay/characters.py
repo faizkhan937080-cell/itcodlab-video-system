@@ -97,7 +97,7 @@ def build(name, ox=0.0, oy=0.0, yaw=None, turn=None, ex=None):
     hair_build(name, S, H, ho, tree, hroot, skin)
     extras(name, S, P, root, cm, skin, hroot, tree)
     # head tilt (x=nod, y=roll, z=turn) in radians
-    t = S["head"]["tilt"]; hroot.rotation_euler = (t[0], t[1], (t[2] if name != "padosan" else math.radians(-22)) if turn is None else math.radians(turn))
+    t = S["head"]["tilt"]; hroot.rotation_euler = (t[0], t[1], (t[2] if (name != "padosan" or "tilt" in ex) else math.radians(-22)) if turn is None else math.radians(turn))
     root.scale = (S["h"],)*3; root.location = (ox, oy, 0); root.rotation_euler = (0, 0, math.radians(S["yaw"] if yaw is None else yaw))
     return root
 
