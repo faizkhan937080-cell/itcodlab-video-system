@@ -12,7 +12,7 @@ from pathlib import Path
 
 from .common import ROOT, limits, log, run_cmd, tail
 
-KEEP = ("collage_*.jpg", "style_record.json", "activity.json", "metrics_summary.json", "manifest.json", "descriptions.json", "video.mp4", "voice.mp3", "listen.json", "screen_candidates.jpg", "screen_candidates.json", "screen_crop.json", "capture.json", "key_*.png")
+KEEP = ("collage_*.jpg", "style_record.json", "activity.json", "metrics_summary.json", "manifest.json", "descriptions.json", "video.mp4", "voice.mp3", "listen.json", "screen_candidates.jpg", "screen_candidates.json", "screen_crop.json", "capture.json", "key_*.png", "voice.json")
 
 
 def _scrub(text, url):

@@ -8,7 +8,7 @@
  "target_lufs": -14,
  "lead_in_s": 0.15,
  "test": true,
- "v": 2,
+ "v": 3,
  "segments": [
   {
    "id": "s1",
