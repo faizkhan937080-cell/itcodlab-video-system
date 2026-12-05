@@ -1,0 +1,173 @@
+{
+ "engine": "sarvam",
+ "chars": 881,
+ "free_chars_left_this_month": null,
+ "voice": "amit",
+ "speed": 1.0,
+ "lang": "hi-IN",
+ "duration_s": 63.493,
+ "segments": [
+  {
+   "id": "s1",
+   "text": "Ramesh ji ko subah uthte hi thakaan.",
+   "start_s": 0.15,
+   "end_s": 2.604
+  },
+  {
+   "id": "s2",
+   "text": "Raat bhar sote, phir bhi thake.",
+   "start_s": 2.784,
+   "end_s": 4.798
+  },
+  {
+   "id": "s3",
+   "text": "Padosan boli, Ramesh ji, ye nuskha try karo.",
+   "start_s": 4.978,
+   "end_s": 8.08
+  },
+  {
+   "id": "s4",
+   "text": "Roz subah garam paani pi lo.",
+   "start_s": 8.26,
+   "end_s": 10.039
+  },
+  {
+   "id": "s5",
+   "text": "Chacha ne kaha, arre, bilkul ulta karo!",
+   "start_s": 10.219,
+   "end_s": 12.892
+  },
+  {
+   "id": "s6",
+   "text": "Thanda paani piyo, aur khoob so jao.",
+   "start_s": 13.072,
+   "end_s": 15.419
+  },
+  {
+   "id": "s7",
+   "text": "Ramesh ji confuse ho gaye.",
+   "start_s": 15.599,
+   "end_s": 17.009
+  },
+  {
+   "id": "s8",
+   "text": "Ek din garam, ek din thanda.",
+   "start_s": 17.189,
+   "end_s": 19.415
+  },
+  {
+   "id": "s9",
+   "text": "Haalat aur bigad gayi.",
+   "start_s": 19.595,
+   "end_s": 21.27
+  },
+  {
+   "id": "s10",
+   "text": "Phir Beti ne kaha, papa, bas ab bahut hua.",
+   "start_s": 21.45,
+   "end_s": 24.266
+  },
+  {
+   "id": "s11",
+   "text": "Hum Integrity Hospital chalte hain.",
+   "start_s": 24.446,
+   "end_s": 26.466
+  },
+  {
+   "id": "s12",
+   "text": "Nuskhe nahi, jaanch karwani chahiye.",
+   "start_s": 26.646,
+   "end_s": 29.265
+  },
+  {
+   "id": "s13",
+   "text": "Doctor sahab ne pyaar se bithaya.",
+   "start_s": 29.445,
+   "end_s": 31.803
+  },
+  {
+   "id": "s14",
+   "text": "Kuch simple jaanch likh di.",
+   "start_s": 31.983,
+   "end_s": 33.611
+  },
+  {
+   "id": "s15",
+   "text": "Khoon ki jaanch, aur zaroori checkups.",
+   "start_s": 33.791,
+   "end_s": 35.67
+  },
+  {
+   "id": "s16",
+   "text": "Report aayi, wajah saaf thi.",
+   "start_s": 35.85,
+   "end_s": 37.527
+  },
+  {
+   "id": "s17",
+   "text": "Thakaan ka asli karan kuch aur nikla.",
+   "start_s": 37.707,
+   "end_s": 39.844
+  },
+  {
+   "id": "s18",
+   "text": "Ab sahi salah se ilaaj shuru hua.",
+   "start_s": 40.024,
+   "end_s": 41.961
+  },
+  {
+   "id": "s19",
+   "text": "Kuch hi din mein Ramesh ji muskuraye.",
+   "start_s": 42.141,
+   "end_s": 43.999
+  },
+  {
+   "id": "s20",
+   "text": "Padosan boli, waah, ye to kamaal hai!",
+   "start_s": 44.179,
+   "end_s": 47.076
+  },
+  {
+   "id": "s21",
+   "text": "Chacha bole, hum bhi jaanch karwayenge.",
+   "start_s": 47.256,
+   "end_s": 49.639
+  },
+  {
+   "id": "s22",
+   "text": "Beti hasi, papa ab theek hain.",
+   "start_s": 49.819,
+   "end_s": 52.545
+  },
+  {
+   "id": "s23",
+   "text": "Yaad rakhiye, nuskhe se pehle jaanch.",
+   "start_s": 52.725,
+   "end_s": 55.691
+  },
+  {
+   "id": "s24",
+   "text": "Thakaan ko halke mein mat lo.",
+   "start_s": 55.871,
+   "end_s": 58.085
+  },
+  {
+   "id": "s25",
+   "text": "Integrity Hospital mein jaanch karwao.",
+   "start_s": 58.265,
+   "end_s": 60.663
+  },
+  {
+   "id": "s26",
+   "text": "Comment check likho, hum batayenge.",
+   "start_s": 60.843,
+   "end_s": 63.313
+  }
+ ],
+ "words": 159,
+ "wpm_speaking": 162.6,
+ "input_lufs": -20.2,
+ "target_lufs": -14.0,
+ "output_lufs": -16.5,
+ "synth_s": 55.7
+}
