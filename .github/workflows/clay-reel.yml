@@ -1,0 +1,57 @@
+# Clay reel: render 26 shots in parallel (CPU Cycles), compose with voice + subtitles, publish to branch review-clay. Finishes by itself, nothing left running.
+name: clay-reel
+on:
+  workflow_dispatch:
+    inputs:
+      samples:
+        default: '28'
+      w:
+        default: '720'
+      h:
+        default: '1280'
+permissions:
+  contents: write
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      matrix:
+        ids: ["1,2", "3,4", "5,6", "7,8", "9,10", "11,12", "13,14", "15,16", "17,18", "19,20", "21,22", "23,24", "25,26"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install -q bpy==4.2.0 2>&1 | tail -2
+      - run: python -m scripts.clay.shot --ids "${{ matrix.ids }}" --out out --w ${{ inputs.w }} --h ${{ inputs.h }} --samples ${{ inputs.samples }} 2>&1 | grep -E "SHOT|Error|Traceback" | tail -20
+      - uses: actions/upload-artifact@v4
+        with:
+          name: frames-${{ strategy.job-index }}
+          path: out/*.png
+  compose:
+    needs: render
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install -q pillow
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: frames-*
+          path: frames
+          merge-multiple: true
+      - run: python -m scripts.clay_compose --frames frames --voice trigger/clay/voice.mp3 --voice-json trigger/clay/voice.json --logo remotion/public/brand/integrity-logo-v2-clear.png --out pack
+      - name: Publish pack to branch review-clay (test, not Drive)
+        run: |
+          true
+          git config user.name itcod-bot; git config user.email bot@itcod.local
+          git checkout -q --orphan review-clay
+          git rm -rq --cached . >/dev/null 2>&1 || true
+          git add -f pack
+          git commit -qm "clay reel pack"
+          git push -qf origin review-clay

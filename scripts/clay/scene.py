@@ -42,13 +42,13 @@ def props():
 
 def lights(face=False):
     bpy.ops.object.light_add(type="AREA", location=(-2.6, 0.2, 1.7)); k = bpy.context.active_object   # window key
-    k.data.energy = 950; k.data.size = 1.6; k.data.color = (1, .84, .66); k.rotation_euler = (math.radians(80), 0, math.radians(-75))
+    k.data.energy = 1150; k.data.size = 1.6; k.data.color = (1, .76, .52); k.rotation_euler = (math.radians(80), 0, math.radians(-75))
     bpy.ops.object.light_add(type="AREA", location=(2.2, -3.0, 1.9)); a = bpy.context.active_object
-    a.data.energy = 30; a.data.size = 3; a.data.color = (.78, .85, 1); a.rotation_euler = (math.radians(70), 0, math.radians(35))
+    a.data.energy = 16; a.data.size = 3; a.data.color = (.78, .85, 1); a.rotation_euler = (math.radians(70), 0, math.radians(35))
     bpy.ops.object.light_add(type="AREA", location=(0.8, 1.0, 2.2)); rm = bpy.context.active_object   # rim from behind
     rm.data.energy = 200; rm.data.size = 1.2; rm.data.color = (1, .8, .6); rm.rotation_euler = (math.radians(120), 0, math.radians(15))
     w = bpy.data.worlds.new("w"); bpy.context.scene.world = w; w.use_nodes = True
-    w.node_tree.nodes["Background"].inputs[0].default_value = (.42, .38, .34, 1); w.node_tree.nodes["Background"].inputs[1].default_value = .12
+    w.node_tree.nodes["Background"].inputs[0].default_value = (.40, .33, .27, 1); w.node_tree.nodes["Background"].inputs[1].default_value = .07
 
 def camera(loc, target, lens, fstop, focus):
     bpy.ops.object.camera_add(location=loc); c = bpy.context.active_object
@@ -68,7 +68,7 @@ def setup(w, h, samples):
     sc.view_settings.view_transform = "AgX" if "AgX" in vt else "Filmic"
     try: sc.view_settings.look = "AgX - Medium High Contrast" if "AgX" in vt else "Medium High Contrast"
     except Exception: pass
-    sc.view_settings.exposure = -0.7
+    sc.view_settings.exposure = -0.85
 
 CAST = [("chacha", -.88, .10, 12), ("ramesh", -.42, -.02, 8), ("padosan", .14, -.06, -22), ("beti", .62, .08, -14), ("doctor", 1.06, .14, -20)]
 

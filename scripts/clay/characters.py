@@ -67,8 +67,14 @@ SPECS = {
       armR=arm((.175, 0, .615), (.17, -.03, .465), HANG_R), legL=dict(), legR=dict())),
 }
 
-def build(name, ox=0.0, oy=0.0, yaw=None, turn=None):
-    S = SPECS[name]; P = S["pose"]; H = S["H"]
+def build(name, ox=0.0, oy=0.0, yaw=None, turn=None, ex=None):
+    import copy
+    S = copy.deepcopy(SPECS[name]); P = S["pose"]; H = S["H"]
+    ex = ex or {}   # per-shot expression: smile, droop, look=(x,y), tilt=(nod,roll,turn)
+    if "smile" in ex: H["mouth"]["smile"] = ex["smile"]
+    if "droop" in ex: H["eye"]["droop"] = ex["droop"]
+    if "look" in ex: H["eye"]["look"] = tuple(ex["look"])
+    if "tilt" in ex: S["head"]["tilt"] = tuple(ex["tilt"])
     root = bpy.data.objects.new(name+"_root", None); geo.link(root)
     skin = M.set_for(name, S["skin"]); skin["brow"] = M.clay(name+"_brow", S["brow"], rough=.6, ridge=180, smudge=20, bump=.4, knife=.9)
     smat = skin["skin"]
@@ -91,7 +97,7 @@ def build(name, ox=0.0, oy=0.0, yaw=None, turn=None):
     hair_build(name, S, H, ho, tree, hroot, skin)
     extras(name, S, P, root, cm, skin, hroot, tree)
     # head tilt (x=nod, y=roll, z=turn) in radians
-    t = S["head"]["tilt"]; hroot.rotation_euler = (t[0], t[1], (t[2] if name != "padosan" else math.radians(-40)) if turn is None else math.radians(turn))
+    t = S["head"]["tilt"]; hroot.rotation_euler = (t[0], t[1], (t[2] if name != "padosan" else math.radians(-22)) if turn is None else math.radians(turn))
     root.scale = (S["h"],)*3; root.location = (ox, oy, 0); root.rotation_euler = (0, 0, math.radians(S["yaw"] if yaw is None else yaw))
     return root
 
