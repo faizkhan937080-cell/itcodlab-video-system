@@ -15,7 +15,8 @@ def chunks(text):
         cur.append(w)
         if len(cur) >= 3 or (len(cur) == 2 and len(" ".join(cur)) > 13): out.append(cur); cur = []
     if cur: out.append(cur)
-    if len(out) > 1 and len(out[-1]) == 1: out[-2] += out.pop()
+    if len(out) > 1 and len(out[-1]) == 1:
+        last = out.pop(); out[-1] = out[-1] + last
     return [" ".join(c) for c in out]
 
 def sub(img, text, y):
