@@ -1,0 +1,39 @@
+# Re-compose the clay reel from the frames of an earlier clay-reel run (no re-render). Finishes by itself.
+name: clay-compose
+on:
+  workflow_dispatch:
+    inputs:
+      run_id:
+        required: true
+permissions:
+  contents: write
+  actions: read
+jobs:
+  compose:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg && pip install -q pillow
+      - name: voice files (committed to main after the voice job)
+        run: git fetch -q origin main && git checkout origin/main -- trigger/clay && ls trigger/clay
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: frames-*
+          run-id: ${{ inputs.run_id }}
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: frames
+          merge-multiple: true
+      - run: python -m scripts.clay_compose --frames frames --voice trigger/clay/voice.mp3 --voice-json trigger/clay/voice.json --logo remotion/public/brand/integrity-logo-v2-clear.png --out pack
+      - name: Publish pack to branch review-clay (test, not Drive)
+        run: |
+          true
+          git config user.name itcod-bot; git config user.email bot@itcod.local
+          git checkout -q --orphan review-clay
+          git rm -rq --cached . >/dev/null 2>&1 || true
+          git add -f pack
+          git commit -qm "clay reel pack"
+          git push -qf origin review-clay
