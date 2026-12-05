@@ -1,0 +1,115 @@
+{
+ "provider": "sarvam",
+ "lang": "en-IN",
+ "voice": "priya",
+ "speed": 1.3,
+ "target_lufs": -14,
+ "lead_in_s": 0.0,
+ "lexicon": {
+  "CHECK": "check",
+  "HbA1c": "H b A one C",
+  "ApoB": "Apo B",
+  "PCOS": "P C O S",
+  "ECG": "E C G",
+  "CRP": "C R P"
+ },
+ "fallback": [
+  "gemini"
+ ],
+ "temperature": 1.0,
+ "segments": [
+  {
+   "id": "s1",
+   "text": "Hidden risk in your body?",
+   "style": "Speak FAST, brisk and energetic like a short-form health explainer narrator, about one hundred and seventy words per minute, no long pauses, but every word crisp and clearly intelligible. Warm, confident, friendly. A curious, inviting opening question",
+   "pause_after_s": 0.06
+  },
+  {
+   "id": "s1b",
+   "text": "Thirty tests, but you only need one row.",
+   "style": "Speak FAST, brisk and energetic like a short-form health explainer narrator, about one hundred and seventy words per minute, no long pauses, but every word crisp and clearly intelligible. Warm, confident, friendly. Smooth, clear, a light rhythm for lists",
+   "pause_after_s": 0.06
+  },
+  {
+   "id": "s2",
+   "text": "Row one is fatigue: vitamin D, B12, ferritin, blood count, thyroid.",
+   "style": "Speak FAST, brisk and energetic like a short-form health explainer narrator, about one hundred and seventy words per minute, no long pauses, but every word crisp and clearly intelligible. Warm, confident, friendly. Smooth, clear, a light rhythm for lists",
+   "pause_after_s": 0.06
+  },
+  {
+   "id": "s3",
+   "text": "Ferritin and vitamin D are low, so the root cause is found.",
+   "style": "Speak FAST, brisk and energetic like a short-form health explainer narrator, about one hundred and seventy words per minute, no long pauses, but every word crisp and clearly intelligible. Warm, confident, friendly. Smooth, clear, a light rhythm for lists",
+   "pause_after_s": 0.06
+  },
+  {
+   "id": "s4",
+   "text": "Row two is heart: lipids, HbA1c, ApoB, ECG, CRP.",
+   "style": "Speak FAST, brisk and energetic like a short-form health explainer narrator, about one hundred and seventy words per minute, no long pauses, but every word crisp and clearly intelligible. Warm, confident, friendly. Smooth, clear, a light rhythm for lists",
+   "pause_after_s": 0.06
+  },
+  {
+   "id": "s5",
+   "text": "A plan is ready before trouble starts.",
+   "style": "Speak FAST, brisk and energetic like a short-form health explainer narrator, about one hundred and seventy words per minute, no long pauses, but every word crisp and clearly intelligible. Warm, confident, friendly. Smooth, clear, a light rhythm for lists",
+   "pause_after_s": 0.06
+  },
+  {
+   "id": "s6",
+   "text": "Row three is gut: liver, pylori, stool, celiac, ultrasound.",
+   "style": "Speak FAST, brisk and energetic like a short-form health explainer narrator, about one hundred and seventy words per minute, no long pauses, but every word crisp and clearly intelligible. Warm, confident, friendly. Smooth, clear, a light rhythm for lists",
+   "pause_after_s": 0.06
+  },
+  {
+   "id": "s7",
+   "text": "Bloating gets scanned, not guessed.",
+   "style": "Speak FAST, brisk and energetic like a short-form health explainer narrator, about one hundred and seventy words per minute, no long pauses, but every word crisp and clearly intelligible. Warm, confident, friendly. Smooth, clear, a light rhythm for lists",
+   "pause_after_s": 0.06
+  },
+  {
+   "id": "s8",
+   "text": "Row four is hormone: thyroid, insulin, cortisol, PCOS, prolactin.",
+   "style": "Speak FAST, brisk and energetic like a short-form health explainer narrator, about one hundred and seventy words per minute, no long pauses, but every word crisp and clearly intelligible. Warm, confident, friendly. Smooth, clear, a light rhythm for lists",
+   "pause_after_s": 0.06
+  },
+  {
+   "id": "s9",
+   "text": "Three hidden triggers, found in one visit.",
+   "style": "Speak FAST, brisk and energetic like a short-form health explainer narrator, about one hundred and seventy words per minute, no long pauses, but every word crisp and clearly intelligible. Warm, confident, friendly. Smooth, clear, a light rhythm for lists",
+   "pause_after_s": 0.06
+  },
+  {
+   "id": "s10",
+   "text": "Row five is sleep: magnesium, iron, sleep study, omega three, homocysteine.",
+   "style": "Speak FAST, brisk and energetic like a short-form health explainer narrator, about one hundred and seventy words per minute, no long pauses, but every word crisp and clearly intelligible. Warm, confident, friendly. Smooth, clear, a light rhythm for lists",
+   "pause_after_s": 0.06
+  },
+  {
+   "id": "s11",
+   "text": "One consult builds your plan.",
+   "style": "Speak FAST, brisk and energetic like a short-form health explainer narrator, about one hundred and seventy words per minute, no long pauses, but every word crisp and clearly intelligible. Warm, confident, friendly. Smooth, clear, a light rhythm for lists",
+   "pause_after_s": 0.06
+  },
+  {
+   "id": "s12",
+   "text": "Row six is annual: kidney, uric acid, calcium, urine, chest X-ray.",
+   "style": "Speak FAST, brisk and energetic like a short-form health explainer narrator, about one hundred and seventy words per minute, no long pauses, but every word crisp and clearly intelligible. Warm, confident, friendly. Smooth, clear, a light rhythm for lists",
+   "pause_after_s": 0.06
+  },
+  {
+   "id": "s13",
+   "text": "Doctor reviewed, and risks ruled out.",
+   "style": "Speak FAST, brisk and energetic like a short-form health explainer narrator, about one hundred and seventy words per minute, no long pauses, but every word crisp and clearly intelligible. Warm, confident, friendly. Smooth, clear, a light rhythm for lists",
+   "pause_after_s": 0.06
+  },
+  {
+   "id": "s14",
+   "text": "Just pick the row for your body. Send this, comment CHECK.",
+   "style": "Speak FAST, brisk and energetic like a short-form health explainer narrator, about one hundred and seventy words per minute, no long pauses, but every word crisp and clearly intelligible. Warm, confident, friendly. Calm advice, then a friendly call to action",
+   "pause_after_s": 0.06
+  }
+ ],
+ "fallback_voices": {
+  "gemini": "Sulafat"
+ }
+}

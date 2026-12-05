@@ -1,0 +1,92 @@
+{
+ "topic": "Medical AI by specialty: FDA-cleared AI devices ranking (radiology, cardiology, neurology)",
+ "hook_formula": "question with stake (you + stroke) then number reveal; sansser result-first / open loop",
+ "text": "Is AI reading your stroke scan? Seventy-six percent of all FDA-cleared medical AI does just one job, reading scans. Here are the top three places hospitals already use AI, ranked by approved tools. Number three, neurology, about four percent, with AI that flags a possible stroke on a brain scan so the team can act faster. Number two, cardiology, about ten percent, with AI that spots irregular rhythms like atrial fibrillation, a major risk factor for stroke. Number one, radiology, about seventy-six percent, with AI that checks X-rays, CT and MRI scans for lung nodules that could be cancer, fractures and bleeds. Over one thousand AI tools are already approved, but they just assist doctors, and they can be wrong, so doctors make the final call. Share this with someone in healthcare, and follow Integrity Hospital.",
+ "facts": [
+  {
+   "number": "six",
+   "source": "https://www.fda.gov/medical-devices/software-medical-device-samd/artificial-intelligence-enabled-medical-devices",
+   "note": "radiology about three quarters (about 76 percent) of FDA AI-enabled device authorisations - VERIFY exact share in the current list"
+  },
+  {
+   "number": "three",
+   "source": "https://www.fda.gov/medical-devices/software-medical-device-samd/artificial-intelligence-enabled-medical-devices",
+   "note": "top three FDA review panels: radiology, cardiovascular, neurology"
+  },
+  {
+   "number": "four",
+   "source": "https://www.fda.gov/medical-devices/software-medical-device-samd/artificial-intelligence-enabled-medical-devices",
+   "note": "neurology about 4 percent - VERIFY"
+  },
+  {
+   "number": "ten",
+   "source": "https://www.fda.gov/medical-devices/software-medical-device-samd/artificial-intelligence-enabled-medical-devices",
+   "note": "cardiovascular about 10 percent - VERIFY"
+  },
+  {
+   "number": "thousand",
+   "source": "https://www.fda.gov/medical-devices/software-medical-device-samd/artificial-intelligence-enabled-medical-devices",
+   "note": "list passed 1,000 AI-enabled devices (late 2024) and keeps growing"
+  },
+  {
+   "number": "AF",
+   "source": "https://www.heart.org/en/health-topics/atrial-fibrillation/why-atrial-fibrillation-af-or-afib-matters",
+   "note": "atrial fibrillation raises stroke risk about five-fold (AHA)"
+  },
+  {
+   "number": "nodules",
+   "source": "https://www.cancer.org/cancer/types/lung-cancer/detection-diagnosis-staging/signs-symptoms.html",
+   "note": "lung nodules can be early lung cancer; most are benign - wording 'could be cancer'"
+  },
+  {
+   "number": "two",
+   "source": "https://www.fda.gov/medical-devices/software-medical-device-samd/artificial-intelligence-enabled-medical-devices",
+   "note": "rank two = cardiovascular panel (countdown label, not a statistic)"
+  }
+ ],
+ "ref": {
+  "text": "This website cost me one dollar and nobody can tell AI made it. Here is how, in three steps. Then you add the key. Comment skill for the three skills.",
+  "sentences": {
+   "words_mean": 16.9
+  },
+  "cta_words": [
+   "comment",
+   "follow"
+  ]
+ },
+ "note": "WebSearch not available to this agent: figures from the FDA list as known, NOT live-fetched; verify before posting",
+ "segments": [
+  {
+   "id": "s1",
+   "text": "Is AI reading your stroke scan?"
+  },
+  {
+   "id": "s2",
+   "text": "Seventy-six percent of all FDA-cleared medical AI does just one job, reading scans."
+  },
+  {
+   "id": "s3",
+   "text": "Here are the top three places hospitals already use AI, ranked by approved tools."
+  },
+  {
+   "id": "s4",
+   "text": "Number three, neurology, about four percent, with AI that flags a possible stroke on a brain scan so the team can act faster."
+  },
+  {
+   "id": "s5",
+   "text": "Number two, cardiology, about ten percent, with AI that spots irregular rhythms like atrial fibrillation, a major risk factor for stroke."
+  },
+  {
+   "id": "s6",
+   "text": "Number one, radiology, about seventy-six percent, with AI that checks X-rays, CT and MRI scans for lung nodules that could be cancer, fractures and bleeds."
+  },
+  {
+   "id": "s7",
+   "text": "Over one thousand AI tools are already approved, but they just assist doctors, and they can be wrong, so doctors make the final call."
+  },
+  {
+   "id": "s8",
+   "text": "Share this with someone in healthcare, and follow Integrity Hospital."
+  }
+ ]
+}

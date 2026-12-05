@@ -1,0 +1,61 @@
+{
+ "provider": "gemini",
+ "lang": "en-US",
+ "voice": "Kore",
+ "speed": 1.0,
+ "target_lufs": -14,
+ "lead_in_s": 0.2,
+ "lexicon": {},
+ "fallback": [
+  "google",
+  "sarvam"
+ ],
+ "fallback_voices": {
+  "google": "en-IN-Chirp3-HD-Aoede",
+  "sarvam": "anushka"
+ },
+ "segments": [
+  {
+   "id": "s1",
+   "text": "Seventy-six percent of all FDA-cleared medical AI does just one job, and it is reading your scans.",
+   "style": "Punchy, confident, fast but every word clearly intelligible. Bold opening claim, then a beat of weight on 'reading your scans'",
+   "pause_after_s": 0.2
+  },
+  {
+   "id": "s2",
+   "text": "Here are the top three places hospitals already use AI, ranked by how many approved tools each one has.",
+   "style": "Punchy, confident, brisk and clear. Setting up a countdown",
+   "pause_after_s": 0.2
+  },
+  {
+   "id": "s3",
+   "text": "Number three, neurology, about four percent, with AI that flags a possible stroke on a brain scan so the team can act faster.",
+   "style": "Punchy, confident, fast but clear. Announce the rank with energy",
+   "pause_after_s": 0.2
+  },
+  {
+   "id": "s4",
+   "text": "Number two, cardiology, about ten percent, with AI that reads heart rhythms and spots problems like atrial fibrillation.",
+   "style": "Punchy, confident, fast but clear. Rising energy",
+   "pause_after_s": 0.2
+  },
+  {
+   "id": "s5",
+   "text": "Number one, radiology, about seventy-six percent, with AI that checks X-rays, CT and MRI scans for lung nodules, fractures and bleeds.",
+   "style": "Punchy, confident, fast but clear. Big reveal, the biggest energy",
+   "pause_after_s": 0.2
+  },
+  {
+   "id": "s6",
+   "text": "Over one thousand AI tools are already approved, but they assist doctors, they never replace them.",
+   "style": "Punchy, confident, clear. Grounded and reassuring, slightly slower on 'never replace them'",
+   "pause_after_s": 0.2
+  },
+  {
+   "id": "s7",
+   "text": "Follow Integrity Hospital for more.",
+   "style": "Friendly, upbeat, clear call to action",
+   "pause_after_s": 0.2
+  }
+ ]
+}

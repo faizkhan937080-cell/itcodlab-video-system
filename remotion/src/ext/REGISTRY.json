@@ -1,0 +1,532 @@
+{
+ "caption-weight": {
+  "source": "remocn",
+  "url": "https://github.com/Remocn/remocn/tree/main/registry/remocn/caption-weight",
+  "licence": "MIT",
+  "commit": "1d15141",
+  "title": "Caption Weight",
+  "files": [
+   "ext/remocn/caption-weight.tsx"
+  ],
+  "sha256": "f6a93a67559c2592",
+  "deps": [
+   "@remotion/captions",
+   "remotion"
+  ]
+ },
+ "caption-word-pop": {
+  "source": "remocn",
+  "url": "https://github.com/Remocn/remocn/tree/main/registry/remocn/caption-word-pop",
+  "licence": "MIT",
+  "commit": "1d15141",
+  "title": "Caption Word Pop",
+  "files": [
+   "ext/remocn/caption-word-pop.tsx"
+  ],
+  "sha256": "5607f7495e5d54bb",
+  "deps": [
+   "@remotion/captions",
+   "remotion"
+  ]
+ },
+ "caption-dim-progress": {
+  "source": "remocn",
+  "url": "https://github.com/Remocn/remocn/tree/main/registry/remocn/caption-dim-progress",
+  "licence": "MIT",
+  "commit": "1d15141",
+  "title": "Caption Dim Progress",
+  "files": [
+   "ext/remocn/caption-dim-progress.tsx"
+  ],
+  "sha256": "ada383daff356fca",
+  "deps": [
+   "@remotion/captions",
+   "remotion"
+  ]
+ },
+ "caption-active-pop": {
+  "source": "remocn",
+  "url": "https://github.com/Remocn/remocn/tree/main/registry/remocn/caption-active-pop",
+  "licence": "MIT",
+  "commit": "1d15141",
+  "title": "Caption Active Pop",
+  "files": [
+   "ext/remocn/caption-active-pop.tsx"
+  ],
+  "sha256": "ad2b0e209d6d392c",
+  "deps": [
+   "@remotion/captions",
+   "remotion"
+  ]
+ },
+ "caption-core": {
+  "source": "remocn",
+  "url": "https://github.com/Remocn/remocn/tree/main/registry/remocn/caption-core",
+  "licence": "MIT",
+  "commit": "1d15141",
+  "title": "Caption Core",
+  "files": [
+   "ext/remocn/caption-core.ts"
+  ],
+  "sha256": "9234dc8de0f03971",
+  "deps": [
+   "@remotion/captions",
+   "remotion"
+  ]
+ },
+ "checkbox": {
+  "source": "remocn",
+  "url": "https://github.com/Remocn/remocn/tree/main/registry/remocn/checkbox",
+  "licence": "MIT",
+  "commit": "1d15141",
+  "title": "UI Checkbox",
+  "files": [
+   "ext/remocn/checkbox.tsx",
+   "ext/remocn/use-checkbox-transition.ts"
+  ],
+  "sha256": "bc94beadbeba070f",
+  "deps": [
+   "remotion"
+  ]
+ },
+ "cursor": {
+  "source": "remocn",
+  "url": "https://github.com/Remocn/remocn/tree/main/registry/remocn/cursor",
+  "licence": "MIT",
+  "commit": "1d15141",
+  "title": "UI Cursor",
+  "files": [
+   "ext/remocn/cursor.tsx",
+   "ext/remocn/use-cursor-path.ts"
+  ],
+  "sha256": "f011c4640c04fef1",
+  "deps": [
+   "remotion"
+  ]
+ },
+ "input": {
+  "source": "remocn",
+  "url": "https://github.com/Remocn/remocn/tree/main/registry/remocn/input",
+  "licence": "MIT",
+  "commit": "1d15141",
+  "title": "UI Input",
+  "files": [
+   "ext/remocn/input.tsx",
+   "ext/remocn/use-input-transition.ts"
+  ],
+  "sha256": "8cecd354765b248e",
+  "deps": [
+   "remotion"
+  ]
+ },
+ "typing-indicator": {
+  "source": "remocn",
+  "url": "https://github.com/Remocn/remocn/tree/main/registry/remocn/typing-indicator",
+  "licence": "MIT",
+  "commit": "1d15141",
+  "title": "UI Typing Indicator",
+  "files": [
+   "ext/remocn/typing-indicator.tsx"
+  ],
+  "sha256": "1bf92e39134075e6",
+  "deps": [
+   "remotion"
+  ]
+ },
+ "ai-prompt-flow": {
+  "source": "remocn",
+  "url": "https://github.com/Remocn/remocn/tree/main/registry/remocn/ai-prompt-flow",
+  "licence": "MIT",
+  "commit": "1d15141",
+  "title": "UI AI Prompt Flow",
+  "files": [
+   "ext/remocn/ai-prompt-flow.tsx"
+  ],
+  "sha256": "c4c0f16102c5cc61",
+  "deps": [
+   "remotion"
+  ]
+ },
+ "chat-flow": {
+  "source": "remocn",
+  "url": "https://github.com/Remocn/remocn/tree/main/registry/remocn/chat-flow",
+  "licence": "MIT",
+  "commit": "1d15141",
+  "title": "UI Chat Flow",
+  "files": [
+   "ext/remocn/chat-flow.tsx"
+  ],
+  "sha256": "db04adbd18692363",
+  "deps": [
+   "remotion"
+  ]
+ },
+ "message-bubble": {
+  "source": "remocn",
+  "url": "https://github.com/Remocn/remocn/tree/main/registry/remocn/message-bubble",
+  "licence": "MIT",
+  "commit": "1d15141",
+  "title": "UI Message Bubble",
+  "files": [
+   "ext/remocn/message-bubble.tsx",
+   "ext/remocn/use-message-bubble-transition.ts"
+  ],
+  "sha256": "e2c9c71a419f0e48",
+  "deps": [
+   "remotion"
+  ]
+ },
+ "skeleton": {
+  "source": "remocn",
+  "url": "https://github.com/Remocn/remocn/tree/main/registry/remocn/skeleton",
+  "licence": "MIT",
+  "commit": "1d15141",
+  "title": "UI Skeleton",
+  "files": [
+   "ext/remocn/skeleton.tsx",
+   "ext/remocn/use-skeleton-transition.ts"
+  ],
+  "sha256": "95fc379827a16666",
+  "deps": [
+   "remotion"
+  ]
+ },
+ "caret": {
+  "source": "remocn",
+  "url": "https://github.com/Remocn/remocn/tree/main/registry/remocn/caret",
+  "licence": "MIT",
+  "commit": "1d15141",
+  "title": "UI Caret",
+  "files": [
+   "ext/remocn/caret.tsx"
+  ],
+  "sha256": "c52f1aa250a37622",
+  "deps": [
+   "remotion"
+  ]
+ },
+ "button": {
+  "source": "remocn",
+  "url": "https://github.com/Remocn/remocn/tree/main/registry/remocn/button",
+  "licence": "MIT",
+  "commit": "1d15141",
+  "title": "UI Button",
+  "files": [
+   "ext/remocn/button.tsx",
+   "ext/remocn/use-button-transition.ts"
+  ],
+  "sha256": "816860cc05028c73",
+  "deps": [
+   "remotion"
+  ]
+ },
+ "skeleton-block": {
+  "source": "remocn",
+  "url": "https://github.com/Remocn/remocn/tree/main/registry/remocn/skeleton-block",
+  "licence": "MIT",
+  "commit": "1d15141",
+  "title": "UI Skeleton Block",
+  "files": [
+   "ext/remocn/skeleton-block.tsx"
+  ],
+  "sha256": "569573dc96d11cab",
+  "deps": [
+   "remotion"
+  ]
+ },
+ "toast": {
+  "source": "remocn",
+  "url": "https://github.com/Remocn/remocn/tree/main/registry/remocn/toast",
+  "licence": "MIT",
+  "commit": "1d15141",
+  "title": "UI Toast",
+  "files": [
+   "ext/remocn/toast.tsx",
+   "ext/remocn/use-toast-transition.ts"
+  ],
+  "sha256": "da7d7c5d46f153a8",
+  "deps": [
+   "remotion"
+  ]
+ },
+ "spinner": {
+  "source": "remocn",
+  "url": "https://github.com/Remocn/remocn/tree/main/registry/remocn/spinner",
+  "licence": "MIT",
+  "commit": "1d15141",
+  "title": "UI Spinner",
+  "files": [
+   "ext/remocn/spinner.tsx"
+  ],
+  "sha256": "caf497ecb00ecbbe",
+  "deps": [
+   "remotion"
+  ]
+ },
+ "remocn-ui": {
+  "source": "remocn",
+  "url": "https://github.com/Remocn/remocn/tree/main/registry/remocn/remocn-ui",
+  "licence": "MIT",
+  "commit": "1d15141",
+  "title": "remocn UI Core",
+  "files": [
+   "ext/remocn/ui-core/timeline.ts",
+   "ext/remocn/ui-core/theme.ts",
+   "ext/remocn/ui-core/color.ts",
+   "ext/remocn/ui-core/motion.ts",
+   "ext/remocn/ui-core/types.ts",
+   "ext/remocn/ui-core/index.ts"
+  ],
+  "sha256": "cb97bb03bdd6d898",
+  "deps": [
+   "culori",
+   "remotion"
+  ]
+ },
+ "fluent-icons": {
+  "source": "fluent-system-icons",
+  "url": "https://github.com/microsoft/fluentui-system-icons",
+  "licence": "MIT",
+  "commit": "main 2026-11-12",
+  "title": "Fluent UI System Icons (folder, folder open, document, checkmark)",
+  "files": [
+   "ext/fluent/icons.ts"
+  ],
+  "sha256": "6876e60146d4a131",
+  "deps": []
+ },
+ "nt-page": {
+  "source": "clone:DfMQ7zqkuxO",
+  "url": "creators/*/reel-DfMQ7zqkuxO/collage_ref_*.jpg",
+  "licence": "own replica of the reference look",
+  "commit": "",
+  "title": "cream page (full or top half) + real plate below",
+  "files": [
+   "clones/DfMQ7zqkuxO/Page.tsx"
+  ],
+  "ref_times": [
+   12.5,
+   55.9
+  ],
+  "sha256": "d25daaa2876a58d8",
+  "deps": []
+ },
+ "nt-step-header": {
+  "source": "clone:DfMQ7zqkuxO",
+  "url": "creators/*/reel-DfMQ7zqkuxO/collage_ref_*.jpg",
+  "licence": "own replica of the reference look",
+  "commit": "",
+  "title": "Step N Title header at 4 % height",
+  "files": [
+   "clones/DfMQ7zqkuxO/StepHeader.tsx"
+  ],
+  "ref_times": [
+   12.5,
+   37.5,
+   43.9
+  ],
+  "sha256": "b57f27f8a733948b",
+  "deps": []
+ },
+ "nt-table": {
+  "source": "clone:DfMQ7zqkuxO",
+  "url": "creators/*/reel-DfMQ7zqkuxO/collage_ref_*.jpg",
+  "licence": "own replica of the reference look",
+  "commit": "",
+  "title": "Step table with ticking checkboxes",
+  "files": [
+   "clones/DfMQ7zqkuxO/RefTable.tsx"
+  ],
+  "ref_times": [
+   37.5,
+   43.0
+  ],
+  "sha256": "b4071943a4d2ba24",
+  "deps": []
+ },
+ "nt-tree": {
+  "source": "clone:DfMQ7zqkuxO",
+  "url": "creators/*/reel-DfMQ7zqkuxO/collage_ref_*.jpg",
+  "licence": "own replica of the reference look",
+  "commit": "",
+  "title": "folder tree with active chip",
+  "files": [
+   "clones/DfMQ7zqkuxO/RefTree.tsx"
+  ],
+  "ref_times": [
+   55.9,
+   63.3
+  ],
+  "sha256": "8b7f6d725783438a",
+  "deps": []
+ },
+ "nt-drafts": {
+  "source": "clone:DfMQ7zqkuxO",
+  "url": "creators/*/reel-DfMQ7zqkuxO/collage_ref_*.jpg",
+  "licence": "own replica of the reference look",
+  "commit": "",
+  "title": "Draft 1/2/3 cards + loop + Approved",
+  "files": [
+   "clones/DfMQ7zqkuxO/RefDrafts.tsx"
+  ],
+  "ref_times": [
+   81.8,
+   86.5
+  ],
+  "sha256": "352fe4375c6503d0",
+  "deps": []
+ },
+ "nt-doc": {
+  "source": "clone:DfMQ7zqkuxO",
+  "url": "creators/*/reel-DfMQ7zqkuxO/collage_ref_*.jpg",
+  "licence": "own replica of the reference look",
+  "commit": "",
+  "title": "brand-kit.md mono card with typed lines (+ References column, step header)",
+  "files": [
+   "clones/DfMQ7zqkuxO/RefDoc.tsx"
+  ],
+  "ref_times": [
+   87.4,
+   92.0,
+   51.3,
+   54.1
+  ],
+  "sha256": "356872d5595e3709",
+  "deps": []
+ },
+ "nt-title": {
+  "source": "clone:DfMQ7zqkuxO",
+  "url": "creators/*/reel-DfMQ7zqkuxO/collage_ref_*.jpg",
+  "licence": "own replica of the reference look",
+  "commit": "",
+  "title": "series stinger on paper folders",
+  "files": [
+   "clones/DfMQ7zqkuxO/RefTitle.tsx"
+  ],
+  "ref_times": [
+   8.8,
+   10.6
+  ],
+  "sha256": "23e808767a2c7ed3",
+  "deps": []
+ },
+ "nt-wall": {
+  "source": "clone:DfMQ7zqkuxO",
+  "url": "creators/*/reel-DfMQ7zqkuxO/collage_ref_*.jpg",
+  "licence": "own replica of the reference look",
+  "commit": "",
+  "title": "wall of reels",
+  "files": [
+   "clones/DfMQ7zqkuxO/RefWall.tsx"
+  ],
+  "ref_times": [
+   0.5,
+   5.1
+  ],
+  "sha256": "86fe6fe66ccc763d",
+  "deps": []
+ },
+ "nt-phone-edit": {
+  "source": "clone:DfMQ7zqkuxO",
+  "url": "creators/*/reel-DfMQ7zqkuxO/collage_ref_*.jpg",
+  "licence": "own replica of the reference look",
+  "commit": "",
+  "title": "phone card + timecode + editor timeline",
+  "files": [
+   "clones/DfMQ7zqkuxO/RefPhoneEdit.tsx"
+  ],
+  "ref_times": [
+   6.0,
+   7.9
+  ],
+  "sha256": "bcb7781f0bbb56e0",
+  "deps": []
+ },
+ "nt-window": {
+  "source": "clone:DfMQ7zqkuxO",
+  "url": "creators/*/reel-DfMQ7zqkuxO/collage_ref_*.jpg",
+  "licence": "own replica of the reference look",
+  "commit": "",
+  "title": "macOS window",
+  "files": [
+   "clones/DfMQ7zqkuxO/MacWindow.tsx"
+  ],
+  "ref_times": [
+   12.5,
+   19.0,
+   29.1
+  ],
+  "sha256": "6067c953dbdd72d7",
+  "deps": []
+ },
+ "nt-plate": {
+  "source": "clone:DfMQ7zqkuxO",
+  "url": "creators/*/reel-DfMQ7zqkuxO/collage_ref_*.jpg",
+  "licence": "own replica of the reference look",
+  "commit": "",
+  "title": "real dark-room plate behind the keyed head",
+  "files": [
+   "clones/DfMQ7zqkuxO/Plate.tsx"
+  ],
+  "ref_times": [
+   1.4,
+   11.6,
+   26.4
+  ],
+  "sha256": "f97f3945b7144c43",
+  "deps": []
+ },
+ "nt-finder": {
+  "source": "clone:DfMQ7zqkuxO",
+  "url": "creators/*/reel-DfMQ7zqkuxO/collage_ref_*.jpg",
+  "licence": "own replica of the reference look",
+  "commit": "",
+  "title": "Finder window, thumbnails dropping in",
+  "files": [
+   "clones/DfMQ7zqkuxO/RefFinder.tsx"
+  ],
+  "ref_times": [
+   43.9,
+   44.9,
+   45.8,
+   46.7
+  ],
+  "sha256": "38e04fabaa0a31a0",
+  "deps": []
+ },
+ "nt-cards": {
+  "source": "clone:DfMQ7zqkuxO",
+  "url": "creators/*/reel-DfMQ7zqkuxO/collage_ref_*.jpg",
+  "licence": "own replica of the reference look",
+  "commit": "",
+  "title": "storyboard browser: title, pills, hero, beat cards with Approve/Reject",
+  "files": [
+   "clones/DfMQ7zqkuxO/RefCards.tsx"
+  ],
+  "ref_times": [
+   72.6,
+   79.5
+  ],
+  "sha256": "0f3606cf3ba3a990",
+  "deps": []
+ },
+ "nt-shade": {
+  "source": "clone:DfMQ7zqkuxO",
+  "url": "creators/*/reel-DfMQ7zqkuxO/collage_ref_*.jpg",
+  "licence": "own replica of the reference look",
+  "commit": "",
+  "title": "punch-in fall-off to black around the lit face",
+  "files": [
+   "clones/DfMQ7zqkuxO/Shade.tsx"
+  ],
+  "ref_times": [
+   11.6,
+   27.3,
+   48.5,
+   80.5,
+   98.9
+  ],
+  "sha256": "31667fe94c784e1b",
+  "deps": []
+ }
+}

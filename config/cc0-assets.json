@@ -1,0 +1,92 @@
+[
+ {
+  "role": "sandstone",
+  "asset": "large_sandstone_blocks",
+  "map": "Diffuse",
+  "file": "sandstone_Diffuse.jpg",
+  "licence": "CC0 (Poly Haven)",
+  "source": "https://polyhaven.com/a/large_sandstone_blocks",
+  "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/large_sandstone_blocks/large_sandstone_blocks_diff_1k.jpg"
+ },
+ {
+  "role": "sandstone",
+  "asset": "large_sandstone_blocks",
+  "map": "nor_gl",
+  "file": "sandstone_nor_gl.jpg",
+  "licence": "CC0 (Poly Haven)",
+  "source": "https://polyhaven.com/a/large_sandstone_blocks",
+  "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/large_sandstone_blocks/large_sandstone_blocks_nor_gl_1k.jpg"
+ },
+ {
+  "role": "sandstone",
+  "asset": "large_sandstone_blocks",
+  "map": "Rough",
+  "file": "sandstone_Rough.jpg",
+  "licence": "CC0 (Poly Haven)",
+  "source": "https://polyhaven.com/a/large_sandstone_blocks",
+  "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/large_sandstone_blocks/large_sandstone_blocks_rough_1k.jpg"
+ },
+ {
+  "role": "strata",
+  "asset": "marble_cliff_01",
+  "map": "Diffuse",
+  "file": "strata_Diffuse.jpg",
+  "licence": "CC0 (Poly Haven)",
+  "source": "https://polyhaven.com/a/marble_cliff_01",
+  "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/marble_cliff_01/marble_cliff_01_diff_1k.jpg"
+ },
+ {
+  "role": "strata",
+  "asset": "marble_cliff_01",
+  "map": "nor_gl",
+  "file": "strata_nor_gl.jpg",
+  "licence": "CC0 (Poly Haven)",
+  "source": "https://polyhaven.com/a/marble_cliff_01",
+  "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/marble_cliff_01/marble_cliff_01_nor_gl_1k.jpg"
+ },
+ {
+  "role": "strata",
+  "asset": "marble_cliff_01",
+  "map": "Rough",
+  "file": "strata_Rough.jpg",
+  "licence": "CC0 (Poly Haven)",
+  "source": "https://polyhaven.com/a/marble_cliff_01",
+  "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/marble_cliff_01/marble_cliff_01_rough_1k.jpg"
+ },
+ {
+  "role": "sand",
+  "asset": "aerial_sand",
+  "map": "Diffuse",
+  "file": "sand_Diffuse.jpg",
+  "licence": "CC0 (Poly Haven)",
+  "source": "https://polyhaven.com/a/aerial_sand",
+  "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/aerial_sand/aerial_sand_diff_1k.jpg"
+ },
+ {
+  "role": "sand",
+  "asset": "aerial_sand",
+  "map": "nor_gl",
+  "file": "sand_nor_gl.jpg",
+  "licence": "CC0 (Poly Haven)",
+  "source": "https://polyhaven.com/a/aerial_sand",
+  "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/aerial_sand/aerial_sand_nor_gl_1k.jpg"
+ },
+ {
+  "role": "sand",
+  "asset": "aerial_sand",
+  "map": "Rough",
+  "file": "sand_Rough.jpg",
+  "licence": "CC0 (Poly Haven)",
+  "source": "https://polyhaven.com/a/aerial_sand",
+  "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/aerial_sand/aerial_sand_rough_1k.jpg"
+ },
+ {
+  "role": "sky",
+  "asset": "kloofendal_48d_partly_cloudy_puresky",
+  "map": "hdri",
+  "file": "sky_hdri.hdr",
+  "licence": "CC0 (Poly Haven)",
+  "source": "https://polyhaven.com/a/kloofendal_48d_partly_cloudy_puresky",
+  "url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/1k/kloofendal_48d_partly_cloudy_puresky_1k.hdr"
+ }
+]

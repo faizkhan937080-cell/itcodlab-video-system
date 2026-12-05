@@ -1,0 +1,205 @@
+{
+ "_doc": "Single source of truth for the glass-bar ranking scene (RankBars.tsx builds from these numbers AND scripts/rankbars_check.py reads the same file). three.js space: y up, +z to camera. Bar heights are linear in the percentage (0.08 units per percent), so the picture is honest.",
+ "fov": 38,
+ "floor_y": 0,
+ "bar_w": 2.4,
+ "unit_per_pct": 0.08,
+ "bars": [
+  {
+   "id": "n3",
+   "name": "NEUROLOGY",
+   "pct": 4,
+   "x": -3.0,
+   "h": 0.32,
+   "ev": "n3",
+   "grow": 0.9,
+   "color": "#7C93FF",
+   "tag": "STROKE ALERTS ON BRAIN SCANS",
+   "rank": 3
+  },
+  {
+   "id": "n2",
+   "name": "CARDIOLOGY",
+   "pct": 10,
+   "x": 0,
+   "h": 0.8,
+   "ev": "n2",
+   "grow": 1.1,
+   "color": "#FF7A6B",
+   "tag": "HEART RHYTHM READING",
+   "rank": 2
+  },
+  {
+   "id": "n1",
+   "name": "RADIOLOGY",
+   "pct": 76,
+   "x": 3.0,
+   "h": 6.08,
+   "ev": "n1",
+   "grow": 2.3,
+   "color": "#19E3B5",
+   "tag": "X-RAY, CT AND MRI CHECKS",
+   "rank": 1,
+   "tower": true
+  }
+ ],
+ "camera": {
+  "keys": [
+   {
+    "ev": "hook",
+    "dt": 0,
+    "pos": [
+     -1.2,
+     3.6,
+     19.5
+    ],
+    "look": [
+     0,
+     0.77,
+     0
+    ]
+   },
+   {
+    "ev": "ghosts",
+    "dt": 0,
+    "pos": [
+     0,
+     3.0,
+     17
+    ],
+    "look": [
+     0,
+     0.65,
+     0
+    ]
+   },
+   {
+    "ev": "n3",
+    "dt": -0.1,
+    "pos": [
+     -3.0,
+     2.2,
+     9.5
+    ],
+    "look": [
+     -3.0,
+     0.26,
+     0
+    ],
+    "focus": "n3"
+   },
+   {
+    "ev": "n2",
+    "dt": -0.9,
+    "pos": [
+     -2.7,
+     2.3,
+     9.2
+    ],
+    "look": [
+     -3.0,
+     0.26,
+     0
+    ],
+    "focus": "n3"
+   },
+   {
+    "ev": "n2",
+    "dt": -0.1,
+    "pos": [
+     0,
+     2.2,
+     9.5
+    ],
+    "look": [
+     0,
+     0.26,
+     0
+    ],
+    "focus": "n2"
+   },
+   {
+    "ev": "n1",
+    "dt": -0.9,
+    "pos": [
+     0.3,
+     2.3,
+     9.2
+    ],
+    "look": [
+     0,
+     0.26,
+     0
+    ],
+    "focus": "n2"
+   },
+   {
+    "ev": "n1",
+    "dt": -0.1,
+    "pos": [
+     2.0,
+     2.6,
+     11.5
+    ],
+    "look": [
+     3.0,
+     0.52,
+     0
+    ],
+    "focus": "n1"
+   },
+   {
+    "ev": "wrap",
+    "dt": -0.9,
+    "pos": [
+     2.3,
+     2.8,
+     11.2
+    ],
+    "look": [
+     3.0,
+     0.55,
+     0
+    ],
+    "focus": "n1"
+   },
+   {
+    "ev": "wrap",
+    "dt": 0.8,
+    "pos": [
+     0,
+     5.2,
+     27
+    ],
+    "look": [
+     0,
+     1.65,
+     0
+    ]
+   },
+   {
+    "ev": "end",
+    "dt": 0,
+    "pos": [
+     0,
+     5.4,
+     29
+    ],
+    "look": [
+     0,
+     1.79,
+     0
+    ]
+   }
+  ]
+ },
+ "limits": {
+  "safe_margin": 0.03,
+  "min_focus_width": 0.55,
+  "min_focus_height": 0.5,
+  "min_range": 0.08,
+  "pen_tol": 0.03,
+  "label_gap": 0.18,
+  "tower_top_exempt": true
+ }
+}

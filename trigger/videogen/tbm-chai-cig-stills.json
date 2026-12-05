@@ -1,0 +1,56 @@
+{
+ "mode": "image",
+ "engine": "api",
+ "width": 768,
+ "height": 1344,
+ "steps": 4,
+ "seed": 11,
+ "prompts": [
+  {
+   "id": "s1",
+   "prompt": "a cup of hot tea steam and a curl of grey cigarette smoke twisting together into one swirl, floating into a dark warm pink fleshy tunnel of the mouth and throat, steam white, smoke grey-blue, photorealistic macro medical 3D render, inside the human body, warm pink and deep red wet tissue, glossy mucus film with crisp specular highlights, fine translucent hairs, soft volumetric light, shallow depth of field, cinematic, ultra detailed, vertical 9:16 composition, no text, no labels, no people"
+  },
+  {
+   "id": "s2",
+   "prompt": "inside the esophagus food pipe, smooth glistening pink mucosa lining with tiny red blood vessels, a faint orange heat glow and wisps of hot steam pressing on the wall, slightly reddened irritated patches, photorealistic macro medical 3D render, inside the human body, warm pink and deep red wet tissue, glossy mucus film with crisp specular highlights, fine translucent hairs, soft volumetric light, shallow depth of field, cinematic, ultra detailed, vertical 9:16 composition, no text, no labels, no people"
+  },
+  {
+   "id": "s3",
+   "prompt": "microscopic dark brown tar and ash particles from cigarette smoke settling and sticking onto a wet glossy pink tissue surface, droplets of mucus, particles embedded in the slime, photorealistic macro medical 3D render, inside the human body, warm pink and deep red wet tissue, glossy mucus film with crisp specular highlights, fine translucent hairs, soft volumetric light, shallow depth of field, cinematic, ultra detailed, vertical 9:16 composition, no text, no labels, no people"
+  },
+  {
+   "id": "s4",
+   "prompt": "long tunnel of the esophagus seen from inside, walls turning darker and redder with rough inflamed patches deeper inside, ominous dim light at the far end, photorealistic macro medical 3D render, inside the human body, warm pink and deep red wet tissue, glossy mucus film with crisp specular highlights, fine translucent hairs, soft volumetric light, shallow depth of field, cinematic, ultra detailed, vertical 9:16 composition, no text, no labels, no people"
+  },
+  {
+   "id": "s4b",
+   "prompt": "extreme close-up of inflamed raw red patch on the inner wall of the esophagus, rough irritated cells, tiny dark tar specks stuck in glossy mucus, dramatic dim light, photorealistic macro medical 3D render, inside the human body, warm pink and deep red wet tissue, glossy mucus film with crisp specular highlights, fine translucent hairs, soft volumetric light, shallow depth of field, cinematic, ultra detailed, vertical 9:16 composition, no text, no labels, no people"
+  },
+  {
+   "id": "s5",
+   "prompt": "inside a large artery near the heart, red blood cells rushing past, artery wall tense and narrowed, pulsing heart muscle fibers visible behind, deep crimson, photorealistic macro medical 3D render, inside the human body, warm pink and deep red wet tissue, glossy mucus film with crisp specular highlights, fine translucent hairs, soft volumetric light, shallow depth of field, cinematic, ultra detailed, vertical 9:16 composition, no text, no labels, no people"
+  },
+  {
+   "id": "s6",
+   "prompt": "microscopic liver tissue, hexagonal liver cell lobules glowing amber and pink, tiny bright molecules being broken down and dissolving, warm light, photorealistic macro medical 3D render, inside the human body, warm pink and deep red wet tissue, glossy mucus film with crisp specular highlights, fine translucent hairs, soft volumetric light, shallow depth of field, cinematic, ultra detailed, vertical 9:16 composition, no text, no labels, no people"
+  },
+  {
+   "id": "s7",
+   "prompt": "healthy calm pink tunnel of the esophagus, smooth clean moist lining, soft bright warm light at the end of the tunnel, gentle cool air wisp, peaceful, photorealistic macro medical 3D render, inside the human body, warm pink and deep red wet tissue, glossy mucus film with crisp specular highlights, fine translucent hairs, soft volumetric light, shallow depth of field, cinematic, ultra detailed, vertical 9:16 composition, no text, no labels, no people"
+  },
+  {
+   "id": "s1n",
+   "prompt": "thin white steam and curling grey cigarette smoke twisting together, drifting into a dark fleshy pink tunnel of the mouth and throat, smoke grey, steam white, macro medical 3D render, inside the human body, wet pink tissue, soft volumetric light, ultra detailed, no text"
+  },
+  {
+   "id": "s3n",
+   "prompt": "tiny dark brown tar and black ash specks sticking onto wet glossy pink tissue, mucus droplets, specks embedded in slime, macro medical 3D render, inside the human body, wet pink tissue, soft volumetric light, ultra detailed, no text"
+  },
+  {
+   "id": "s1c",
+   "prompt": "a lit cigarette with a glowing orange ember and curling grey smoke, next to a steaming white cup of hot tea, both clearly visible, close-up, dark moody macro 3D render, glossy, soft volumetric light, ultra detailed, no text"
+  }
+ ],
+ "rev": 9,
+ "after_parallax": "jobspecs/tbm-chai-cig-px.json"
+}

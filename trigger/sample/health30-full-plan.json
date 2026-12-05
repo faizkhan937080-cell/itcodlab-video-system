@@ -1,0 +1,1689 @@
+{
+ "title": "Integrity Hospital - 30 health tests, 6 rows (clinical 2.5D explainer)",
+ "fps": 60,
+ "orientation": "portrait",
+ "width": 1080,
+ "height": 1920,
+ "scenes": [
+  {
+   "id": "s1",
+   "duration_s": 54.0,
+   "template": "health30",
+   "props": {
+    "end_s": 54.0
+   },
+   "transition_in": {
+    "type": "cut"
+   }
+  }
+ ],
+ "captions": [
+  {
+   "text": "Hidden risk in your body?",
+   "start_s": 0.9,
+   "end_s": 2.08,
+   "words": [
+    {
+     "text": "Hidden",
+     "start_s": 0.9,
+     "end_s": 1.218
+    },
+    {
+     "text": "risk",
+     "start_s": 1.218,
+     "end_s": 1.445
+    },
+    {
+     "text": "in",
+     "start_s": 1.445,
+     "end_s": 1.581
+    },
+    {
+     "text": "your",
+     "start_s": 1.581,
+     "end_s": 1.808
+    },
+    {
+     "text": "body?",
+     "start_s": 1.808,
+     "end_s": 2.08
+    }
+   ],
+   "breaks": [
+    3
+   ]
+  },
+  {
+   "text": "Thirty tests, but you only need one row.",
+   "start_s": 3.3,
+   "end_s": 5.347,
+   "words": [
+    {
+     "text": "30",
+     "start_s": 3.3,
+     "end_s": 3.649
+    },
+    {
+     "text": "tests,",
+     "start_s": 3.649,
+     "end_s": 3.999
+    },
+    {
+     "text": "but",
+     "start_s": 3.999,
+     "end_s": 4.199
+    },
+    {
+     "text": "you",
+     "start_s": 4.199,
+     "end_s": 4.398
+    },
+    {
+     "text": "only",
+     "start_s": 4.398,
+     "end_s": 4.648
+    },
+    {
+     "text": "need",
+     "start_s": 4.648,
+     "end_s": 4.898
+    },
+    {
+     "text": "one",
+     "start_s": 4.898,
+     "end_s": 5.097
+    },
+    {
+     "text": "row.",
+     "start_s": 5.097,
+     "end_s": 5.347
+    }
+   ],
+   "breaks": [
+    1,
+    6
+   ]
+  },
+  {
+   "text": "Row one is fatigue: vitamin D, B12, ferritin, blood count, thyroid.",
+   "start_s": 6.9,
+   "end_s": 11.996,
+   "words": [
+    {
+     "text": "Row",
+     "start_s": 6.9,
+     "end_s": 7.2
+    },
+    {
+     "text": "one",
+     "start_s": 7.2,
+     "end_s": 7.5
+    },
+    {
+     "text": "is",
+     "start_s": 7.5,
+     "end_s": 7.724
+    },
+    {
+     "text": "fatigue:",
+     "start_s": 7.724,
+     "end_s": 8.399
+    },
+    {
+     "text": "vitamin",
+     "start_s": 8.399,
+     "end_s": 8.998
+    },
+    {
+     "text": "D,",
+     "start_s": 8.998,
+     "end_s": 9.223
+    },
+    {
+     "text": "B12,",
+     "start_s": 9.223,
+     "end_s": 9.598
+    },
+    {
+     "text": "ferritin,",
+     "start_s": 9.598,
+     "end_s": 10.347
+    },
+    {
+     "text": "blood",
+     "start_s": 10.347,
+     "end_s": 10.797
+    },
+    {
+     "text": "count,",
+     "start_s": 10.797,
+     "end_s": 11.322
+    },
+    {
+     "text": "thyroid.",
+     "start_s": 11.322,
+     "end_s": 11.996
+    }
+   ],
+   "breaks": [
+    3,
+    5,
+    7,
+    9
+   ]
+  },
+  {
+   "text": "Ferritin and vitamin D are low, so the root cause is found.",
+   "start_s": 12.076,
+   "end_s": 14.674,
+   "words": [
+    {
+     "text": "Ferritin",
+     "start_s": 12.076,
+     "end_s": 12.466
+    },
+    {
+     "text": "and",
+     "start_s": 12.466,
+     "end_s": 12.639
+    },
+    {
+     "text": "vitamin",
+     "start_s": 12.639,
+     "end_s": 12.985
+    },
+    {
+     "text": "D",
+     "start_s": 12.985,
+     "end_s": 13.072
+    },
+    {
+     "text": "are",
+     "start_s": 13.072,
+     "end_s": 13.245
+    },
+    {
+     "text": "low,",
+     "start_s": 13.245,
+     "end_s": 13.462
+    },
+    {
+     "text": "so",
+     "start_s": 13.462,
+     "end_s": 13.591
+    },
+    {
+     "text": "the",
+     "start_s": 13.591,
+     "end_s": 13.765
+    },
+    {
+     "text": "root",
+     "start_s": 13.765,
+     "end_s": 13.981
+    },
+    {
+     "text": "cause",
+     "start_s": 13.981,
+     "end_s": 14.241
+    },
+    {
+     "text": "is",
+     "start_s": 14.241,
+     "end_s": 14.371
+    },
+    {
+     "text": "found.",
+     "start_s": 14.371,
+     "end_s": 14.674
+    }
+   ],
+   "breaks": [
+    3,
+    5,
+    10
+   ]
+  },
+  {
+   "text": "Row two is heart: lipids, HbA1c, ApoB, ECG, CRP.",
+   "start_s": 15.4,
+   "end_s": 20.638,
+   "words": [
+    {
+     "text": "Row",
+     "start_s": 15.4,
+     "end_s": 15.828
+    },
+    {
+     "text": "two",
+     "start_s": 15.828,
+     "end_s": 16.255
+    },
+    {
+     "text": "is",
+     "start_s": 16.255,
+     "end_s": 16.576
+    },
+    {
+     "text": "heart:",
+     "start_s": 16.576,
+     "end_s": 17.324
+    },
+    {
+     "text": "lipids,",
+     "start_s": 17.324,
+     "end_s": 18.179
+    },
+    {
+     "text": "HbA1c,",
+     "start_s": 18.179,
+     "end_s": 18.928
+    },
+    {
+     "text": "ApoB,",
+     "start_s": 18.928,
+     "end_s": 19.569
+    },
+    {
+     "text": "ECG,",
+     "start_s": 19.569,
+     "end_s": 20.104
+    },
+    {
+     "text": "CRP.",
+     "start_s": 20.104,
+     "end_s": 20.638
+    }
+   ],
+   "breaks": [
+    3,
+    5,
+    7
+   ]
+  },
+  {
+   "text": "Row three is gut: liver, pylori, stool, celiac, ultrasound.",
+   "start_s": 21.9,
+   "end_s": 25.821,
+   "words": [
+    {
+     "text": "Row",
+     "start_s": 21.9,
+     "end_s": 22.161
+    },
+    {
+     "text": "three",
+     "start_s": 22.161,
+     "end_s": 22.553
+    },
+    {
+     "text": "is",
+     "start_s": 22.553,
+     "end_s": 22.75
+    },
+    {
+     "text": "gut:",
+     "start_s": 22.75,
+     "end_s": 23.076
+    },
+    {
+     "text": "liver,",
+     "start_s": 23.076,
+     "end_s": 23.534
+    },
+    {
+     "text": "pylori,",
+     "start_s": 23.534,
+     "end_s": 24.057
+    },
+    {
+     "text": "stool,",
+     "start_s": 24.057,
+     "end_s": 24.514
+    },
+    {
+     "text": "celiac,",
+     "start_s": 24.514,
+     "end_s": 25.037
+    },
+    {
+     "text": "ultrasound.",
+     "start_s": 25.037,
+     "end_s": 25.821
+    }
+   ],
+   "breaks": [
+    3,
+    5,
+    7
+   ]
+  },
+  {
+   "text": "Bloating gets scanned, not guessed.",
+   "start_s": 25.901,
+   "end_s": 27.548,
+   "words": [
+    {
+     "text": "Bloating",
+     "start_s": 25.901,
+     "end_s": 26.313
+    },
+    {
+     "text": "gets",
+     "start_s": 26.313,
+     "end_s": 26.541
+    },
+    {
+     "text": "scanned,",
+     "start_s": 26.541,
+     "end_s": 26.953
+    },
+    {
+     "text": "not",
+     "start_s": 26.953,
+     "end_s": 27.136
+    },
+    {
+     "text": "guessed.",
+     "start_s": 27.136,
+     "end_s": 27.548
+    }
+   ],
+   "breaks": [
+    2
+   ]
+  },
+  {
+   "text": "Row four is hormone: thyroid, insulin, cortisol, PCOS, prolactin.",
+   "start_s": 27.628,
+   "end_s": 31.219,
+   "words": [
+    {
+     "text": "Row",
+     "start_s": 27.628,
+     "end_s": 27.846
+    },
+    {
+     "text": "four",
+     "start_s": 27.846,
+     "end_s": 28.118
+    },
+    {
+     "text": "is",
+     "start_s": 28.118,
+     "end_s": 28.281
+    },
+    {
+     "text": "hormone:",
+     "start_s": 28.281,
+     "end_s": 28.771
+    },
+    {
+     "text": "thyroid,",
+     "start_s": 28.771,
+     "end_s": 29.26
+    },
+    {
+     "text": "insulin,",
+     "start_s": 29.26,
+     "end_s": 29.75
+    },
+    {
+     "text": "cortisol,",
+     "start_s": 29.75,
+     "end_s": 30.294
+    },
+    {
+     "text": "PCOS,",
+     "start_s": 30.294,
+     "end_s": 30.62
+    },
+    {
+     "text": "prolactin.",
+     "start_s": 30.62,
+     "end_s": 31.219
+    }
+   ],
+   "breaks": [
+    3,
+    5,
+    7
+   ]
+  },
+  {
+   "text": "Three hidden triggers, found in one visit.",
+   "start_s": 31.3,
+   "end_s": 33.406,
+   "words": [
+    {
+     "text": "Three",
+     "start_s": 31.3,
+     "end_s": 31.594
+    },
+    {
+     "text": "hidden",
+     "start_s": 31.594,
+     "end_s": 31.937
+    },
+    {
+     "text": "triggers,",
+     "start_s": 31.937,
+     "end_s": 32.426
+    },
+    {
+     "text": "found",
+     "start_s": 32.426,
+     "end_s": 32.72
+    },
+    {
+     "text": "in",
+     "start_s": 32.72,
+     "end_s": 32.867
+    },
+    {
+     "text": "one",
+     "start_s": 32.867,
+     "end_s": 33.063
+    },
+    {
+     "text": "visit.",
+     "start_s": 33.063,
+     "end_s": 33.406
+    }
+   ],
+   "breaks": [
+    2
+   ]
+  },
+  {
+   "text": "Row five is sleep: magnesium, iron, sleep study, omega three, homocysteine.",
+   "start_s": 34.9,
+   "end_s": 39.6,
+   "words": [
+    {
+     "text": "Row",
+     "start_s": 34.9,
+     "end_s": 35.147
+    },
+    {
+     "text": "five",
+     "start_s": 35.147,
+     "end_s": 35.457
+    },
+    {
+     "text": "is",
+     "start_s": 35.457,
+     "end_s": 35.642
+    },
+    {
+     "text": "sleep:",
+     "start_s": 35.642,
+     "end_s": 36.075
+    },
+    {
+     "text": "magnesium,",
+     "start_s": 36.075,
+     "end_s": 36.755
+    },
+    {
+     "text": "iron,",
+     "start_s": 36.755,
+     "end_s": 37.126
+    },
+    {
+     "text": "sleep",
+     "start_s": 37.126,
+     "end_s": 37.497
+    },
+    {
+     "text": "study,",
+     "start_s": 37.497,
+     "end_s": 37.93
+    },
+    {
+     "text": "omega",
+     "start_s": 37.93,
+     "end_s": 38.301
+    },
+    {
+     "text": "three,",
+     "start_s": 38.301,
+     "end_s": 38.734
+    },
+    {
+     "text": "homocysteine.",
+     "start_s": 38.734,
+     "end_s": 39.6
+    }
+   ],
+   "breaks": [
+    3,
+    5,
+    7,
+    9
+   ]
+  },
+  {
+   "text": "One consult builds your plan.",
+   "start_s": 39.68,
+   "end_s": 41.232,
+   "words": [
+    {
+     "text": "One",
+     "start_s": 39.68,
+     "end_s": 39.887
+    },
+    {
+     "text": "consult",
+     "start_s": 39.887,
+     "end_s": 40.301
+    },
+    {
+     "text": "builds",
+     "start_s": 40.301,
+     "end_s": 40.663
+    },
+    {
+     "text": "your",
+     "start_s": 40.663,
+     "end_s": 40.922
+    },
+    {
+     "text": "plan.",
+     "start_s": 40.922,
+     "end_s": 41.232
+    }
+   ],
+   "breaks": [
+    3
+   ]
+  },
+  {
+   "text": "Row six is annual: kidney, uric acid, calcium, urine, chest X-ray.",
+   "start_s": 41.312,
+   "end_s": 46.157,
+   "words": [
+    {
+     "text": "Row",
+     "start_s": 41.312,
+     "end_s": 41.601
+    },
+    {
+     "text": "six",
+     "start_s": 41.601,
+     "end_s": 41.891
+    },
+    {
+     "text": "is",
+     "start_s": 41.891,
+     "end_s": 42.107
+    },
+    {
+     "text": "annual:",
+     "start_s": 42.107,
+     "end_s": 42.686
+    },
+    {
+     "text": "kidney,",
+     "start_s": 42.686,
+     "end_s": 43.264
+    },
+    {
+     "text": "uric",
+     "start_s": 43.264,
+     "end_s": 43.626
+    },
+    {
+     "text": "acid,",
+     "start_s": 43.626,
+     "end_s": 44.06
+    },
+    {
+     "text": "calcium,",
+     "start_s": 44.06,
+     "end_s": 44.711
+    },
+    {
+     "text": "urine,",
+     "start_s": 44.711,
+     "end_s": 45.217
+    },
+    {
+     "text": "chest",
+     "start_s": 45.217,
+     "end_s": 45.651
+    },
+    {
+     "text": "X-ray.",
+     "start_s": 45.651,
+     "end_s": 46.157
+    }
+   ],
+   "breaks": [
+    3,
+    6,
+    8
+   ]
+  },
+  {
+   "text": "Doctor reviewed, and risks ruled out.",
+   "start_s": 46.237,
+   "end_s": 48.452,
+   "words": [
+    {
+     "text": "Doctor",
+     "start_s": 46.237,
+     "end_s": 46.645
+    },
+    {
+     "text": "reviewed,",
+     "start_s": 46.645,
+     "end_s": 47.228
+    },
+    {
+     "text": "and",
+     "start_s": 47.228,
+     "end_s": 47.461
+    },
+    {
+     "text": "risks",
+     "start_s": 47.461,
+     "end_s": 47.811
+    },
+    {
+     "text": "ruled",
+     "start_s": 47.811,
+     "end_s": 48.161
+    },
+    {
+     "text": "out.",
+     "start_s": 48.161,
+     "end_s": 48.452
+    }
+   ],
+   "breaks": [
+    1
+   ]
+  },
+  {
+   "text": "Just pick the row for your body. Send this, comment CHECK.",
+   "start_s": 48.532,
+   "end_s": 51.647,
+   "words": [
+    {
+     "text": "Just",
+     "start_s": 48.532,
+     "end_s": 48.796
+    },
+    {
+     "text": "pick",
+     "start_s": 48.796,
+     "end_s": 49.06
+    },
+    {
+     "text": "the",
+     "start_s": 49.06,
+     "end_s": 49.271
+    },
+    {
+     "text": "row",
+     "start_s": 49.271,
+     "end_s": 49.482
+    },
+    {
+     "text": "for",
+     "start_s": 49.482,
+     "end_s": 49.694
+    },
+    {
+     "text": "your",
+     "start_s": 49.694,
+     "end_s": 49.958
+    },
+    {
+     "text": "body.",
+     "start_s": 49.958,
+     "end_s": 50.274
+    },
+    {
+     "text": "Send",
+     "start_s": 50.274,
+     "end_s": 50.538
+    },
+    {
+     "text": "this,",
+     "start_s": 50.538,
+     "end_s": 50.855
+    },
+    {
+     "text": "comment",
+     "start_s": 50.855,
+     "end_s": 51.277
+    },
+    {
+     "text": "CHECK.",
+     "start_s": 51.277,
+     "end_s": 51.647
+    }
+   ],
+   "breaks": [
+    3,
+    6,
+    8
+   ]
+  }
+ ],
+ "caption_style": {
+  "look": "health",
+  "y": 0.71,
+  "fontSize": 88,
+  "max_width": 0.92,
+  "key_at": [
+   3.3,
+   5.097,
+   28.281,
+   49.958,
+   51.277
+  ],
+  "combine_ms": 1200,
+  "hold_ms": 500
+ },
+ "audio": [
+  {
+   "src": "output/voice/health30-v5/health30-v5.wav",
+   "at_s": 0.9,
+   "trim_start_s": 0,
+   "duration_s": 1.28,
+   "role": "voice",
+   "volume": 1.0,
+   "fade_in_s": 0.015,
+   "fade_out_s": 0.05
+  },
+  {
+   "src": "output/voice/health30-v5/health30-v5.wav",
+   "at_s": 3.3,
+   "trim_start_s": 1.21,
+   "duration_s": 2.147,
+   "role": "voice",
+   "volume": 1.0,
+   "fade_in_s": 0.015,
+   "fade_out_s": 0.05
+  },
+  {
+   "src": "output/voice/health30-v5/health30-v5.wav",
+   "at_s": 6.9,
+   "trim_start_s": 3.317,
+   "duration_s": 5.196,
+   "role": "voice",
+   "volume": 1.0,
+   "fade_in_s": 0.015,
+   "fade_out_s": 0.05
+  },
+  {
+   "src": "output/voice/health30-v5/health30-v5.wav",
+   "at_s": 12.076,
+   "trim_start_s": 8.473,
+   "duration_s": 2.698,
+   "role": "voice",
+   "volume": 1.0,
+   "fade_in_s": 0.015,
+   "fade_out_s": 0.05
+  },
+  {
+   "src": "output/voice/health30-v5/health30-v5.wav",
+   "at_s": 15.4,
+   "trim_start_s": 11.131,
+   "duration_s": 5.338,
+   "role": "voice",
+   "volume": 1.0,
+   "fade_in_s": 0.015,
+   "fade_out_s": 0.05
+  },
+  {
+   "src": "output/voice/health30-v5/health30-v5.wav",
+   "at_s": 21.9,
+   "trim_start_s": 18.95,
+   "duration_s": 4.021,
+   "role": "voice",
+   "volume": 1.0,
+   "fade_in_s": 0.015,
+   "fade_out_s": 0.05
+  },
+  {
+   "src": "output/voice/health30-v5/health30-v5.wav",
+   "at_s": 25.901,
+   "trim_start_s": 22.931,
+   "duration_s": 1.747,
+   "role": "voice",
+   "volume": 1.0,
+   "fade_in_s": 0.015,
+   "fade_out_s": 0.05
+  },
+  {
+   "src": "output/voice/health30-v5/health30-v5.wav",
+   "at_s": 27.628,
+   "trim_start_s": 24.638,
+   "duration_s": 3.691,
+   "role": "voice",
+   "volume": 1.0,
+   "fade_in_s": 0.015,
+   "fade_out_s": 0.05
+  },
+  {
+   "src": "output/voice/health30-v5/health30-v5.wav",
+   "at_s": 31.3,
+   "trim_start_s": 28.289,
+   "duration_s": 2.206,
+   "role": "voice",
+   "volume": 1.0,
+   "fade_in_s": 0.015,
+   "fade_out_s": 0.05
+  },
+  {
+   "src": "output/voice/health30-v5/health30-v5.wav",
+   "at_s": 34.9,
+   "trim_start_s": 30.455,
+   "duration_s": 4.8,
+   "role": "voice",
+   "volume": 1.0,
+   "fade_in_s": 0.015,
+   "fade_out_s": 0.05
+  },
+  {
+   "src": "output/voice/health30-v5/health30-v5.wav",
+   "at_s": 39.68,
+   "trim_start_s": 35.215,
+   "duration_s": 1.652,
+   "role": "voice",
+   "volume": 1.0,
+   "fade_in_s": 0.015,
+   "fade_out_s": 0.05
+  },
+  {
+   "src": "output/voice/health30-v5/health30-v5.wav",
+   "at_s": 41.312,
+   "trim_start_s": 36.827,
+   "duration_s": 4.945,
+   "role": "voice",
+   "volume": 1.0,
+   "fade_in_s": 0.015,
+   "fade_out_s": 0.05
+  },
+  {
+   "src": "output/voice/health30-v5/health30-v5.wav",
+   "at_s": 46.237,
+   "trim_start_s": 41.732,
+   "duration_s": 2.315,
+   "role": "voice",
+   "volume": 1.0,
+   "fade_in_s": 0.015,
+   "fade_out_s": 0.05
+  },
+  {
+   "src": "output/voice/health30-v5/health30-v5.wav",
+   "at_s": 48.532,
+   "trim_start_s": 44.007,
+   "duration_s": 3.215,
+   "role": "voice",
+   "volume": 1.0,
+   "fade_in_s": 0.015,
+   "fade_out_s": 0.05
+  },
+  {
+   "src": "assets/library/music/groove-143.mp3",
+   "at_s": 0,
+   "duration_s": 54.0,
+   "role": "music",
+   "volume": 0.08,
+   "fade_in_s": 0.4,
+   "fade_out_s": 1.8,
+   "duck": [
+    {
+     "from_s": 0.9,
+     "to_s": 2.08,
+     "gain": 0.6
+    },
+    {
+     "from_s": 3.3,
+     "to_s": 5.35,
+     "gain": 0.6
+    },
+    {
+     "from_s": 6.9,
+     "to_s": 12.0,
+     "gain": 0.6
+    },
+    {
+     "from_s": 12.076,
+     "to_s": 14.67,
+     "gain": 0.6
+    },
+    {
+     "from_s": 15.4,
+     "to_s": 20.64,
+     "gain": 0.6
+    },
+    {
+     "from_s": 21.9,
+     "to_s": 25.82,
+     "gain": 0.6
+    },
+    {
+     "from_s": 25.901,
+     "to_s": 27.55,
+     "gain": 0.6
+    },
+    {
+     "from_s": 27.628,
+     "to_s": 31.22,
+     "gain": 0.6
+    },
+    {
+     "from_s": 31.3,
+     "to_s": 33.41,
+     "gain": 0.6
+    },
+    {
+     "from_s": 34.9,
+     "to_s": 39.6,
+     "gain": 0.6
+    },
+    {
+     "from_s": 39.68,
+     "to_s": 41.23,
+     "gain": 0.6
+    },
+    {
+     "from_s": 41.312,
+     "to_s": 46.16,
+     "gain": 0.6
+    },
+    {
+     "from_s": 46.237,
+     "to_s": 48.45,
+     "gain": 0.6
+    },
+    {
+     "from_s": 48.532,
+     "to_s": 51.65,
+     "gain": 0.6
+    }
+   ]
+  },
+  {
+   "src": "assets/library/sfx/boom.wav",
+   "at_s": 0.72,
+   "duration_s": 1.2,
+   "role": "sfx",
+   "volume": 0.5
+  },
+  {
+   "src": "assets/library/sfx/softpop.wav",
+   "at_s": 0.8,
+   "duration_s": 0.8,
+   "role": "sfx",
+   "volume": 0.28
+  },
+  {
+   "src": "assets/library/sfx/softpop.wav",
+   "at_s": 0.9,
+   "duration_s": 0.8,
+   "role": "sfx",
+   "volume": 0.28
+  },
+  {
+   "src": "assets/library/sfx/softpop.wav",
+   "at_s": 1.02,
+   "duration_s": 0.8,
+   "role": "sfx",
+   "volume": 0.28
+  },
+  {
+   "src": "assets/library/sfx/softpop.wav",
+   "at_s": 1.16,
+   "duration_s": 0.8,
+   "role": "sfx",
+   "volume": 0.28
+  },
+  {
+   "src": "assets/library/sfx/swish.wav",
+   "at_s": 3.55,
+   "duration_s": 0.5,
+   "role": "sfx",
+   "volume": 0.3
+  },
+  {
+   "src": "assets/library/sfx/softpop.wav",
+   "at_s": 3.65,
+   "duration_s": 0.8,
+   "role": "sfx",
+   "volume": 0.26
+  },
+  {
+   "src": "assets/library/sfx/softpop.wav",
+   "at_s": 3.72,
+   "duration_s": 0.8,
+   "role": "sfx",
+   "volume": 0.26
+  },
+  {
+   "src": "assets/library/sfx/softpop.wav",
+   "at_s": 3.8,
+   "duration_s": 0.8,
+   "role": "sfx",
+   "volume": 0.26
+  },
+  {
+   "src": "assets/library/sfx/swish.wav",
+   "at_s": 5.78,
+   "duration_s": 0.5,
+   "role": "sfx",
+   "volume": 0.22
+  },
+  {
+   "src": "assets/library/sfx/softpop.wav",
+   "at_s": 6.25,
+   "duration_s": 0.8,
+   "role": "sfx",
+   "volume": 0.33
+  },
+  {
+   "src": "assets/library/sfx/swish.wav",
+   "at_s": 6.5,
+   "duration_s": 0.5,
+   "role": "sfx",
+   "volume": 0.25
+  },
+  {
+   "src": "assets/library/sfx/softpop.wav",
+   "at_s": 7.3,
+   "duration_s": 0.8,
+   "role": "sfx",
+   "volume": 0.4
+  },
+  {
+   "src": "assets/library/sfx/softpop.wav",
+   "at_s": 8.2,
+   "duration_s": 0.8,
+   "role": "sfx",
+   "volume": 0.4
+  },
+  {
+   "src": "assets/library/sfx/softpop.wav",
+   "at_s": 9.1,
+   "duration_s": 0.8,
+   "role": "sfx",
+   "volume": 0.4
+  },
+  {
+   "src": "assets/library/sfx/softpop.wav",
+   "at_s": 10.0,
+   "duration_s": 0.8,
+   "role": "sfx",
+   "volume": 0.4
+  },
+  {
+   "src": "assets/library/sfx/softpop.wav",
+   "at_s": 10.9,
+   "duration_s": 0.8,
+   "role": "sfx",
+   "volume": 0.4
+  },
+  {
+   "src": "assets/library/sfx/softpop.wav",
+   "at_s": 15.7,
+   "duration_s": 0.8,
+   "role": "sfx",
+   "volume": 0.4
+  },
+  {
+   "src": "assets/library/sfx/softpop.wav",
+   "at_s": 16.6,
+   "duration_s": 0.8,
+   "role": "sfx",
+   "volume": 0.4
+  },
+  {
+   "src": "assets/library/sfx/softpop.wav",
+   "at_s": 17.5,
+   "duration_s": 0.8,
+   "role": "sfx",
+   "volume": 0.4
+  },
+  {
+   "src": "assets/library/sfx/softpop.wav",
+   "at_s": 18.4,
+   "duration_s": 0.8,
+   "role": "sfx",
+   "volume": 0.4
+  },
+  {
+   "src": "assets/library/sfx/softpop.wav",
+   "at_s": 19.3,
+   "duration_s": 0.8,
+   "role": "sfx",
+   "volume": 0.4
+  },
+  {
+   "src": "assets/library/sfx/softpop.wav",
+   "at_s": 22.2,
+   "duration_s": 0.8,
+   "role": "sfx",
+   "volume": 0.4
+  },
+  {
+   "src": "assets/library/sfx/softpop.wav",
+   "at_s": 22.9,
+   "duration_s": 0.8,
+   "role": "sfx",
+   "volume": 0.4
+  },
+  {
+   "src": "assets/library/sfx/softpop.wav",
+   "at_s": 23.6,
+   "duration_s": 0.8,
+   "role": "sfx",
+   "volume": 0.4
+  },
+  {
+   "src": "assets/library/sfx/softpop.wav",
+   "at_s": 24.3,
+   "duration_s": 0.8,
+   "role": "sfx",
+   "volume": 0.4
+  },
+  {
+   "src": "assets/library/sfx/softpop.wav",
+   "at_s": 25.0,
+   "duration_s": 0.8,
+   "role": "sfx",
+   "volume": 0.4
+  },
+  {
+   "src": "assets/library/sfx/softpop.wav",
+   "at_s": 27.6,
+   "duration_s": 0.8,
+   "role": "sfx",
+   "volume": 0.4
+  },
+  {
+   "src": "assets/library/sfx/softpop.wav",
+   "at_s": 28.4,
+   "duration_s": 0.8,
+   "role": "sfx",
+   "volume": 0.4
+  },
+  {
+   "src": "assets/library/sfx/softpop.wav",
+   "at_s": 29.2,
+   "duration_s": 0.8,
+   "role": "sfx",
+   "volume": 0.4
+  },
+  {
+   "src": "assets/library/sfx/softpop.wav",
+   "at_s": 30.0,
+   "duration_s": 0.8,
+   "role": "sfx",
+   "volume": 0.4
+  },
+  {
+   "src": "assets/library/sfx/softpop.wav",
+   "at_s": 30.8,
+   "duration_s": 0.8,
+   "role": "sfx",
+   "volume": 0.4
+  },
+  {
+   "src": "assets/library/sfx/softpop.wav",
+   "at_s": 35.2,
+   "duration_s": 0.8,
+   "role": "sfx",
+   "volume": 0.4
+  },
+  {
+   "src": "assets/library/sfx/softpop.wav",
+   "at_s": 35.9,
+   "duration_s": 0.8,
+   "role": "sfx",
+   "volume": 0.4
+  },
+  {
+   "src": "assets/library/sfx/softpop.wav",
+   "at_s": 36.6,
+   "duration_s": 0.8,
+   "role": "sfx",
+   "volume": 0.4
+  },
+  {
+   "src": "assets/library/sfx/softpop.wav",
+   "at_s": 37.3,
+   "duration_s": 0.8,
+   "role": "sfx",
+   "volume": 0.4
+  },
+  {
+   "src": "assets/library/sfx/softpop.wav",
+   "at_s": 38.0,
+   "duration_s": 0.8,
+   "role": "sfx",
+   "volume": 0.4
+  },
+  {
+   "src": "assets/library/sfx/softpop.wav",
+   "at_s": 41.7,
+   "duration_s": 0.8,
+   "role": "sfx",
+   "volume": 0.4
+  },
+  {
+   "src": "assets/library/sfx/softpop.wav",
+   "at_s": 42.6,
+   "duration_s": 0.8,
+   "role": "sfx",
+   "volume": 0.4
+  },
+  {
+   "src": "assets/library/sfx/softpop.wav",
+   "at_s": 43.5,
+   "duration_s": 0.8,
+   "role": "sfx",
+   "volume": 0.4
+  },
+  {
+   "src": "assets/library/sfx/softpop.wav",
+   "at_s": 44.4,
+   "duration_s": 0.8,
+   "role": "sfx",
+   "volume": 0.4
+  },
+  {
+   "src": "assets/library/sfx/softpop.wav",
+   "at_s": 45.3,
+   "duration_s": 0.8,
+   "role": "sfx",
+   "volume": 0.4
+  },
+  {
+   "src": "assets/library/sfx/whoosh.wav",
+   "at_s": 15.0,
+   "duration_s": 0.6,
+   "role": "sfx",
+   "volume": 0.2
+  },
+  {
+   "src": "assets/library/sfx/whoosh.wav",
+   "at_s": 21.6,
+   "duration_s": 0.6,
+   "role": "sfx",
+   "volume": 0.2
+  },
+  {
+   "src": "assets/library/sfx/whoosh.wav",
+   "at_s": 27.0,
+   "duration_s": 0.6,
+   "role": "sfx",
+   "volume": 0.2
+  },
+  {
+   "src": "assets/library/sfx/whoosh.wav",
+   "at_s": 34.6,
+   "duration_s": 0.6,
+   "role": "sfx",
+   "volume": 0.2
+  },
+  {
+   "src": "assets/library/sfx/whoosh.wav",
+   "at_s": 41.0,
+   "duration_s": 0.6,
+   "role": "sfx",
+   "volume": 0.2
+  },
+  {
+   "src": "assets/library/sfx/whoosh.wav",
+   "at_s": 48.15,
+   "duration_s": 0.6,
+   "role": "sfx",
+   "volume": 0.22
+  },
+  {
+   "src": "assets/library/sfx/swish.wav",
+   "at_s": 11.6,
+   "duration_s": 0.5,
+   "role": "sfx",
+   "volume": 0.18
+  },
+  {
+   "src": "assets/library/sfx/swish.wav",
+   "at_s": 20.0,
+   "duration_s": 0.5,
+   "role": "sfx",
+   "volume": 0.18
+  },
+  {
+   "src": "assets/library/sfx/swish.wav",
+   "at_s": 25.6,
+   "duration_s": 0.5,
+   "role": "sfx",
+   "volume": 0.18
+  },
+  {
+   "src": "assets/library/sfx/swish.wav",
+   "at_s": 31.2,
+   "duration_s": 0.5,
+   "role": "sfx",
+   "volume": 0.18
+  },
+  {
+   "src": "assets/library/sfx/swish.wav",
+   "at_s": 38.6,
+   "duration_s": 0.5,
+   "role": "sfx",
+   "volume": 0.18
+  },
+  {
+   "src": "assets/library/sfx/swish.wav",
+   "at_s": 38.9,
+   "duration_s": 0.5,
+   "role": "sfx",
+   "volume": 0.18
+  },
+  {
+   "src": "assets/library/sfx/swish.wav",
+   "at_s": 45.9,
+   "duration_s": 0.5,
+   "role": "sfx",
+   "volume": 0.18
+  },
+  {
+   "src": "assets/library/sfx/swish.wav",
+   "at_s": 51.2,
+   "duration_s": 0.5,
+   "role": "sfx",
+   "volume": 0.18
+  },
+  {
+   "src": "assets/library/sfx/ding.wav",
+   "at_s": 13.35,
+   "duration_s": 0.8,
+   "role": "sfx",
+   "volume": 0.33
+  },
+  {
+   "src": "assets/library/sfx/softpop.wav",
+   "at_s": 20.5,
+   "duration_s": 0.8,
+   "role": "sfx",
+   "volume": 0.38
+  },
+  {
+   "src": "assets/library/sfx/tick.wav",
+   "at_s": 20.35,
+   "duration_s": 0.1,
+   "role": "sfx",
+   "volume": 0.13
+  },
+  {
+   "src": "assets/library/sfx/tick.wav",
+   "at_s": 20.396,
+   "duration_s": 0.1,
+   "role": "sfx",
+   "volume": 0.13
+  },
+  {
+   "src": "assets/library/sfx/tick.wav",
+   "at_s": 20.442,
+   "duration_s": 0.1,
+   "role": "sfx",
+   "volume": 0.13
+  },
+  {
+   "src": "assets/library/sfx/tick.wav",
+   "at_s": 20.488,
+   "duration_s": 0.1,
+   "role": "sfx",
+   "volume": 0.13
+  },
+  {
+   "src": "assets/library/sfx/tick.wav",
+   "at_s": 20.533,
+   "duration_s": 0.1,
+   "role": "sfx",
+   "volume": 0.13
+  },
+  {
+   "src": "assets/library/sfx/tick.wav",
+   "at_s": 20.579,
+   "duration_s": 0.1,
+   "role": "sfx",
+   "volume": 0.13
+  },
+  {
+   "src": "assets/library/sfx/tick.wav",
+   "at_s": 20.625,
+   "duration_s": 0.1,
+   "role": "sfx",
+   "volume": 0.13
+  },
+  {
+   "src": "assets/library/sfx/tick.wav",
+   "at_s": 20.671,
+   "duration_s": 0.1,
+   "role": "sfx",
+   "volume": 0.13
+  },
+  {
+   "src": "assets/library/sfx/tick.wav",
+   "at_s": 20.717,
+   "duration_s": 0.1,
+   "role": "sfx",
+   "volume": 0.13
+  },
+  {
+   "src": "assets/library/sfx/tick.wav",
+   "at_s": 20.762,
+   "duration_s": 0.1,
+   "role": "sfx",
+   "volume": 0.13
+  },
+  {
+   "src": "assets/library/sfx/tick.wav",
+   "at_s": 20.808,
+   "duration_s": 0.1,
+   "role": "sfx",
+   "volume": 0.13
+  },
+  {
+   "src": "assets/library/sfx/tick.wav",
+   "at_s": 20.854,
+   "duration_s": 0.1,
+   "role": "sfx",
+   "volume": 0.13
+  },
+  {
+   "src": "assets/library/sfx/tick.wav",
+   "at_s": 20.9,
+   "duration_s": 0.1,
+   "role": "sfx",
+   "volume": 0.13
+  },
+  {
+   "src": "assets/library/sfx/tick.wav",
+   "at_s": 20.946,
+   "duration_s": 0.1,
+   "role": "sfx",
+   "volume": 0.13
+  },
+  {
+   "src": "assets/library/sfx/tick.wav",
+   "at_s": 20.992,
+   "duration_s": 0.1,
+   "role": "sfx",
+   "volume": 0.13
+  },
+  {
+   "src": "assets/library/sfx/tick.wav",
+   "at_s": 21.038,
+   "duration_s": 0.1,
+   "role": "sfx",
+   "volume": 0.13
+  },
+  {
+   "src": "assets/library/sfx/tick.wav",
+   "at_s": 21.083,
+   "duration_s": 0.1,
+   "role": "sfx",
+   "volume": 0.13
+  },
+  {
+   "src": "assets/library/sfx/tick.wav",
+   "at_s": 21.129,
+   "duration_s": 0.1,
+   "role": "sfx",
+   "volume": 0.13
+  },
+  {
+   "src": "assets/library/sfx/tick.wav",
+   "at_s": 21.175,
+   "duration_s": 0.1,
+   "role": "sfx",
+   "volume": 0.13
+  },
+  {
+   "src": "assets/library/sfx/tick.wav",
+   "at_s": 21.221,
+   "duration_s": 0.1,
+   "role": "sfx",
+   "volume": 0.13
+  },
+  {
+   "src": "assets/library/sfx/tick.wav",
+   "at_s": 21.267,
+   "duration_s": 0.1,
+   "role": "sfx",
+   "volume": 0.13
+  },
+  {
+   "src": "assets/library/sfx/tick.wav",
+   "at_s": 21.312,
+   "duration_s": 0.1,
+   "role": "sfx",
+   "volume": 0.13
+  },
+  {
+   "src": "assets/library/sfx/tick.wav",
+   "at_s": 21.358,
+   "duration_s": 0.1,
+   "role": "sfx",
+   "volume": 0.13
+  },
+  {
+   "src": "assets/library/sfx/tick.wav",
+   "at_s": 21.404,
+   "duration_s": 0.1,
+   "role": "sfx",
+   "volume": 0.13
+  },
+  {
+   "src": "assets/library/sfx/tick.wav",
+   "at_s": 31.45,
+   "duration_s": 0.1,
+   "role": "sfx",
+   "volume": 0.2
+  },
+  {
+   "src": "assets/library/sfx/tick.wav",
+   "at_s": 31.7,
+   "duration_s": 0.1,
+   "role": "sfx",
+   "volume": 0.2
+  },
+  {
+   "src": "assets/library/sfx/tick.wav",
+   "at_s": 31.95,
+   "duration_s": 0.1,
+   "role": "sfx",
+   "volume": 0.2
+  },
+  {
+   "src": "assets/library/sfx/chime.wav",
+   "at_s": 33.85,
+   "duration_s": 0.8,
+   "role": "sfx",
+   "volume": 0.3
+  },
+  {
+   "src": "assets/library/sfx/softpop.wav",
+   "at_s": 26.3,
+   "duration_s": 0.8,
+   "role": "sfx",
+   "volume": 0.3
+  },
+  {
+   "src": "assets/library/sfx/ding.wav",
+   "at_s": 47.55,
+   "duration_s": 0.8,
+   "role": "sfx",
+   "volume": 0.3
+  },
+  {
+   "src": "assets/library/sfx/hit.wav",
+   "at_s": 48.9,
+   "duration_s": 0.5,
+   "role": "sfx",
+   "volume": 0.22
+  },
+  {
+   "src": "assets/library/sfx/whoosh.wav",
+   "at_s": 49.3,
+   "duration_s": 0.6,
+   "role": "sfx",
+   "volume": 0.22
+  },
+  {
+   "src": "assets/library/sfx/tick.wav",
+   "at_s": 51.8,
+   "duration_s": 0.1,
+   "role": "sfx",
+   "volume": 0.26
+  },
+  {
+   "src": "assets/library/sfx/tick.wav",
+   "at_s": 52.0,
+   "duration_s": 0.1,
+   "role": "sfx",
+   "volume": 0.26
+  },
+  {
+   "src": "assets/library/sfx/tick.wav",
+   "at_s": 52.2,
+   "duration_s": 0.1,
+   "role": "sfx",
+   "volume": 0.26
+  },
+  {
+   "src": "assets/library/sfx/tick.wav",
+   "at_s": 52.4,
+   "duration_s": 0.1,
+   "role": "sfx",
+   "volume": 0.26
+  },
+  {
+   "src": "assets/library/sfx/tick.wav",
+   "at_s": 52.6,
+   "duration_s": 0.1,
+   "role": "sfx",
+   "volume": 0.26
+  },
+  {
+   "src": "assets/library/sfx/ding.wav",
+   "at_s": 52.8,
+   "duration_s": 0.8,
+   "role": "sfx",
+   "volume": 0.3
+  }
+ ],
+ "audio_target_lufs": -14,
+ "vignette": 0.0,
+ "grain": false
+}

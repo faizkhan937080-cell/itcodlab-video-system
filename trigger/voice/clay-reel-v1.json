@@ -1,0 +1,144 @@
+{
+ "provider": "sarvam",
+ "lang": "hi-IN",
+ "voice": "amit",
+ "model_id": "bulbul:v3",
+ "speed": 1.0,
+ "temperature": 0.7,
+ "target_lufs": -14,
+ "lead_in_s": 0.15,
+ "test": true,
+ "v": 3,
+ "segments": [
+  {
+   "id": "s1",
+   "text": "Ramesh ji ko subah uthte hi thakaan.",
+   "pause_after_s": 0.18
+  },
+  {
+   "id": "s2",
+   "text": "Raat bhar sote, phir bhi thake.",
+   "pause_after_s": 0.18
+  },
+  {
+   "id": "s3",
+   "text": "Padosan boli, Ramesh ji, ye nuskha try karo.",
+   "pause_after_s": 0.18
+  },
+  {
+   "id": "s4",
+   "text": "Roz subah garam paani pi lo.",
+   "pause_after_s": 0.18
+  },
+  {
+   "id": "s5",
+   "text": "Chacha ne kaha, arre, bilkul ulta karo!",
+   "pause_after_s": 0.18
+  },
+  {
+   "id": "s6",
+   "text": "Thanda paani piyo, aur khoob so jao.",
+   "pause_after_s": 0.18
+  },
+  {
+   "id": "s7",
+   "text": "Ramesh ji confuse ho gaye.",
+   "pause_after_s": 0.18
+  },
+  {
+   "id": "s8",
+   "text": "Ek din garam, ek din thanda.",
+   "pause_after_s": 0.18
+  },
+  {
+   "id": "s9",
+   "text": "Haalat aur bigad gayi.",
+   "pause_after_s": 0.18
+  },
+  {
+   "id": "s10",
+   "text": "Phir Beti ne kaha, papa, bas ab bahut hua.",
+   "pause_after_s": 0.18
+  },
+  {
+   "id": "s11",
+   "text": "Hum Integrity Hospital chalte hain.",
+   "pause_after_s": 0.18
+  },
+  {
+   "id": "s12",
+   "text": "Nuskhe nahi, jaanch karwani chahiye.",
+   "pause_after_s": 0.18
+  },
+  {
+   "id": "s13",
+   "text": "Doctor sahab ne pyaar se bithaya.",
+   "pause_after_s": 0.18
+  },
+  {
+   "id": "s14",
+   "text": "Kuch simple jaanch likh di.",
+   "pause_after_s": 0.18
+  },
+  {
+   "id": "s15",
+   "text": "Khoon ki jaanch, aur zaroori checkups.",
+   "pause_after_s": 0.18
+  },
+  {
+   "id": "s16",
+   "text": "Report aayi, wajah saaf thi.",
+   "pause_after_s": 0.18
+  },
+  {
+   "id": "s17",
+   "text": "Thakaan ka asli karan kuch aur nikla.",
+   "pause_after_s": 0.18
+  },
+  {
+   "id": "s18",
+   "text": "Ab sahi salah se ilaaj shuru hua.",
+   "pause_after_s": 0.18
+  },
+  {
+   "id": "s19",
+   "text": "Kuch hi din mein Ramesh ji muskuraye.",
+   "pause_after_s": 0.18
+  },
+  {
+   "id": "s20",
+   "text": "Padosan boli, waah, ye to kamaal hai!",
+   "pause_after_s": 0.18
+  },
+  {
+   "id": "s21",
+   "text": "Chacha bole, hum bhi jaanch karwayenge.",
+   "pause_after_s": 0.18
+  },
+  {
+   "id": "s22",
+   "text": "Beti hasi, papa ab theek hain.",
+   "pause_after_s": 0.18
+  },
+  {
+   "id": "s23",
+   "text": "Yaad rakhiye, nuskhe se pehle jaanch.",
+   "pause_after_s": 0.18
+  },
+  {
+   "id": "s24",
+   "text": "Thakaan ko halke mein mat lo.",
+   "pause_after_s": 0.18
+  },
+  {
+   "id": "s25",
+   "text": "Integrity Hospital mein jaanch karwao.",
+   "pause_after_s": 0.18
+  },
+  {
+   "id": "s26",
+   "text": "Comment check likho, hum batayenge.",
+   "pause_after_s": 0.18
+  }
+ ]
+}

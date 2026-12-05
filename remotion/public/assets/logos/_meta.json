@@ -1,0 +1,127 @@
+{
+ "vercel": {
+  "file": "vercel.svg",
+  "color": "#000000",
+  "src": "simple-icons (CC0)"
+ },
+ "netlify": {
+  "file": "netlify.svg",
+  "color": "#000000",
+  "src": "simple-icons (CC0)"
+ },
+ "supabase": {
+  "file": "supabase.svg",
+  "color": "#3FCF8E",
+  "src": "simple-icons (CC0)"
+ },
+ "sentry": {
+  "file": "sentry.svg",
+  "color": "#362D59",
+  "src": "simple-icons (CC0)"
+ },
+ "gmail": {
+  "file": "gmail.svg",
+  "color": "#EA4335",
+  "src": "simple-icons (CC0)"
+ },
+ "gcal": {
+  "file": "gcal.svg",
+  "color": "#4285F4",
+  "src": "simple-icons (CC0)"
+ },
+ "gdrive": {
+  "file": "gdrive.svg",
+  "color": "#4285F4",
+  "src": "simple-icons (CC0)"
+ },
+ "asana": {
+  "file": "asana.svg",
+  "color": "#F06A6A",
+  "src": "simple-icons (CC0)"
+ },
+ "linear": {
+  "file": "linear.svg",
+  "color": "#5E6AD2",
+  "src": "simple-icons (CC0)"
+ },
+ "clickup": {
+  "file": "clickup.svg",
+  "color": "#7B68EE",
+  "src": "simple-icons (CC0)"
+ },
+ "trello": {
+  "file": "trello.svg",
+  "color": "#0052CC",
+  "src": "simple-icons (CC0)"
+ },
+ "stripe": {
+  "file": "stripe.svg",
+  "color": "#635BFF",
+  "src": "simple-icons (CC0)"
+ },
+ "paypal": {
+  "file": "paypal.svg",
+  "color": "#002991",
+  "src": "simple-icons (CC0)"
+ },
+ "square": {
+  "file": "square.svg",
+  "color": "#3E4348",
+  "src": "simple-icons (CC0)"
+ },
+ "quickbooks": {
+  "file": "quickbooks.svg",
+  "color": "#2CA01C",
+  "src": "simple-icons (CC0)"
+ },
+ "xero": {
+  "file": "xero.svg",
+  "color": "#13B5EA",
+  "src": "simple-icons (CC0)"
+ },
+ "figma": {
+  "file": "figma.svg",
+  "color": "#F24E1E",
+  "src": "simple-icons (CC0)"
+ },
+ "fathom": {
+  "file": "fathom.svg",
+  "color": "#9187FF",
+  "src": "simple-icons (CC0)"
+ },
+ "zapier": {
+  "file": "zapier.svg",
+  "color": "#FF4F00",
+  "src": "simple-icons (CC0)"
+ },
+ "make": {
+  "file": "make.svg",
+  "color": "#6D00CC",
+  "src": "simple-icons (CC0)"
+ },
+ "n8n": {
+  "file": "n8n.svg",
+  "color": "#FF91AC",
+  "src": "simple-icons (CC0)"
+ },
+ "claude": {
+  "file": "claude.svg",
+  "color": "#D97757",
+  "src": "simple-icons (CC0)"
+ },
+ "lovable": {
+  "file": "lovable.svg",
+  "color": "#111827",
+  "src": "svgl/logos iconify set (CC0 set; mark is a trademark)"
+ },
+ "monday": {
+  "file": "monday.svg",
+  "color": "#111827",
+  "src": "svgl/logos iconify set (CC0 set; mark is a trademark)"
+ },
+ "slack": {
+  "file": "slack.svg",
+  "color": "#111827",
+  "src": "svgl/logos iconify set (CC0 set; mark is a trademark)"
+ }
+}

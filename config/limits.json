@@ -1,0 +1,276 @@
+{
+  "_note": "Starting values. Tune after the pilot run. Scripts enforce these, not Claude.",
+  "claude": {
+    "max_calls_per_stage": 2,
+    "error_log_tail_lines": 20,
+    "default_model": "sonnet",
+    "daily_job_cap": 5,
+    "fresh_session_per_job": true,
+    "bulk_daily_cap": 40,
+    "chat_file_max_mb": 8,
+    "read_max_kb": 40
+  },
+  "jobs": {
+    "max_retries": 2,
+    "poll_seconds": 20,
+    "watchdog_minutes": 100,
+    "warm_seconds": 2400
+  },
+  "analysis": {
+    "max_frames_analyzed": 6000,
+    "metrics_long_edge_px": 320,
+    "flow_long_edge_px": 160,
+    "cut_hist_min": 0.35,
+    "cut_hist_factor": 4.0,
+    "dissolve_window_s": 0.5,
+    "dissolve_hist_min": 0.35,
+    "dissolve_monotonic_min": 0.8,
+    "dissolve_max_flow": 1.0,
+    "dissolve_max_coherence": 0.5,
+    "dissolve_blend_ratio": 0.5,
+    "min_scene_s": 0.2,
+    "keyframe_jpeg_quality": 90,
+    "whisper_model": "small",
+    "listen_sound_events": true,
+    "motion_classes_flow_px": {
+      "static": 0.15,
+      "slow": 0.6,
+      "medium": 1.6
+    },
+    "stems": true,
+    "grade_look": true,
+    "word_timestamps": true,
+    "parallel": true,
+    "ears_cache": true,
+    "kaggle_gpu": false,
+    "kaggle_timeout_s": 900
+  },
+  "collage": {
+    "max_collages_per_video": 10,
+    "max_long_edge_px": 1568,
+    "jpeg_quality": 85,
+    "layouts": {
+      "9:16": {
+        "grid": [
+          4,
+          2
+        ],
+        "tile_px": [
+          392,
+          697
+        ],
+        "frames_per_collage": 8
+      },
+      "16:9": {
+        "grid": [
+          3,
+          3
+        ],
+        "tile_px": [
+          522,
+          294
+        ],
+        "frames_per_collage": 9
+      },
+      "1:1": {
+        "grid": [
+          3,
+          3
+        ],
+        "tile_px": [
+          522,
+          522
+        ],
+        "frames_per_collage": 9
+      }
+    },
+    "tile_overlay": [
+      "cluster",
+      "scene",
+      "timestamp"
+    ],
+    "extra_frame_min_scene_s": 1.5,
+    "extra_frames_per_scene_max": 2,
+    "detail_layouts": {
+      "_note": "Tried first, biggest tiles first. Used when scene count fits capacity (max collages x frames). Else the default in layouts.",
+      "9:16": [
+        {
+          "grid": [
+            2,
+            1
+          ],
+          "tile_px": [
+            784,
+            1394
+          ],
+          "frames_per_collage": 2
+        },
+        {
+          "grid": [
+            3,
+            1
+          ],
+          "tile_px": [
+            522,
+            929
+          ],
+          "frames_per_collage": 3
+        }
+      ],
+      "16:9": [
+        {
+          "grid": [
+            2,
+            3
+          ],
+          "tile_px": [
+            784,
+            441
+          ],
+          "frames_per_collage": 6
+        }
+      ],
+      "1:1": [
+        {
+          "grid": [
+            2,
+            2
+          ],
+          "tile_px": [
+            784,
+            784
+          ],
+          "frames_per_collage": 4
+        }
+      ]
+    },
+    "label_max_px": 22
+  },
+  "dedup": {
+    "methods": [
+      "phash",
+      "ssim"
+    ],
+    "phash_hamming_max_start": 10,
+    "ssim_min_start": 0.8,
+    "relax_phash_step": 2,
+    "relax_ssim_step": 0.03,
+    "relax_max_rounds": 8,
+    "keep_removed_scenes_in_metrics": true
+  },
+  "describe": {
+    "enabled": true,
+    "max_calls": 10,
+    "models": [
+      "gemini-flash-latest",
+      "gemini-2.5-flash"
+    ]
+  },
+  "pack": {
+    "max_summary_kb": 24,
+    "transcript_chars_in_summary": 3500
+  },
+  "render": {
+    "master": {
+      "landscape": {
+        "width": 3840,
+        "height": 2160
+      },
+      "portrait": {
+        "width": 2160,
+        "height": 3840
+      },
+      "codec": "h264",
+      "pixel_format": "yuv420p",
+      "colorspace": "bt709",
+      "crf": 16
+    },
+    "preview_scale": 0.5,
+    "preview_before_final": true,
+    "duration_tolerance_s": 0.25,
+    "match_source": true,
+    "max_long_edge_px": 7680,
+    "note": "Output size = largest raw source clip in the plan (4K in -> 4K out); plan.output overrides; none -> master default. Preview = preview_scale of that.",
+    "chunk_cache": false
+  },
+  "storage": {
+    "delete_allowed": false,
+    "overwrite_allowed_only_under": [
+      "jobs/state/"
+    ],
+    "upload_method": "copy, never sync, never overwrite",
+    "dna_versioning": true
+  },
+  "approval_gates": 6,
+  "review": {
+    "enabled": true,
+    "branch": "review",
+    "_note": "Collages + metrics copied to this GitHub branch so Claude can see them. Heavy files stay in Drive."
+  },
+  "phase": {
+    "name": "development",
+    "scrap_delete_approved_by_faiz": true,
+    "how": "Drive trash via connector only, logged in memory/log",
+    "never": [
+      "approved DNA",
+      "real client files",
+      "newest correct analysis",
+      "jobs/state/*.json"
+    ]
+  },
+  "grade": {
+    "_note": "Colour grade defaults (scripts/grade.py). Measured, bounded, never taste. Rules: rulebooks/13-grade.md.",
+    "median_luma": 0.45,
+    "black": 0.02,
+    "white": 0.95,
+    "colourfulness_band": [
+      25.0,
+      95.0
+    ],
+    "skin_hue_deg": 20.0,
+    "wb_limit": 0.15,
+    "exposure_limit_stops": 1.0,
+    "strength": 0.85,
+    "intermediate_crf": 12
+  },
+  "matte": {
+    "max_frames": 360,
+    "_note": "background removal on video: at most this many frames per clip (CPU time)",
+    "key_crf": 18,
+    "key_cpu_used": 5,
+    "key_timeout_s": 10800,
+    "_note_key": "green screen: VP9 alpha at source size; crf 18 near-lossless edges"
+  },
+  "safezone": {
+    "_note": "Instagram Reels / 9:16. strict = recommended text-free zone (Meta ad guidance), hard = never put text here.",
+    "strict": {
+      "top": 0.14,
+      "bottom": 0.35,
+      "side": 0.06
+    },
+    "hard": {
+      "top": 0.078,
+      "bottom": 0.146,
+      "left": 0.1,
+      "right": 0.083
+    },
+    "landscape_margin": 0.05
+  },
+  "videogen": {
+    "timeout_s": 2400
+  },
+  "protocol": {
+    "sample_max_s": 8,
+    "frame_step_s": 6,
+    "frame_max_tiles": 10,
+    "green_residue_max": 0.01,
+    "key_fg_alpha_min": 0.97,
+    "key_semi_max": 0.05,
+    "key_bg_alpha_max": 0.04,
+    "_note": "rulebooks/23-protocol.md enforced in code: plan needs protocol block (digest), sample before full, frame check + look before gate"
+  },
+  "clone": {
+    "min_score": 0.85,
+    "_note": "clone mode (scripts/clone_match.py): every shot scored vs its reference moment (colour 0.4, layout 0.35, structure 0.25); under min_score -> back to plan, nothing goes to Faiz"
+  }
+}

@@ -1,0 +1,145 @@
+{
+ "topic": "Integrity Hospital: thirty health tests in six rows (Faiz scene prompt, clinical 2.5D explainer)",
+ "hook_formula": "you-word + stake in the first line (thirty tests, only one row), open loop to the comment CTA CHECK",
+ "ref": {
+  "text": "Can one chat run thirty of your apps? Yes, with six commands, five apps each. Comment apps, and share this.",
+  "sentences": {
+   "words_mean": 9
+  },
+  "cta_words": [
+   "comment",
+   "check"
+  ]
+ },
+ "note": "Prompt by Faiz. Lab numbers on screen (ferritin 8 ng/mL, vitamin D 14, insulin 18.4, cortisol 24.2, TSH 6.4) are demo values from the prompt: VERIFY reference ranges before publishing.",
+ "text": "Hidden risk in your body? Thirty tests, but you only need one row. Row one is fatigue: vitamin D, B12, ferritin, blood count, thyroid. Ferritin and vitamin D are low, so the root cause is found. Row two is heart: lipids, HbA1c, ApoB, ECG, CRP. A plan is ready before trouble starts. Row three is gut: liver, pylori, stool, celiac, ultrasound. Bloating gets scanned, not guessed. Row four is hormone: thyroid, insulin, cortisol, PCOS, prolactin. Three hidden triggers, found in one visit. Row five is sleep: magnesium, iron, sleep study, omega three, homocysteine. One consult builds your plan. Row six is annual: kidney, uric acid, calcium, urine, chest X-ray. Doctor reviewed, and risks ruled out. Just pick the row for your body. Send this, comment CHECK.",
+ "facts": [
+  {
+   "number": "thirty",
+   "source": "https://itcodlab.com/brief-health30",
+   "note": "brief figure (Faiz scene prompt, demo UI), not a statistic"
+  },
+  {
+   "number": "one",
+   "source": "https://itcodlab.com/brief-health30",
+   "note": "brief figure (Faiz scene prompt, demo UI), not a statistic"
+  },
+  {
+   "number": "one",
+   "source": "https://itcodlab.com/brief-health30",
+   "note": "brief figure (Faiz scene prompt, demo UI), not a statistic"
+  },
+  {
+   "number": "two",
+   "source": "https://itcodlab.com/brief-health30",
+   "note": "brief figure (Faiz scene prompt, demo UI), not a statistic"
+  },
+  {
+   "number": "three",
+   "source": "https://itcodlab.com/brief-health30",
+   "note": "brief figure (Faiz scene prompt, demo UI), not a statistic"
+  },
+  {
+   "number": "four",
+   "source": "https://itcodlab.com/brief-health30",
+   "note": "brief figure (Faiz scene prompt, demo UI), not a statistic"
+  },
+  {
+   "number": "five",
+   "source": "https://itcodlab.com/brief-health30",
+   "note": "brief figure (Faiz scene prompt, demo UI), not a statistic"
+  },
+  {
+   "number": "six",
+   "source": "https://itcodlab.com/brief-health30",
+   "note": "brief figure (Faiz scene prompt, demo UI), not a statistic"
+  },
+  {
+   "number": "three",
+   "source": "https://itcodlab.com/brief-health30",
+   "note": "brief figure (Faiz scene prompt, demo UI), not a statistic"
+  },
+  {
+   "number": "three",
+   "source": "https://itcodlab.com/brief-health30",
+   "note": "brief figure (Faiz scene prompt, demo UI), not a statistic"
+  }
+ ],
+ "segments": [
+  {
+   "id": "s1",
+   "text": "Hidden risk in your body?",
+   "at": 0.9
+  },
+  {
+   "id": "s1b",
+   "text": "Thirty tests, but you only need one row.",
+   "at": 3.3
+  },
+  {
+   "id": "s2",
+   "text": "Row one is fatigue: vitamin D, B12, ferritin, blood count, thyroid.",
+   "at": 6.9
+  },
+  {
+   "id": "s3",
+   "text": "Ferritin and vitamin D are low, so the root cause is found.",
+   "at": 11.7
+  },
+  {
+   "id": "s4",
+   "text": "Row two is heart: lipids, HbA1c, ApoB, ECG, CRP.",
+   "at": 15.4
+  },
+  {
+   "id": "s5",
+   "text": "A plan is ready before trouble starts.",
+   "at": 20.1
+  },
+  {
+   "id": "s6",
+   "text": "Row three is gut: liver, pylori, stool, celiac, ultrasound.",
+   "at": 21.9
+  },
+  {
+   "id": "s7",
+   "text": "Bloating gets scanned, not guessed.",
+   "at": 25.7
+  },
+  {
+   "id": "s8",
+   "text": "Row four is hormone: thyroid, insulin, cortisol, PCOS, prolactin.",
+   "at": 27.3
+  },
+  {
+   "id": "s9",
+   "text": "Three hidden triggers, found in one visit.",
+   "at": 31.3
+  },
+  {
+   "id": "s10",
+   "text": "Row five is sleep: magnesium, iron, sleep study, omega three, homocysteine.",
+   "at": 34.9
+  },
+  {
+   "id": "s11",
+   "text": "One consult builds your plan.",
+   "at": 38.9
+  },
+  {
+   "id": "s12",
+   "text": "Row six is annual: kidney, uric acid, calcium, urine, chest X-ray.",
+   "at": 41.3
+  },
+  {
+   "id": "s13",
+   "text": "Doctor reviewed, and risks ruled out.",
+   "at": 46.0
+  },
+  {
+   "id": "s14",
+   "text": "Just pick the row for your body. Send this, comment CHECK.",
+   "at": 48.4
+  }
+ ]
+}

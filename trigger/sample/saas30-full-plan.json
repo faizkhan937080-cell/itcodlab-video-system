@@ -1,0 +1,1763 @@
+{
+ "title": "ITCODLAB /ai - 30 apps, 6 commands, one chat (SaaS UI explainer)",
+ "fps": 60,
+ "orientation": "portrait",
+ "width": 1080,
+ "height": 1920,
+ "scenes": [
+  {
+   "id": "s1",
+   "duration_s": 54.0,
+   "template": "saas30",
+   "props": {
+    "end_s": 54.0
+   },
+   "transition_in": {
+    "type": "cut"
+   }
+  }
+ ],
+ "captions": [
+  {
+   "text": "Can one chat run thirty of your apps?",
+   "start_s": 0.3,
+   "end_s": 2.814,
+   "words": [
+    {
+     "text": "Can",
+     "start_s": 0.3,
+     "end_s": 0.565
+    },
+    {
+     "text": "one",
+     "start_s": 0.565,
+     "end_s": 0.829
+    },
+    {
+     "text": "chat",
+     "start_s": 0.829,
+     "end_s": 1.16
+    },
+    {
+     "text": "run",
+     "start_s": 1.16,
+     "end_s": 1.425
+    },
+    {
+     "text": "thirty",
+     "start_s": 1.425,
+     "end_s": 1.888
+    },
+    {
+     "text": "of",
+     "start_s": 1.888,
+     "end_s": 2.086
+    },
+    {
+     "text": "your",
+     "start_s": 2.086,
+     "end_s": 2.417
+    },
+    {
+     "text": "apps?",
+     "start_s": 2.417,
+     "end_s": 2.814
+    }
+   ],
+   "breaks": [
+    3
+   ]
+  },
+  {
+   "text": "Yes, with six commands, five apps each,",
+   "start_s": 3.7,
+   "end_s": 7.194,
+   "words": [
+    {
+     "text": "Yes,",
+     "start_s": 3.7,
+     "end_s": 4.137
+    },
+    {
+     "text": "with",
+     "start_s": 4.137,
+     "end_s": 4.574
+    },
+    {
+     "text": "six",
+     "start_s": 4.574,
+     "end_s": 4.923
+    },
+    {
+     "text": "commands,",
+     "start_s": 4.923,
+     "end_s": 5.796
+    },
+    {
+     "text": "five",
+     "start_s": 5.796,
+     "end_s": 6.233
+    },
+    {
+     "text": "apps",
+     "start_s": 6.233,
+     "end_s": 6.67
+    },
+    {
+     "text": "each,",
+     "start_s": 6.67,
+     "end_s": 7.194
+    }
+   ],
+   "breaks": [
+    0,
+    3
+   ]
+  },
+  {
+   "text": "slash build for Vercel, Netlify, Supabase, Sentry and Lovable,",
+   "start_s": 7.274,
+   "end_s": 12.617,
+   "words": [
+    {
+     "text": "slash",
+     "start_s": 7.274,
+     "end_s": 7.783
+    },
+    {
+     "text": "build",
+     "start_s": 7.783,
+     "end_s": 8.292
+    },
+    {
+     "text": "for",
+     "start_s": 8.292,
+     "end_s": 8.631
+    },
+    {
+     "text": "Vercel,",
+     "start_s": 8.631,
+     "end_s": 9.309
+    },
+    {
+     "text": "Netlify,",
+     "start_s": 9.309,
+     "end_s": 10.073
+    },
+    {
+     "text": "Supabase,",
+     "start_s": 10.073,
+     "end_s": 10.921
+    },
+    {
+     "text": "Sentry",
+     "start_s": 10.921,
+     "end_s": 11.514
+    },
+    {
+     "text": "and",
+     "start_s": 11.514,
+     "end_s": 11.854
+    },
+    {
+     "text": "Lovable,",
+     "start_s": 11.854,
+     "end_s": 12.617
+    }
+   ],
+   "breaks": [
+    3,
+    5
+   ]
+  },
+  {
+   "text": "where a failed build gets fixed and goes live.",
+   "start_s": 12.697,
+   "end_s": 14.871,
+   "words": [
+    {
+     "text": "where",
+     "start_s": 12.697,
+     "end_s": 12.975
+    },
+    {
+     "text": "a",
+     "start_s": 12.975,
+     "end_s": 13.067
+    },
+    {
+     "text": "failed",
+     "start_s": 13.067,
+     "end_s": 13.391
+    },
+    {
+     "text": "build",
+     "start_s": 13.391,
+     "end_s": 13.668
+    },
+    {
+     "text": "gets",
+     "start_s": 13.668,
+     "end_s": 13.9
+    },
+    {
+     "text": "fixed",
+     "start_s": 13.9,
+     "end_s": 14.177
+    },
+    {
+     "text": "and",
+     "start_s": 14.177,
+     "end_s": 14.362
+    },
+    {
+     "text": "goes",
+     "start_s": 14.362,
+     "end_s": 14.593
+    },
+    {
+     "text": "live.",
+     "start_s": 14.593,
+     "end_s": 14.871
+    }
+   ],
+   "breaks": [
+    3
+   ]
+  },
+  {
+   "text": "Slash inbox covers Gmail, Calendar, Drive, Microsoft and Slack,",
+   "start_s": 15.15,
+   "end_s": 19.231,
+   "words": [
+    {
+     "text": "Slash",
+     "start_s": 15.15,
+     "end_s": 15.533
+    },
+    {
+     "text": "inbox",
+     "start_s": 15.533,
+     "end_s": 15.915
+    },
+    {
+     "text": "covers",
+     "start_s": 15.915,
+     "end_s": 16.362
+    },
+    {
+     "text": "Gmail,",
+     "start_s": 16.362,
+     "end_s": 16.808
+    },
+    {
+     "text": "Calendar,",
+     "start_s": 16.808,
+     "end_s": 17.446
+    },
+    {
+     "text": "Drive,",
+     "start_s": 17.446,
+     "end_s": 17.892
+    },
+    {
+     "text": "Microsoft",
+     "start_s": 17.892,
+     "end_s": 18.53
+    },
+    {
+     "text": "and",
+     "start_s": 18.53,
+     "end_s": 18.785
+    },
+    {
+     "text": "Slack,",
+     "start_s": 18.785,
+     "end_s": 19.231
+    }
+   ],
+   "breaks": [
+    3,
+    5
+   ]
+  },
+  {
+   "text": "and Claude drafts your reply.",
+   "start_s": 20.15,
+   "end_s": 21.371,
+   "words": [
+    {
+     "text": "and",
+     "start_s": 20.15,
+     "end_s": 20.313
+    },
+    {
+     "text": "Claude",
+     "start_s": 20.313,
+     "end_s": 20.598
+    },
+    {
+     "text": "drafts",
+     "start_s": 20.598,
+     "end_s": 20.883
+    },
+    {
+     "text": "your",
+     "start_s": 20.883,
+     "end_s": 21.086
+    },
+    {
+     "text": "reply.",
+     "start_s": 21.086,
+     "end_s": 21.371
+    }
+   ],
+   "breaks": [
+    3
+   ]
+  },
+  {
+   "text": "Slash projects tracks Asana, Linear, Monday, ClickUp and Trello,",
+   "start_s": 22.15,
+   "end_s": 26.371,
+   "words": [
+    {
+     "text": "Slash",
+     "start_s": 22.15,
+     "end_s": 22.54
+    },
+    {
+     "text": "projects",
+     "start_s": 22.54,
+     "end_s": 23.124
+    },
+    {
+     "text": "tracks",
+     "start_s": 23.124,
+     "end_s": 23.579
+    },
+    {
+     "text": "Asana,",
+     "start_s": 23.579,
+     "end_s": 24.033
+    },
+    {
+     "text": "Linear,",
+     "start_s": 24.033,
+     "end_s": 24.553
+    },
+    {
+     "text": "Monday,",
+     "start_s": 24.553,
+     "end_s": 25.072
+    },
+    {
+     "text": "ClickUp",
+     "start_s": 25.072,
+     "end_s": 25.592
+    },
+    {
+     "text": "and",
+     "start_s": 25.592,
+     "end_s": 25.851
+    },
+    {
+     "text": "Trello,",
+     "start_s": 25.851,
+     "end_s": 26.371
+    }
+   ],
+   "breaks": [
+    3,
+    5
+   ]
+  },
+  {
+   "text": "and flags the one thing that is overdue.",
+   "start_s": 26.451,
+   "end_s": 28.338,
+   "words": [
+    {
+     "text": "and",
+     "start_s": 26.451,
+     "end_s": 26.635
+    },
+    {
+     "text": "flags",
+     "start_s": 26.635,
+     "end_s": 26.911
+    },
+    {
+     "text": "the",
+     "start_s": 26.911,
+     "end_s": 27.095
+    },
+    {
+     "text": "one",
+     "start_s": 27.095,
+     "end_s": 27.279
+    },
+    {
+     "text": "thing",
+     "start_s": 27.279,
+     "end_s": 27.556
+    },
+    {
+     "text": "that",
+     "start_s": 27.556,
+     "end_s": 27.786
+    },
+    {
+     "text": "is",
+     "start_s": 27.786,
+     "end_s": 27.924
+    },
+    {
+     "text": "overdue.",
+     "start_s": 27.924,
+     "end_s": 28.338
+    }
+   ],
+   "breaks": [
+    3
+   ]
+  },
+  {
+   "text": "Slash money covers Stripe, PayPal, Square, QuickBooks and Xero,",
+   "start_s": 28.418,
+   "end_s": 32.397,
+   "words": [
+    {
+     "text": "Slash",
+     "start_s": 28.418,
+     "end_s": 28.791
+    },
+    {
+     "text": "money",
+     "start_s": 28.791,
+     "end_s": 29.164
+    },
+    {
+     "text": "covers",
+     "start_s": 29.164,
+     "end_s": 29.599
+    },
+    {
+     "text": "Stripe,",
+     "start_s": 29.599,
+     "end_s": 30.097
+    },
+    {
+     "text": "PayPal,",
+     "start_s": 30.097,
+     "end_s": 30.594
+    },
+    {
+     "text": "Square,",
+     "start_s": 30.594,
+     "end_s": 31.091
+    },
+    {
+     "text": "QuickBooks",
+     "start_s": 31.091,
+     "end_s": 31.775
+    },
+    {
+     "text": "and",
+     "start_s": 31.775,
+     "end_s": 32.024
+    },
+    {
+     "text": "Xero,",
+     "start_s": 32.024,
+     "end_s": 32.397
+    }
+   ],
+   "breaks": [
+    3,
+    5
+   ]
+  },
+  {
+   "text": "so you see exactly who still owes you, and why.",
+   "start_s": 32.477,
+   "end_s": 34.778,
+   "words": [
+    {
+     "text": "so",
+     "start_s": 32.477,
+     "end_s": 32.621
+    },
+    {
+     "text": "you",
+     "start_s": 32.621,
+     "end_s": 32.813
+    },
+    {
+     "text": "see",
+     "start_s": 32.813,
+     "end_s": 33.004
+    },
+    {
+     "text": "exactly",
+     "start_s": 33.004,
+     "end_s": 33.388
+    },
+    {
+     "text": "who",
+     "start_s": 33.388,
+     "end_s": 33.58
+    },
+    {
+     "text": "still",
+     "start_s": 33.58,
+     "end_s": 33.867
+    },
+    {
+     "text": "owes",
+     "start_s": 33.867,
+     "end_s": 34.107
+    },
+    {
+     "text": "you,",
+     "start_s": 34.107,
+     "end_s": 34.347
+    },
+    {
+     "text": "and",
+     "start_s": 34.347,
+     "end_s": 34.538
+    },
+    {
+     "text": "why.",
+     "start_s": 34.538,
+     "end_s": 34.778
+    }
+   ],
+   "breaks": [
+    3,
+    7
+   ]
+  },
+  {
+   "text": "Slash content covers Canva, Gamma, Figma, Klaviyo and MailerLite,",
+   "start_s": 35.15,
+   "end_s": 39.544,
+   "words": [
+    {
+     "text": "Slash",
+     "start_s": 35.15,
+     "end_s": 35.549
+    },
+    {
+     "text": "content",
+     "start_s": 35.549,
+     "end_s": 36.082
+    },
+    {
+     "text": "covers",
+     "start_s": 36.082,
+     "end_s": 36.548
+    },
+    {
+     "text": "Canva,",
+     "start_s": 36.548,
+     "end_s": 37.014
+    },
+    {
+     "text": "Gamma,",
+     "start_s": 37.014,
+     "end_s": 37.48
+    },
+    {
+     "text": "Figma,",
+     "start_s": 37.48,
+     "end_s": 37.946
+    },
+    {
+     "text": "Klaviyo",
+     "start_s": 37.946,
+     "end_s": 38.479
+    },
+    {
+     "text": "and",
+     "start_s": 38.479,
+     "end_s": 38.745
+    },
+    {
+     "text": "MailerLite,",
+     "start_s": 38.745,
+     "end_s": 39.544
+    }
+   ],
+   "breaks": [
+    3,
+    5
+   ]
+  },
+  {
+   "text": "and one chat builds both.",
+   "start_s": 39.624,
+   "end_s": 40.959,
+   "words": [
+    {
+     "text": "and",
+     "start_s": 39.624,
+     "end_s": 39.829
+    },
+    {
+     "text": "one",
+     "start_s": 39.829,
+     "end_s": 40.035
+    },
+    {
+     "text": "chat",
+     "start_s": 40.035,
+     "end_s": 40.291
+    },
+    {
+     "text": "builds",
+     "start_s": 40.291,
+     "end_s": 40.651
+    },
+    {
+     "text": "both.",
+     "start_s": 40.651,
+     "end_s": 40.959
+    }
+   ],
+   "breaks": [
+    3
+   ]
+  },
+  {
+   "text": "Slash calls covers Fathom, Fireflies, Zapier, Make and N eight N,",
+   "start_s": 41.15,
+   "end_s": 45.669,
+   "words": [
+    {
+     "text": "Slash",
+     "start_s": 41.15,
+     "end_s": 41.561
+    },
+    {
+     "text": "calls",
+     "start_s": 41.561,
+     "end_s": 41.972
+    },
+    {
+     "text": "covers",
+     "start_s": 41.972,
+     "end_s": 42.451
+    },
+    {
+     "text": "Fathom,",
+     "start_s": 42.451,
+     "end_s": 42.999
+    },
+    {
+     "text": "Fireflies,",
+     "start_s": 42.999,
+     "end_s": 43.752
+    },
+    {
+     "text": "Zapier,",
+     "start_s": 43.752,
+     "end_s": 44.3
+    },
+    {
+     "text": "Make",
+     "start_s": 44.3,
+     "end_s": 44.642
+    },
+    {
+     "text": "and",
+     "start_s": 44.642,
+     "end_s": 44.916
+    },
+    {
+     "text": "N",
+     "start_s": 44.916,
+     "end_s": 45.053
+    },
+    {
+     "text": "eight",
+     "start_s": 45.053,
+     "end_s": 45.464
+    },
+    {
+     "text": "N,",
+     "start_s": 45.464,
+     "end_s": 45.669
+    }
+   ],
+   "breaks": [
+    3,
+    5
+   ]
+  },
+  {
+   "text": "and writes your notes and follow-up.",
+   "start_s": 45.85,
+   "end_s": 47.24,
+   "words": [
+    {
+     "text": "and",
+     "start_s": 45.85,
+     "end_s": 46.0
+    },
+    {
+     "text": "writes",
+     "start_s": 46.0,
+     "end_s": 46.263
+    },
+    {
+     "text": "your",
+     "start_s": 46.263,
+     "end_s": 46.451
+    },
+    {
+     "text": "notes",
+     "start_s": 46.451,
+     "end_s": 46.676
+    },
+    {
+     "text": "and",
+     "start_s": 46.676,
+     "end_s": 46.827
+    },
+    {
+     "text": "follow-up.",
+     "start_s": 46.827,
+     "end_s": 47.24
+    }
+   ],
+   "breaks": [
+    3
+   ]
+  },
+  {
+   "text": "Don't add all thirty, just start with money.",
+   "start_s": 48.85,
+   "end_s": 51.094,
+   "words": [
+    {
+     "text": "Don't",
+     "start_s": 48.85,
+     "end_s": 49.149
+    },
+    {
+     "text": "add",
+     "start_s": 49.149,
+     "end_s": 49.349
+    },
+    {
+     "text": "all",
+     "start_s": 49.349,
+     "end_s": 49.548
+    },
+    {
+     "text": "thirty,",
+     "start_s": 49.548,
+     "end_s": 49.947
+    },
+    {
+     "text": "just",
+     "start_s": 49.947,
+     "end_s": 50.196
+    },
+    {
+     "text": "start",
+     "start_s": 50.196,
+     "end_s": 50.496
+    },
+    {
+     "text": "with",
+     "start_s": 50.496,
+     "end_s": 50.745
+    },
+    {
+     "text": "money.",
+     "start_s": 50.745,
+     "end_s": 51.094
+    }
+   ],
+   "breaks": [
+    3
+   ]
+  },
+  {
+   "text": "Comment apps, and share this.",
+   "start_s": 51.35,
+   "end_s": 52.682,
+   "words": [
+    {
+     "text": "Comment",
+     "start_s": 51.35,
+     "end_s": 51.705
+    },
+    {
+     "text": "apps,",
+     "start_s": 51.705,
+     "end_s": 51.972
+    },
+    {
+     "text": "and",
+     "start_s": 51.972,
+     "end_s": 52.149
+    },
+    {
+     "text": "share",
+     "start_s": 52.149,
+     "end_s": 52.416
+    },
+    {
+     "text": "this.",
+     "start_s": 52.416,
+     "end_s": 52.682
+    }
+   ],
+   "breaks": [
+    1
+   ]
+  }
+ ],
+ "caption_style": {
+  "look": "saas",
+  "y": 0.72,
+  "fontSize": 88,
+  "max_width": 0.92,
+  "keys": [
+   "thirty",
+   "six",
+   "build",
+   "inbox",
+   "projects",
+   "money",
+   "content",
+   "calls",
+   "fixed",
+   "drafts",
+   "overdue",
+   "owes",
+   "deck",
+   "email",
+   "follow-up",
+   "comment",
+   "apps",
+   "chat"
+  ],
+  "combine_ms": 1200,
+  "hold_ms": 500,
+  "y_by_time": [
+   {
+    "from_s": 0,
+    "y": 0.72
+   },
+   {
+    "from_s": 48.0,
+    "y": 0.81
+   }
+  ]
+ },
+ "audio": [
+  {
+   "src": "output/voice/saas30-v2/saas30-v2.wav",
+   "at_s": 0.3,
+   "trim_start_s": 0,
+   "duration_s": 2.614,
+   "role": "voice",
+   "volume": 1.0,
+   "fade_in_s": 0.015,
+   "fade_out_s": 0.05
+  },
+  {
+   "src": "output/voice/saas30-v2/saas30-v2.wav",
+   "at_s": 3.7,
+   "trim_start_s": 2.584,
+   "duration_s": 3.594,
+   "role": "voice",
+   "volume": 1.0,
+   "fade_in_s": 0.015,
+   "fade_out_s": 0.05
+  },
+  {
+   "src": "output/voice/saas30-v2/saas30-v2.wav",
+   "at_s": 7.274,
+   "trim_start_s": 6.178,
+   "duration_s": 5.443,
+   "role": "voice",
+   "volume": 1.0,
+   "fade_in_s": 0.015,
+   "fade_out_s": 0.05
+  },
+  {
+   "src": "output/voice/saas30-v2/saas30-v2.wav",
+   "at_s": 12.697,
+   "trim_start_s": 11.621,
+   "duration_s": 2.274,
+   "role": "voice",
+   "volume": 1.0,
+   "fade_in_s": 0.015,
+   "fade_out_s": 0.05
+  },
+  {
+   "src": "output/voice/saas30-v2/saas30-v2.wav",
+   "at_s": 15.15,
+   "trim_start_s": 13.895,
+   "duration_s": 4.181,
+   "role": "voice",
+   "volume": 1.0,
+   "fade_in_s": 0.015,
+   "fade_out_s": 0.05
+  },
+  {
+   "src": "output/voice/saas30-v2/saas30-v2.wav",
+   "at_s": 20.15,
+   "trim_start_s": 18.076,
+   "duration_s": 1.321,
+   "role": "voice",
+   "volume": 1.0,
+   "fade_in_s": 0.015,
+   "fade_out_s": 0.05
+  },
+  {
+   "src": "output/voice/saas30-v2/saas30-v2.wav",
+   "at_s": 22.15,
+   "trim_start_s": 19.397,
+   "duration_s": 4.321,
+   "role": "voice",
+   "volume": 1.0,
+   "fade_in_s": 0.015,
+   "fade_out_s": 0.05
+  },
+  {
+   "src": "output/voice/saas30-v2/saas30-v2.wav",
+   "at_s": 26.451,
+   "trim_start_s": 23.718,
+   "duration_s": 1.987,
+   "role": "voice",
+   "volume": 1.0,
+   "fade_in_s": 0.015,
+   "fade_out_s": 0.05
+  },
+  {
+   "src": "output/voice/saas30-v2/saas30-v2.wav",
+   "at_s": 28.418,
+   "trim_start_s": 25.705,
+   "duration_s": 4.079,
+   "role": "voice",
+   "volume": 1.0,
+   "fade_in_s": 0.015,
+   "fade_out_s": 0.05
+  },
+  {
+   "src": "output/voice/saas30-v2/saas30-v2.wav",
+   "at_s": 32.477,
+   "trim_start_s": 29.784,
+   "duration_s": 2.401,
+   "role": "voice",
+   "volume": 1.0,
+   "fade_in_s": 0.015,
+   "fade_out_s": 0.05
+  },
+  {
+   "src": "output/voice/saas30-v2/saas30-v2.wav",
+   "at_s": 35.15,
+   "trim_start_s": 32.185,
+   "duration_s": 4.494,
+   "role": "voice",
+   "volume": 1.0,
+   "fade_in_s": 0.015,
+   "fade_out_s": 0.05
+  },
+  {
+   "src": "output/voice/saas30-v2/saas30-v2.wav",
+   "at_s": 39.624,
+   "trim_start_s": 36.679,
+   "duration_s": 1.435,
+   "role": "voice",
+   "volume": 1.0,
+   "fade_in_s": 0.015,
+   "fade_out_s": 0.05
+  },
+  {
+   "src": "output/voice/saas30-v2/saas30-v2.wav",
+   "at_s": 41.15,
+   "trim_start_s": 38.114,
+   "duration_s": 4.619,
+   "role": "voice",
+   "volume": 1.0,
+   "fade_in_s": 0.015,
+   "fade_out_s": 0.05
+  },
+  {
+   "src": "output/voice/saas30-v2/saas30-v2.wav",
+   "at_s": 45.85,
+   "trim_start_s": 42.733,
+   "duration_s": 1.49,
+   "role": "voice",
+   "volume": 1.0,
+   "fade_in_s": 0.015,
+   "fade_out_s": 0.05
+  },
+  {
+   "src": "output/voice/saas30-v2/saas30-v2.wav",
+   "at_s": 48.85,
+   "trim_start_s": 44.223,
+   "duration_s": 2.344,
+   "role": "voice",
+   "volume": 1.0,
+   "fade_in_s": 0.015,
+   "fade_out_s": 0.05
+  },
+  {
+   "src": "output/voice/saas30-v2/saas30-v2.wav",
+   "at_s": 51.35,
+   "trim_start_s": 46.567,
+   "duration_s": 1.432,
+   "role": "voice",
+   "volume": 1.0,
+   "fade_in_s": 0.015,
+   "fade_out_s": 0.05
+  },
+  {
+   "src": "assets/library/music/groove-143.mp3",
+   "at_s": 0,
+   "duration_s": 54.0,
+   "role": "music",
+   "volume": 0.09,
+   "fade_in_s": 0.4,
+   "fade_out_s": 1.8,
+   "duck": [
+    {
+     "from_s": 0.3,
+     "to_s": 2.81,
+     "gain": 0.6
+    },
+    {
+     "from_s": 3.7,
+     "to_s": 7.19,
+     "gain": 0.6
+    },
+    {
+     "from_s": 7.274,
+     "to_s": 12.62,
+     "gain": 0.6
+    },
+    {
+     "from_s": 12.697,
+     "to_s": 14.87,
+     "gain": 0.6
+    },
+    {
+     "from_s": 15.15,
+     "to_s": 19.23,
+     "gain": 0.6
+    },
+    {
+     "from_s": 20.15,
+     "to_s": 21.37,
+     "gain": 0.6
+    },
+    {
+     "from_s": 22.15,
+     "to_s": 26.37,
+     "gain": 0.6
+    },
+    {
+     "from_s": 26.451,
+     "to_s": 28.34,
+     "gain": 0.6
+    },
+    {
+     "from_s": 28.418,
+     "to_s": 32.4,
+     "gain": 0.6
+    },
+    {
+     "from_s": 32.477,
+     "to_s": 34.78,
+     "gain": 0.6
+    },
+    {
+     "from_s": 35.15,
+     "to_s": 39.54,
+     "gain": 0.6
+    },
+    {
+     "from_s": 39.624,
+     "to_s": 40.96,
+     "gain": 0.6
+    },
+    {
+     "from_s": 41.15,
+     "to_s": 45.67,
+     "gain": 0.6
+    },
+    {
+     "from_s": 45.85,
+     "to_s": 47.24,
+     "gain": 0.6
+    },
+    {
+     "from_s": 48.85,
+     "to_s": 51.09,
+     "gain": 0.6
+    },
+    {
+     "from_s": 51.35,
+     "to_s": 52.68,
+     "gain": 0.6
+    }
+   ]
+  },
+  {
+   "src": "assets/library/sfx/boom.wav",
+   "at_s": 0.72,
+   "duration_s": 1.2,
+   "role": "sfx",
+   "volume": 0.55
+  },
+  {
+   "src": "assets/library/sfx/softpop.wav",
+   "at_s": 0.8,
+   "duration_s": 0.8,
+   "role": "sfx",
+   "volume": 0.3
+  },
+  {
+   "src": "assets/library/sfx/softpop.wav",
+   "at_s": 0.9,
+   "duration_s": 0.8,
+   "role": "sfx",
+   "volume": 0.3
+  },
+  {
+   "src": "assets/library/sfx/softpop.wav",
+   "at_s": 1.02,
+   "duration_s": 0.8,
+   "role": "sfx",
+   "volume": 0.3
+  },
+  {
+   "src": "assets/library/sfx/softpop.wav",
+   "at_s": 1.16,
+   "duration_s": 0.8,
+   "role": "sfx",
+   "volume": 0.3
+  },
+  {
+   "src": "assets/library/sfx/swish.wav",
+   "at_s": 3.55,
+   "duration_s": 0.5,
+   "role": "sfx",
+   "volume": 0.3
+  },
+  {
+   "src": "assets/library/sfx/softpop.wav",
+   "at_s": 3.65,
+   "duration_s": 0.8,
+   "role": "sfx",
+   "volume": 0.28
+  },
+  {
+   "src": "assets/library/sfx/softpop.wav",
+   "at_s": 3.72,
+   "duration_s": 0.8,
+   "role": "sfx",
+   "volume": 0.28
+  },
+  {
+   "src": "assets/library/sfx/softpop.wav",
+   "at_s": 3.8,
+   "duration_s": 0.8,
+   "role": "sfx",
+   "volume": 0.28
+  },
+  {
+   "src": "assets/library/sfx/swish.wav",
+   "at_s": 5.78,
+   "duration_s": 0.5,
+   "role": "sfx",
+   "volume": 0.22
+  },
+  {
+   "src": "assets/library/sfx/softpop.wav",
+   "at_s": 6.25,
+   "duration_s": 0.8,
+   "role": "sfx",
+   "volume": 0.35
+  },
+  {
+   "src": "assets/library/sfx/swish.wav",
+   "at_s": 6.5,
+   "duration_s": 0.5,
+   "role": "sfx",
+   "volume": 0.25
+  },
+  {
+   "src": "assets/library/sfx/softpop.wav",
+   "at_s": 7.5,
+   "duration_s": 0.8,
+   "role": "sfx",
+   "volume": 0.42
+  },
+  {
+   "src": "assets/library/sfx/softpop.wav",
+   "at_s": 8.4,
+   "duration_s": 0.8,
+   "role": "sfx",
+   "volume": 0.42
+  },
+  {
+   "src": "assets/library/sfx/softpop.wav",
+   "at_s": 9.3,
+   "duration_s": 0.8,
+   "role": "sfx",
+   "volume": 0.42
+  },
+  {
+   "src": "assets/library/sfx/softpop.wav",
+   "at_s": 10.2,
+   "duration_s": 0.8,
+   "role": "sfx",
+   "volume": 0.42
+  },
+  {
+   "src": "assets/library/sfx/softpop.wav",
+   "at_s": 11.1,
+   "duration_s": 0.8,
+   "role": "sfx",
+   "volume": 0.42
+  },
+  {
+   "src": "assets/library/sfx/softpop.wav",
+   "at_s": 15.5,
+   "duration_s": 0.8,
+   "role": "sfx",
+   "volume": 0.42
+  },
+  {
+   "src": "assets/library/sfx/softpop.wav",
+   "at_s": 16.4,
+   "duration_s": 0.8,
+   "role": "sfx",
+   "volume": 0.42
+  },
+  {
+   "src": "assets/library/sfx/softpop.wav",
+   "at_s": 17.3,
+   "duration_s": 0.8,
+   "role": "sfx",
+   "volume": 0.42
+  },
+  {
+   "src": "assets/library/sfx/softpop.wav",
+   "at_s": 18.2,
+   "duration_s": 0.8,
+   "role": "sfx",
+   "volume": 0.42
+  },
+  {
+   "src": "assets/library/sfx/softpop.wav",
+   "at_s": 19.1,
+   "duration_s": 0.8,
+   "role": "sfx",
+   "volume": 0.42
+  },
+  {
+   "src": "assets/library/sfx/softpop.wav",
+   "at_s": 22.5,
+   "duration_s": 0.8,
+   "role": "sfx",
+   "volume": 0.42
+  },
+  {
+   "src": "assets/library/sfx/softpop.wav",
+   "at_s": 23.1,
+   "duration_s": 0.8,
+   "role": "sfx",
+   "volume": 0.42
+  },
+  {
+   "src": "assets/library/sfx/softpop.wav",
+   "at_s": 23.7,
+   "duration_s": 0.8,
+   "role": "sfx",
+   "volume": 0.42
+  },
+  {
+   "src": "assets/library/sfx/softpop.wav",
+   "at_s": 24.3,
+   "duration_s": 0.8,
+   "role": "sfx",
+   "volume": 0.42
+  },
+  {
+   "src": "assets/library/sfx/softpop.wav",
+   "at_s": 24.9,
+   "duration_s": 0.8,
+   "role": "sfx",
+   "volume": 0.42
+  },
+  {
+   "src": "assets/library/sfx/softpop.wav",
+   "at_s": 27.5,
+   "duration_s": 0.8,
+   "role": "sfx",
+   "volume": 0.42
+  },
+  {
+   "src": "assets/library/sfx/softpop.wav",
+   "at_s": 28.3,
+   "duration_s": 0.8,
+   "role": "sfx",
+   "volume": 0.42
+  },
+  {
+   "src": "assets/library/sfx/softpop.wav",
+   "at_s": 29.1,
+   "duration_s": 0.8,
+   "role": "sfx",
+   "volume": 0.42
+  },
+  {
+   "src": "assets/library/sfx/softpop.wav",
+   "at_s": 29.9,
+   "duration_s": 0.8,
+   "role": "sfx",
+   "volume": 0.42
+  },
+  {
+   "src": "assets/library/sfx/softpop.wav",
+   "at_s": 30.7,
+   "duration_s": 0.8,
+   "role": "sfx",
+   "volume": 0.42
+  },
+  {
+   "src": "assets/library/sfx/softpop.wav",
+   "at_s": 35.5,
+   "duration_s": 0.8,
+   "role": "sfx",
+   "volume": 0.42
+  },
+  {
+   "src": "assets/library/sfx/softpop.wav",
+   "at_s": 36.2,
+   "duration_s": 0.8,
+   "role": "sfx",
+   "volume": 0.42
+  },
+  {
+   "src": "assets/library/sfx/softpop.wav",
+   "at_s": 36.9,
+   "duration_s": 0.8,
+   "role": "sfx",
+   "volume": 0.42
+  },
+  {
+   "src": "assets/library/sfx/softpop.wav",
+   "at_s": 37.6,
+   "duration_s": 0.8,
+   "role": "sfx",
+   "volume": 0.42
+  },
+  {
+   "src": "assets/library/sfx/softpop.wav",
+   "at_s": 38.2,
+   "duration_s": 0.8,
+   "role": "sfx",
+   "volume": 0.42
+  },
+  {
+   "src": "assets/library/sfx/softpop.wav",
+   "at_s": 41.5,
+   "duration_s": 0.8,
+   "role": "sfx",
+   "volume": 0.42
+  },
+  {
+   "src": "assets/library/sfx/softpop.wav",
+   "at_s": 42.4,
+   "duration_s": 0.8,
+   "role": "sfx",
+   "volume": 0.42
+  },
+  {
+   "src": "assets/library/sfx/softpop.wav",
+   "at_s": 43.3,
+   "duration_s": 0.8,
+   "role": "sfx",
+   "volume": 0.42
+  },
+  {
+   "src": "assets/library/sfx/softpop.wav",
+   "at_s": 44.2,
+   "duration_s": 0.8,
+   "role": "sfx",
+   "volume": 0.42
+  },
+  {
+   "src": "assets/library/sfx/softpop.wav",
+   "at_s": 45.1,
+   "duration_s": 0.8,
+   "role": "sfx",
+   "volume": 0.42
+  },
+  {
+   "src": "assets/library/sfx/whoosh.wav",
+   "at_s": 14.8,
+   "duration_s": 0.6,
+   "role": "sfx",
+   "volume": 0.2
+  },
+  {
+   "src": "assets/library/sfx/whoosh.wav",
+   "at_s": 21.9,
+   "duration_s": 0.6,
+   "role": "sfx",
+   "volume": 0.2
+  },
+  {
+   "src": "assets/library/sfx/whoosh.wav",
+   "at_s": 26.9,
+   "duration_s": 0.6,
+   "role": "sfx",
+   "volume": 0.2
+  },
+  {
+   "src": "assets/library/sfx/whoosh.wav",
+   "at_s": 34.9,
+   "duration_s": 0.6,
+   "role": "sfx",
+   "volume": 0.2
+  },
+  {
+   "src": "assets/library/sfx/whoosh.wav",
+   "at_s": 40.9,
+   "duration_s": 0.6,
+   "role": "sfx",
+   "volume": 0.2
+  },
+  {
+   "src": "assets/library/sfx/whoosh.wav",
+   "at_s": 47.95,
+   "duration_s": 0.6,
+   "role": "sfx",
+   "volume": 0.22
+  },
+  {
+   "src": "assets/library/sfx/swish.wav",
+   "at_s": 11.6,
+   "duration_s": 0.5,
+   "role": "sfx",
+   "volume": 0.18
+  },
+  {
+   "src": "assets/library/sfx/swish.wav",
+   "at_s": 20.0,
+   "duration_s": 0.5,
+   "role": "sfx",
+   "volume": 0.18
+  },
+  {
+   "src": "assets/library/sfx/swish.wav",
+   "at_s": 25.6,
+   "duration_s": 0.5,
+   "role": "sfx",
+   "volume": 0.18
+  },
+  {
+   "src": "assets/library/sfx/swish.wav",
+   "at_s": 31.2,
+   "duration_s": 0.5,
+   "role": "sfx",
+   "volume": 0.18
+  },
+  {
+   "src": "assets/library/sfx/swish.wav",
+   "at_s": 45.9,
+   "duration_s": 0.5,
+   "role": "sfx",
+   "volume": 0.18
+  },
+  {
+   "src": "assets/library/sfx/swish.wav",
+   "at_s": 38.6,
+   "duration_s": 0.5,
+   "role": "sfx",
+   "volume": 0.18
+  },
+  {
+   "src": "assets/library/sfx/swish.wav",
+   "at_s": 38.9,
+   "duration_s": 0.5,
+   "role": "sfx",
+   "volume": 0.18
+  },
+  {
+   "src": "assets/library/sfx/swish.wav",
+   "at_s": 51.2,
+   "duration_s": 0.5,
+   "role": "sfx",
+   "volume": 0.18
+  },
+  {
+   "src": "assets/library/sfx/ding.wav",
+   "at_s": 13.35,
+   "duration_s": 0.8,
+   "role": "sfx",
+   "volume": 0.35
+  },
+  {
+   "src": "assets/library/sfx/softpop.wav",
+   "at_s": 20.4,
+   "duration_s": 0.8,
+   "role": "sfx",
+   "volume": 0.4
+  },
+  {
+   "src": "assets/library/sfx/tick.wav",
+   "at_s": 20.6,
+   "duration_s": 0.1,
+   "role": "sfx",
+   "volume": 0.14
+  },
+  {
+   "src": "assets/library/sfx/tick.wav",
+   "at_s": 20.66,
+   "duration_s": 0.1,
+   "role": "sfx",
+   "volume": 0.14
+  },
+  {
+   "src": "assets/library/sfx/tick.wav",
+   "at_s": 20.719,
+   "duration_s": 0.1,
+   "role": "sfx",
+   "volume": 0.14
+  },
+  {
+   "src": "assets/library/sfx/tick.wav",
+   "at_s": 20.779,
+   "duration_s": 0.1,
+   "role": "sfx",
+   "volume": 0.14
+  },
+  {
+   "src": "assets/library/sfx/tick.wav",
+   "at_s": 20.838,
+   "duration_s": 0.1,
+   "role": "sfx",
+   "volume": 0.14
+  },
+  {
+   "src": "assets/library/sfx/tick.wav",
+   "at_s": 20.898,
+   "duration_s": 0.1,
+   "role": "sfx",
+   "volume": 0.14
+  },
+  {
+   "src": "assets/library/sfx/tick.wav",
+   "at_s": 20.957,
+   "duration_s": 0.1,
+   "role": "sfx",
+   "volume": 0.14
+  },
+  {
+   "src": "assets/library/sfx/tick.wav",
+   "at_s": 21.017,
+   "duration_s": 0.1,
+   "role": "sfx",
+   "volume": 0.14
+  },
+  {
+   "src": "assets/library/sfx/tick.wav",
+   "at_s": 21.076,
+   "duration_s": 0.1,
+   "role": "sfx",
+   "volume": 0.14
+  },
+  {
+   "src": "assets/library/sfx/tick.wav",
+   "at_s": 21.136,
+   "duration_s": 0.1,
+   "role": "sfx",
+   "volume": 0.14
+  },
+  {
+   "src": "assets/library/sfx/tick.wav",
+   "at_s": 21.195,
+   "duration_s": 0.1,
+   "role": "sfx",
+   "volume": 0.14
+  },
+  {
+   "src": "assets/library/sfx/tick.wav",
+   "at_s": 21.255,
+   "duration_s": 0.1,
+   "role": "sfx",
+   "volume": 0.14
+  },
+  {
+   "src": "assets/library/sfx/tick.wav",
+   "at_s": 21.314,
+   "duration_s": 0.1,
+   "role": "sfx",
+   "volume": 0.14
+  },
+  {
+   "src": "assets/library/sfx/tick.wav",
+   "at_s": 21.374,
+   "duration_s": 0.1,
+   "role": "sfx",
+   "volume": 0.14
+  },
+  {
+   "src": "assets/library/sfx/tick.wav",
+   "at_s": 21.433,
+   "duration_s": 0.1,
+   "role": "sfx",
+   "volume": 0.14
+  },
+  {
+   "src": "assets/library/sfx/tick.wav",
+   "at_s": 21.493,
+   "duration_s": 0.1,
+   "role": "sfx",
+   "volume": 0.14
+  },
+  {
+   "src": "assets/library/sfx/tick.wav",
+   "at_s": 21.552,
+   "duration_s": 0.1,
+   "role": "sfx",
+   "volume": 0.14
+  },
+  {
+   "src": "assets/library/sfx/tick.wav",
+   "at_s": 21.612,
+   "duration_s": 0.1,
+   "role": "sfx",
+   "volume": 0.14
+  },
+  {
+   "src": "assets/library/sfx/tick.wav",
+   "at_s": 21.671,
+   "duration_s": 0.1,
+   "role": "sfx",
+   "volume": 0.14
+  },
+  {
+   "src": "assets/library/sfx/tick.wav",
+   "at_s": 21.731,
+   "duration_s": 0.1,
+   "role": "sfx",
+   "volume": 0.14
+  },
+  {
+   "src": "assets/library/sfx/tick.wav",
+   "at_s": 21.79,
+   "duration_s": 0.1,
+   "role": "sfx",
+   "volume": 0.14
+  },
+  {
+   "src": "assets/library/sfx/tick.wav",
+   "at_s": 31.55,
+   "duration_s": 0.1,
+   "role": "sfx",
+   "volume": 0.2
+  },
+  {
+   "src": "assets/library/sfx/tick.wav",
+   "at_s": 32.05,
+   "duration_s": 0.1,
+   "role": "sfx",
+   "volume": 0.2
+  },
+  {
+   "src": "assets/library/sfx/tick.wav",
+   "at_s": 32.55,
+   "duration_s": 0.1,
+   "role": "sfx",
+   "volume": 0.2
+  },
+  {
+   "src": "assets/library/sfx/chime.wav",
+   "at_s": 33.85,
+   "duration_s": 0.8,
+   "role": "sfx",
+   "volume": 0.3
+  },
+  {
+   "src": "assets/library/sfx/softpop.wav",
+   "at_s": 26.2,
+   "duration_s": 0.8,
+   "role": "sfx",
+   "volume": 0.35
+  },
+  {
+   "src": "assets/library/sfx/ding.wav",
+   "at_s": 47.55,
+   "duration_s": 0.8,
+   "role": "sfx",
+   "volume": 0.3
+  },
+  {
+   "src": "assets/library/sfx/hit.wav",
+   "at_s": 48.9,
+   "duration_s": 0.5,
+   "role": "sfx",
+   "volume": 0.22
+  },
+  {
+   "src": "assets/library/sfx/whoosh.wav",
+   "at_s": 49.3,
+   "duration_s": 0.6,
+   "role": "sfx",
+   "volume": 0.22
+  },
+  {
+   "src": "assets/library/sfx/tick.wav",
+   "at_s": 51.9,
+   "duration_s": 0.1,
+   "role": "sfx",
+   "volume": 0.28
+  },
+  {
+   "src": "assets/library/sfx/tick.wav",
+   "at_s": 52.15,
+   "duration_s": 0.1,
+   "role": "sfx",
+   "volume": 0.28
+  },
+  {
+   "src": "assets/library/sfx/tick.wav",
+   "at_s": 52.4,
+   "duration_s": 0.1,
+   "role": "sfx",
+   "volume": 0.28
+  },
+  {
+   "src": "assets/library/sfx/tick.wav",
+   "at_s": 52.65,
+   "duration_s": 0.1,
+   "role": "sfx",
+   "volume": 0.28
+  },
+  {
+   "src": "assets/library/sfx/ding.wav",
+   "at_s": 52.9,
+   "duration_s": 0.8,
+   "role": "sfx",
+   "volume": 0.3
+  }
+ ],
+ "audio_target_lufs": -14,
+ "vignette": 0.0,
+ "grain": false
+}

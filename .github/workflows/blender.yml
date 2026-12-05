@@ -1,0 +1,41 @@
+# Blender Cycles test: stepwell cutaway frames (CPU, free runner). Measures seconds per frame. Artifact = PNGs. Nothing saved to Drive.
+name: blender
+on:
+  workflow_dispatch:
+    inputs:
+      frames:
+        description: 'comma list of frame numbers'
+        default: '0,75'
+      w:
+        default: '540'
+      h:
+        default: '960'
+      samples:
+        default: '32'
+permissions:
+  contents: write
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: bpy
+        run: pip install -q bpy==4.2.0 2>&1 | tail -2
+      - name: CC0 assets (Poly Haven, 1k)
+        run: python -m scripts.cc0_fetch assets3d 2>&1 | tail -8
+      - name: Render
+        run: |
+          mkdir -p out
+          python -m scripts.blender_stepwell --out out --frames "${{ inputs.frames }}" --w ${{ inputs.w }} --h ${{ inputs.h }} --samples ${{ inputs.samples }} --assets assets3d 2>&1 | tail -15
+      - name: Publish frames to branch review-stepwell (test frames, not saved to Drive)
+        run: |
+          git config user.name itcod-bot; git config user.email bot@itcod.local
+          git checkout -q --orphan review-stepwell
+          git rm -rq --cached . >/dev/null 2>&1 || true
+          git add -f out/*.png config/cc0-assets.json
+          git commit -qm "stepwell test frames"
+          git push -qf origin review-stepwell
