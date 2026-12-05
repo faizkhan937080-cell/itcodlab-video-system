@@ -40,6 +40,8 @@ jobs:
         with:
           python-version: '3.11'
       - run: pip install -q pillow
+      - name: voice files (committed to main after the voice job)
+        run: git fetch -q origin main && git checkout origin/main -- trigger/clay && ls trigger/clay
       - uses: actions/download-artifact@v4
         with:
           pattern: frames-*
