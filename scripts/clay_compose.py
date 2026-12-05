@@ -56,12 +56,13 @@ def main():
             t = t0 + f / FPS; v = (f // HOLD) % 2
             ci = max([k for k, b in enumerate(bounds) if b <= t] or [0])
             show_text = t <= sg["end_s"] + 0.25
-            key = (v, ci, show_text)
+            show_pill = bool(s.get("end")) and t >= sg["start_s"] + 0.2
+            key = (v, ci, show_text, show_pill)
             if key not in cache:
                 im = base[(s["id"], v)].copy()
                 if s.get("end"):
                     im.paste(logo, ((W - lw) // 2, 70), logo)
-                    if t >= sg["start_s"] + 0.2: pill(im, 1060)
+                    if show_pill: pill(im, 1060)
                 if show_text: sub(im, cs[ci], 840)
                 cache[key] = im
             cache[key].save(tmp / f"f{n:05d}.jpg", quality=92); n += 1
