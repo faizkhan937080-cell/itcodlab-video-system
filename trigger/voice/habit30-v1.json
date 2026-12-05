@@ -1,0 +1,107 @@
+{
+ "provider": "sarvam",
+ "lang": "hi-IN",
+ "voice": "priya",
+ "speed": 1.1,
+ "target_lufs": -14,
+ "lead_in_s": 0.0,
+ "lexicon": {
+  "CHECK": "check"
+ },
+ "fallback": [
+  "gemini"
+ ],
+ "temperature": 1.0,
+ "segments": [
+  {
+   "id": "s1",
+   "text": "Hamesha thaka hua feel hota hai?",
+   "style": "Speak brisk and energetic like a short-form health explainer narrator, natural Hinglish (Hindi and English mixed), every word crisp and clearly intelligible. Warm, confident, friendly.",
+   "pause_after_s": 0.06
+  },
+  {
+   "id": "s1b",
+   "text": "Thirty habits, par aapko chahiye sirf ek row.",
+   "style": "Speak brisk and energetic like a short-form health explainer narrator, natural Hinglish (Hindi and English mixed), every word crisp and clearly intelligible. Warm, confident, friendly.",
+   "pause_after_s": 0.06
+  },
+  {
+   "id": "s2",
+   "text": "Row one hai morning: paani, dhoop, stretch, protein, no phone.",
+   "style": "Speak brisk and energetic like a short-form health explainer narrator, natural Hinglish (Hindi and English mixed), every word crisp and clearly intelligible. Warm, confident, friendly.",
+   "pause_after_s": 0.06
+  },
+  {
+   "id": "s3",
+   "text": "Neend aur paani kam hai, thakaan ka reason mila.",
+   "style": "Speak brisk and energetic like a short-form health explainer narrator, natural Hinglish (Hindi and English mixed), every word crisp and clearly intelligible. Warm, confident, friendly.",
+   "pause_after_s": 0.06
+  },
+  {
+   "id": "s4",
+   "text": "Row two hai food: kam sugar, fibre, chai limit, time par khana, walk.",
+   "style": "Speak brisk and energetic like a short-form health explainer narrator, natural Hinglish (Hindi and English mixed), every word crisp and clearly intelligible. Warm, confident, friendly.",
+   "pause_after_s": 0.06
+  },
+  {
+   "id": "s5",
+   "text": "Plan ready hai, thakne se pehle.",
+   "style": "Speak brisk and energetic like a short-form health explainer narrator, natural Hinglish (Hindi and English mixed), every word crisp and clearly intelligible. Warm, confident, friendly.",
+   "pause_after_s": 0.06
+  },
+  {
+   "id": "s6",
+   "text": "Row three hai move: steps, stairs, posture, strength, breaks.",
+   "style": "Speak brisk and energetic like a short-form health explainer narrator, natural Hinglish (Hindi and English mixed), every word crisp and clearly intelligible. Warm, confident, friendly.",
+   "pause_after_s": 0.06
+  },
+  {
+   "id": "s7",
+   "text": "Baithna kam, chalna zyada.",
+   "style": "Speak brisk and energetic like a short-form health explainer narrator, natural Hinglish (Hindi and English mixed), every word crisp and clearly intelligible. Warm, confident, friendly.",
+   "pause_after_s": 0.06
+  },
+  {
+   "id": "s8",
+   "text": "Row four hai mind: breathing, journal, detox, dost, hobby.",
+   "style": "Speak brisk and energetic like a short-form health explainer narrator, natural Hinglish (Hindi and English mixed), every word crisp and clearly intelligible. Warm, confident, friendly.",
+   "pause_after_s": 0.06
+  },
+  {
+   "id": "s9",
+   "text": "Teen chhupe trigger, ek hafte mein mile.",
+   "style": "Speak brisk and energetic like a short-form health explainer narrator, natural Hinglish (Hindi and English mixed), every word crisp and clearly intelligible. Warm, confident, friendly.",
+   "pause_after_s": 0.06
+  },
+  {
+   "id": "s10",
+   "text": "Row five hai sleep: bedtime, andhera, no chai, thanda room, wind down.",
+   "style": "Speak brisk and energetic like a short-form health explainer narrator, natural Hinglish (Hindi and English mixed), every word crisp and clearly intelligible. Warm, confident, friendly.",
+   "pause_after_s": 0.06
+  },
+  {
+   "id": "s11",
+   "text": "Ek simple plan, aaj raat se.",
+   "style": "Speak brisk and energetic like a short-form health explainer narrator, natural Hinglish (Hindi and English mixed), every word crisp and clearly intelligible. Warm, confident, friendly.",
+   "pause_after_s": 0.06
+  },
+  {
+   "id": "s12",
+   "text": "Row six hai review: weight, paani, neend, mood, doctor visit.",
+   "style": "Speak brisk and energetic like a short-form health explainer narrator, natural Hinglish (Hindi and English mixed), every word crisp and clearly intelligible. Warm, confident, friendly.",
+   "pause_after_s": 0.06
+  },
+  {
+   "id": "s13",
+   "text": "Chhoti habits, bada fark.",
+   "style": "Speak brisk and energetic like a short-form health explainer narrator, natural Hinglish (Hindi and English mixed), every word crisp and clearly intelligible. Warm, confident, friendly.",
+   "pause_after_s": 0.06
+  },
+  {
+   "id": "s14",
+   "text": "Apni row chuno, for your body. Send karo, comment CHECK.",
+   "style": "Speak brisk and energetic like a short-form health explainer narrator, natural Hinglish (Hindi and English mixed), every word crisp and clearly intelligible. Warm, confident, friendly.",
+   "pause_after_s": 0.06
+  }
+ ]
+}

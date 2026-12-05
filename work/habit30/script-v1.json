@@ -1,0 +1,94 @@
+{
+ "topic": "Integrity Hospital: thirty daily habits that drain your energy, six rows (Hinglish, same 2.5D explainer style as health30)",
+ "hook_formula": "you-word + stake in the first line (thirty habits, only one row), open loop to the comment CTA CHECK",
+ "ref": {
+  "text": "Hidden risk in your body? Thirty tests, but you only need one row.",
+  "sentences": {
+   "words_mean": 8
+  },
+  "cta_words": [
+   "comment",
+   "check"
+  ]
+ },
+ "note": "Numbers on screen (sleep 5 hrs, water 1 L, screen 7.5, stress 24.2, sleep debt 6.4) are illustrative demo values: label as example before publishing.",
+ "text": "Hamesha thaka hua feel hota hai? Thirty habits, par aapko chahiye sirf ek row. Row one hai morning: paani, dhoop, stretch, protein, no phone. Neend aur paani kam hai, thakaan ka reason mila. Row two hai food: kam sugar, fibre, chai limit, time par khana, walk. Plan ready hai, thakne se pehle. Row three hai move: steps, stairs, posture, strength, breaks. Baithna kam, chalna zyada. Row four hai mind: breathing, journal, detox, dost, hobby. Teen chhupe trigger, ek hafte mein mile. Row five hai sleep: bedtime, andhera, no chai, thanda room, wind down. Ek simple plan, aaj raat se. Row six hai review: weight, paani, neend, mood, doctor visit. Chhoti habits, bada fark. Apni row chuno, for your body. Send karo, comment CHECK.",
+ "facts": [],
+ "segments": [
+  {
+   "id": "s1",
+   "text": "Hamesha thaka hua feel hota hai?",
+   "at": 0.9
+  },
+  {
+   "id": "s1b",
+   "text": "Thirty habits, par aapko chahiye sirf ek row.",
+   "at": 3.3
+  },
+  {
+   "id": "s2",
+   "text": "Row one hai morning: paani, dhoop, stretch, protein, no phone.",
+   "at": 6.9
+  },
+  {
+   "id": "s3",
+   "text": "Neend aur paani kam hai, thakaan ka reason mila.",
+   "at": 11.7
+  },
+  {
+   "id": "s4",
+   "text": "Row two hai food: kam sugar, fibre, chai limit, time par khana, walk.",
+   "at": 15.4
+  },
+  {
+   "id": "s5",
+   "text": "Plan ready hai, thakne se pehle.",
+   "at": 20.1
+  },
+  {
+   "id": "s6",
+   "text": "Row three hai move: steps, stairs, posture, strength, breaks.",
+   "at": 21.9
+  },
+  {
+   "id": "s7",
+   "text": "Baithna kam, chalna zyada.",
+   "at": 25.7
+  },
+  {
+   "id": "s8",
+   "text": "Row four hai mind: breathing, journal, detox, dost, hobby.",
+   "at": 27.3
+  },
+  {
+   "id": "s9",
+   "text": "Teen chhupe trigger, ek hafte mein mile.",
+   "at": 31.3
+  },
+  {
+   "id": "s10",
+   "text": "Row five hai sleep: bedtime, andhera, no chai, thanda room, wind down.",
+   "at": 34.9
+  },
+  {
+   "id": "s11",
+   "text": "Ek simple plan, aaj raat se.",
+   "at": 38.9
+  },
+  {
+   "id": "s12",
+   "text": "Row six hai review: weight, paani, neend, mood, doctor visit.",
+   "at": 41.3
+  },
+  {
+   "id": "s13",
+   "text": "Chhoti habits, bada fark.",
+   "at": 46.0
+  },
+  {
+   "id": "s14",
+   "text": "Apni row chuno, for your body. Send karo, comment CHECK.",
+   "at": 48.4
+  }
+ ]
+}

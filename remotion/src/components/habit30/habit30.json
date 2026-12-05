@@ -1,0 +1,331 @@
+{
+ "W": 1080,
+ "H": 1920,
+ "ev": {
+  "burst": 0.7,
+  "snap": 3.6,
+  "hl": 5.8,
+  "hl_jump": 6.25,
+  "collapse": 6.5,
+  "finale": 48.2,
+  "flash": 48.9,
+  "sweep": 49.3,
+  "pill": 51.2,
+  "type": [
+   51.8,
+   52.0,
+   52.2,
+   52.4,
+   52.6
+  ],
+  "post": 52.8,
+  "end": 54.0,
+  "report": 11.6,
+  "scan": [
+   11.9,
+   13.3
+  ],
+  "fixed": 13.3,
+  "teaser": [
+   14.2,
+   14.75
+  ],
+  "heart": 20.0,
+  "clear": 20.5,
+  "typing": [
+   20.35,
+   21.45
+  ],
+  "gut": 25.6,
+  "flag": 26.3,
+  "bio": 31.2,
+  "count": [
+   31.4,
+   31.65,
+   31.9
+  ],
+  "count_dur": 1.5,
+  "total": 33.8,
+  "consult": 38.6,
+  "fan": 38.9,
+  "annual": 45.9,
+  "bullets": [
+   46.3,
+   46.75,
+   47.15
+  ],
+  "doctor": 47.5
+ },
+ "matrix": {
+  "cell": 140,
+  "gap": 24,
+  "cx": 540,
+  "cy": 740
+ },
+ "final": {
+  "cell": 116,
+  "gap": 20,
+  "cx": 540,
+  "cy": 716
+ },
+ "hero": {
+  "tile": 170,
+  "gap": 24,
+  "y": 500
+ },
+ "orbit": {
+  "cx": 540,
+  "cy": 930,
+  "rx": 400,
+  "ry": 660,
+  "tile": 116
+ },
+ "layout": {
+  "header_y": 115,
+  "badge_y": 330,
+  "names_dy": 112,
+  "card_top": 690,
+  "card_h": 500,
+  "progress_y": 1613,
+  "caption_y": 0.71,
+  "footer_y": 1786,
+  "pill_top": 1150,
+  "pill_h": 112
+ },
+ "rows": [
+  {
+   "id": "fatigue",
+   "cmd": "/morning",
+   "in": 6.7,
+   "acts": [
+    7.3,
+    8.2,
+    9.1,
+    10.0,
+    10.9
+   ],
+   "apps": [
+    {
+     "id": "water",
+     "name": "Warm Water",
+     "color": "#0EA5E9"
+    },
+    {
+     "id": "sun",
+     "name": "Morning Sun",
+     "color": "#F59E0B"
+    },
+    {
+     "id": "stretch",
+     "name": "Stretch",
+     "color": "#8B5CF6"
+    },
+    {
+     "id": "protein",
+     "name": "Protein Start",
+     "color": "#F97316"
+    },
+    {
+     "id": "nophone",
+     "name": "No Phone",
+     "color": "#64748B"
+    }
+   ]
+  },
+  {
+   "id": "heart",
+   "cmd": "/food",
+   "in": 15.1,
+   "acts": [
+    15.7,
+    16.6,
+    17.5,
+    18.4,
+    19.3
+   ],
+   "apps": [
+    {
+     "id": "sugar",
+     "name": "Less Sugar",
+     "color": "#EC4899"
+    },
+    {
+     "id": "fibre",
+     "name": "Fibre",
+     "color": "#16A34A"
+    },
+    {
+     "id": "chai",
+     "name": "Chai Limit",
+     "color": "#B45309"
+    },
+    {
+     "id": "mealtime",
+     "name": "Meal Timing",
+     "color": "#0EA5E9"
+    },
+    {
+     "id": "walkmeal",
+     "name": "Walk After Meal",
+     "color": "#14B8A6"
+    }
+   ]
+  },
+  {
+   "id": "gut",
+   "cmd": "/move",
+   "in": 21.7,
+   "acts": [
+    22.2,
+    22.9,
+    23.6,
+    24.3,
+    25.0
+   ],
+   "apps": [
+    {
+     "id": "steps",
+     "name": "Daily Steps",
+     "color": "#2563EB"
+    },
+    {
+     "id": "stairs",
+     "name": "Stairs",
+     "color": "#7C3AED"
+    },
+    {
+     "id": "posture",
+     "name": "Posture",
+     "color": "#DB2777"
+    },
+    {
+     "id": "strength",
+     "name": "Strength",
+     "color": "#DC2626"
+    },
+    {
+     "id": "breaks",
+     "name": "Move Breaks",
+     "color": "#0D9488"
+    }
+   ]
+  },
+  {
+   "id": "hormones",
+   "cmd": "/mind",
+   "in": 27.1,
+   "acts": [
+    27.6,
+    28.4,
+    29.2,
+    30.0,
+    30.8
+   ],
+   "apps": [
+    {
+     "id": "breath",
+     "name": "Breathing",
+     "color": "#6366F1"
+    },
+    {
+     "id": "journal",
+     "name": "Journal",
+     "color": "#F59E0B"
+    },
+    {
+     "id": "detox",
+     "name": "Screen Detox",
+     "color": "#475569"
+    },
+    {
+     "id": "friend",
+     "name": "Talk to Friends",
+     "color": "#EC4899"
+    },
+    {
+     "id": "hobby",
+     "name": "Hobby Time",
+     "color": "#10B981"
+    }
+   ]
+  },
+  {
+   "id": "sleep",
+   "cmd": "/sleep",
+   "in": 34.7,
+   "acts": [
+    35.2,
+    35.9,
+    36.6,
+    37.3,
+    38.0
+   ],
+   "apps": [
+    {
+     "id": "bedtime",
+     "name": "Fixed Bedtime",
+     "color": "#4F46E5"
+    },
+    {
+     "id": "dark",
+     "name": "Dark Room",
+     "color": "#1E3A8A"
+    },
+    {
+     "id": "nochai",
+     "name": "No Late Chai",
+     "color": "#92400E"
+    },
+    {
+     "id": "cool",
+     "name": "Cool Room",
+     "color": "#0891B2"
+    },
+    {
+     "id": "wind",
+     "name": "Wind Down",
+     "color": "#059669"
+    }
+   ]
+  },
+  {
+   "id": "annual",
+   "cmd": "/review",
+   "in": 41.1,
+   "acts": [
+    41.7,
+    42.6,
+    43.5,
+    44.4,
+    45.3
+   ],
+   "apps": [
+    {
+     "id": "weigh",
+     "name": "Weigh-in",
+     "color": "#475569"
+    },
+    {
+     "id": "waterlog",
+     "name": "Water Log",
+     "color": "#0EA5E9"
+    },
+    {
+     "id": "sleeplog",
+     "name": "Sleep Log",
+     "color": "#4F46E5"
+    },
+    {
+     "id": "mood",
+     "name": "Mood Check",
+     "color": "#F59E0B"
+    },
+    {
+     "id": "doctor",
+     "name": "Doctor Visit",
+     "color": "#059669"
+    }
+   ]
+  }
+ ]
+}

@@ -162,7 +162,7 @@ def check_plan(plan, spec=None, caps_scene=0):
     if any(s.get("template") == "saas30" for s in plan.get("scenes", [])):
         from . import tiles_check
         return tiles_check.check_plan(plan)
-    if any(s.get("template") == "health30" for s in plan.get("scenes", [])):
+    if any(s.get("template") in ("health30", "habit30") for s in plan.get("scenes", [])):
         from . import health30_check
         return health30_check.check_plan(plan)
     spec = spec or load_spec()
@@ -205,7 +205,7 @@ def render(res):
 
 def gate(plan, log=print):
     """Render-time gate: plans without a potter scene pass; any BLOCK beat stops the render (raises)."""
-    if not any(s.get("template") in ("potter", "cutaway", "rankbars", "saas30", "health30") for s in plan.get("scenes", [])):
+    if not any(s.get("template") in ("potter", "cutaway", "rankbars", "saas30", "health30", "habit30") for s in plan.get("scenes", [])):
         return True
     ok, text = render(check_plan(plan))
     log(text)
@@ -226,7 +226,7 @@ def beat_times(plan, per=3):
     if any(s.get("template") == "saas30" for s in plan.get("scenes", [])):
         from . import tiles_check
         return tiles_check.beat_times(plan, per)
-    if any(s.get("template") == "health30" for s in plan.get("scenes", [])):
+    if any(s.get("template") in ("health30", "habit30") for s in plan.get("scenes", [])):
         from . import health30_check
         return health30_check.beat_times(plan, per)
     sc = next((s for s in plan.get("scenes", []) if s.get("template") == "potter"), None)

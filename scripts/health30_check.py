@@ -17,8 +17,22 @@ FONT = str(ROOT / "config" / "fonts" / "Inter-Bold.otf")   # real Inter Bold (we
 INTER_K = 1.03
 
 
-def load(path=SPEC):
-    return json.loads(Path(path).read_text(encoding="utf-8"))
+def use(plan):
+    """habit30 (fork of Health30) reads its own json/tsx/icons; same checks."""
+    global SPEC, TSX, ICONS, NAME
+    n = "habit30" if any(sc.get("template") == "habit30" for sc in plan.get("scenes", [])) else "health30"
+    NAME = n
+    SPEC = ROOT / "remotion" / "src" / "components" / n / f"{n}.json"
+    TSX = ROOT / "remotion" / "src" / "components" / n.capitalize() / ".." / f"{n.capitalize()}.tsx"
+    TSX = ROOT / "remotion" / "src" / "components" / f"{n.capitalize()}.tsx"
+    ICONS = ROOT / "remotion" / "src" / "components" / n / "icons.json"
+
+
+NAME = "health30"
+
+
+def load(path=None):
+    return json.loads(Path(path or SPEC).read_text(encoding="utf-8"))
 
 
 def text_w(s, px):
@@ -138,6 +152,7 @@ def static_issues(spec):
 
 
 def check_plan(plan, spec=None):
+    use(plan)
     spec = spec or load()
     ev = spec["ev"]
     tsx = TSX.read_text(encoding="utf-8") if TSX.exists() else ""
@@ -145,8 +160,8 @@ def check_plan(plan, spec=None):
     res = []
     for name, t0, t1 in beats(spec):
         bad = []
-        if "health30.json" not in tsx:
-            bad.append(("BLOCK", "Health30.tsx does not read health30.json (spec != code)"))
+        if f"{NAME}.json" not in tsx:
+            bad.append(("BLOCK", f"{NAME}.tsx does not read {NAME}.json (spec != code)"))
         bad += [("BLOCK", m) for n, m in st if n == name or n in ("layout", "cards") and name not in ("hook", "matrix", "finale")]
         row = next((r for r in spec["rows"] if r["id"] == name), None)
         if row:
@@ -174,6 +189,7 @@ def check_plan(plan, spec=None):
 
 
 def beat_times(plan, per=3):
+    use(plan)
     spec = load()
     out = []
     for _, t0, t1 in beats(spec):

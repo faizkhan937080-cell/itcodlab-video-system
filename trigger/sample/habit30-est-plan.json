@@ -1,0 +1,1582 @@
+{
+ "title": "Integrity Hospital - 30 daily habits, 6 rows (Hinglish 2.5D explainer)",
+ "fps": 60,
+ "orientation": "portrait",
+ "width": 1080,
+ "height": 1920,
+ "scenes": [
+  {
+   "id": "s1",
+   "duration_s": 54.0,
+   "template": "habit30",
+   "props": {
+    "end_s": 54.0
+   },
+   "transition_in": {
+    "type": "cut"
+   }
+  }
+ ],
+ "captions": [
+  {
+   "text": "Hamesha thaka hua feel hota hai?",
+   "start_s": 0.9,
+   "end_s": 3.31,
+   "words": [
+    {
+     "text": "Hamesha",
+     "start_s": 0.9,
+     "end_s": 1.484
+    },
+    {
+     "text": "thaka",
+     "start_s": 1.484,
+     "end_s": 1.922
+    },
+    {
+     "text": "hua",
+     "start_s": 1.922,
+     "end_s": 2.215
+    },
+    {
+     "text": "feel",
+     "start_s": 2.215,
+     "end_s": 2.58
+    },
+    {
+     "text": "hota",
+     "start_s": 2.58,
+     "end_s": 2.945
+    },
+    {
+     "text": "hai?",
+     "start_s": 2.945,
+     "end_s": 3.31
+    }
+   ],
+   "breaks": [
+    3
+   ]
+  },
+  {
+   "text": "Thirty habits, par aapko chahiye sirf ek row.",
+   "start_s": 3.39,
+   "end_s": 6.52,
+   "words": [
+    {
+     "text": "30",
+     "start_s": 3.39,
+     "end_s": 3.866
+    },
+    {
+     "text": "habits,",
+     "start_s": 3.866,
+     "end_s": 4.411
+    },
+    {
+     "text": "par",
+     "start_s": 4.411,
+     "end_s": 4.683
+    },
+    {
+     "text": "aapko",
+     "start_s": 4.683,
+     "end_s": 5.091
+    },
+    {
+     "text": "chahiye",
+     "start_s": 5.091,
+     "end_s": 5.635
+    },
+    {
+     "text": "sirf",
+     "start_s": 5.635,
+     "end_s": 5.976
+    },
+    {
+     "text": "ek",
+     "start_s": 5.976,
+     "end_s": 6.18
+    },
+    {
+     "text": "row.",
+     "start_s": 6.18,
+     "end_s": 6.52
+    }
+   ],
+   "breaks": [
+    1,
+    6
+   ]
+  },
+  {
+   "text": "Row one hai morning: paani, dhoop, stretch, protein, no phone.",
+   "start_s": 6.9,
+   "end_s": 10.75,
+   "words": [
+    {
+     "text": "Row",
+     "start_s": 6.9,
+     "end_s": 7.144
+    },
+    {
+     "text": "one",
+     "start_s": 7.144,
+     "end_s": 7.389
+    },
+    {
+     "text": "hai",
+     "start_s": 7.389,
+     "end_s": 7.633
+    },
+    {
+     "text": "morning:",
+     "start_s": 7.633,
+     "end_s": 8.183
+    },
+    {
+     "text": "paani,",
+     "start_s": 8.183,
+     "end_s": 8.611
+    },
+    {
+     "text": "dhoop,",
+     "start_s": 8.611,
+     "end_s": 9.039
+    },
+    {
+     "text": "stretch,",
+     "start_s": 9.039,
+     "end_s": 9.589
+    },
+    {
+     "text": "protein,",
+     "start_s": 9.589,
+     "end_s": 10.139
+    },
+    {
+     "text": "no",
+     "start_s": 10.139,
+     "end_s": 10.322
+    },
+    {
+     "text": "phone.",
+     "start_s": 10.322,
+     "end_s": 10.75
+    }
+   ],
+   "breaks": [
+    3,
+    5,
+    7
+   ]
+  },
+  {
+   "text": "Neend aur paani kam hai, thakaan ka reason mila.",
+   "start_s": 11.7,
+   "end_s": 15.19,
+   "words": [
+    {
+     "text": "Neend",
+     "start_s": 11.7,
+     "end_s": 12.127
+    },
+    {
+     "text": "aur",
+     "start_s": 12.127,
+     "end_s": 12.412
+    },
+    {
+     "text": "paani",
+     "start_s": 12.412,
+     "end_s": 12.84
+    },
+    {
+     "text": "kam",
+     "start_s": 12.84,
+     "end_s": 13.124
+    },
+    {
+     "text": "hai,",
+     "start_s": 13.124,
+     "end_s": 13.481
+    },
+    {
+     "text": "thakaan",
+     "start_s": 13.481,
+     "end_s": 14.05
+    },
+    {
+     "text": "ka",
+     "start_s": 14.05,
+     "end_s": 14.264
+    },
+    {
+     "text": "reason",
+     "start_s": 14.264,
+     "end_s": 14.763
+    },
+    {
+     "text": "mila.",
+     "start_s": 14.763,
+     "end_s": 15.19
+    }
+   ],
+   "breaks": [
+    3
+   ]
+  },
+  {
+   "text": "Row two hai food: kam sugar, fibre, chai limit, time par khana, walk.",
+   "start_s": 15.4,
+   "end_s": 20.33,
+   "words": [
+    {
+     "text": "Row",
+     "start_s": 15.4,
+     "end_s": 15.682
+    },
+    {
+     "text": "two",
+     "start_s": 15.682,
+     "end_s": 15.963
+    },
+    {
+     "text": "hai",
+     "start_s": 15.963,
+     "end_s": 16.245
+    },
+    {
+     "text": "food:",
+     "start_s": 16.245,
+     "end_s": 16.668
+    },
+    {
+     "text": "kam",
+     "start_s": 16.668,
+     "end_s": 16.949
+    },
+    {
+     "text": "sugar,",
+     "start_s": 16.949,
+     "end_s": 17.442
+    },
+    {
+     "text": "fibre,",
+     "start_s": 17.442,
+     "end_s": 17.935
+    },
+    {
+     "text": "chai",
+     "start_s": 17.935,
+     "end_s": 18.288
+    },
+    {
+     "text": "limit,",
+     "start_s": 18.288,
+     "end_s": 18.781
+    },
+    {
+     "text": "time",
+     "start_s": 18.781,
+     "end_s": 19.133
+    },
+    {
+     "text": "par",
+     "start_s": 19.133,
+     "end_s": 19.414
+    },
+    {
+     "text": "khana,",
+     "start_s": 19.414,
+     "end_s": 19.907
+    },
+    {
+     "text": "walk.",
+     "start_s": 19.907,
+     "end_s": 20.33
+    }
+   ],
+   "breaks": [
+    3,
+    5,
+    8,
+    11
+   ]
+  },
+  {
+   "text": "Plan ready hai, thakne se pehle.",
+   "start_s": 20.41,
+   "end_s": 22.82,
+   "words": [
+    {
+     "text": "Plan",
+     "start_s": 20.41,
+     "end_s": 20.775
+    },
+    {
+     "text": "ready",
+     "start_s": 20.775,
+     "end_s": 21.213
+    },
+    {
+     "text": "hai,",
+     "start_s": 21.213,
+     "end_s": 21.578
+    },
+    {
+     "text": "thakne",
+     "start_s": 21.578,
+     "end_s": 22.09
+    },
+    {
+     "text": "se",
+     "start_s": 22.09,
+     "end_s": 22.309
+    },
+    {
+     "text": "pehle.",
+     "start_s": 22.309,
+     "end_s": 22.82
+    }
+   ],
+   "breaks": [
+    2
+   ]
+  },
+  {
+   "text": "Row three hai move: steps, stairs, posture, strength, breaks.",
+   "start_s": 22.9,
+   "end_s": 26.39,
+   "words": [
+    {
+     "text": "Row",
+     "start_s": 22.9,
+     "end_s": 23.125
+    },
+    {
+     "text": "three",
+     "start_s": 23.125,
+     "end_s": 23.463
+    },
+    {
+     "text": "hai",
+     "start_s": 23.463,
+     "end_s": 23.688
+    },
+    {
+     "text": "move:",
+     "start_s": 23.688,
+     "end_s": 24.026
+    },
+    {
+     "text": "steps,",
+     "start_s": 24.026,
+     "end_s": 24.42
+    },
+    {
+     "text": "stairs,",
+     "start_s": 24.42,
+     "end_s": 24.87
+    },
+    {
+     "text": "posture,",
+     "start_s": 24.87,
+     "end_s": 25.377
+    },
+    {
+     "text": "strength,",
+     "start_s": 25.377,
+     "end_s": 25.94
+    },
+    {
+     "text": "breaks.",
+     "start_s": 25.94,
+     "end_s": 26.39
+    }
+   ],
+   "breaks": [
+    3,
+    5,
+    7
+   ]
+  },
+  {
+   "text": "Baithna kam, chalna zyada.",
+   "start_s": 26.47,
+   "end_s": 28.16,
+   "words": [
+    {
+     "text": "Baithna",
+     "start_s": 26.47,
+     "end_s": 26.971
+    },
+    {
+     "text": "kam,",
+     "start_s": 26.971,
+     "end_s": 27.284
+    },
+    {
+     "text": "chalna",
+     "start_s": 27.284,
+     "end_s": 27.722
+    },
+    {
+     "text": "zyada.",
+     "start_s": 27.722,
+     "end_s": 28.16
+    }
+   ],
+   "breaks": [
+    1
+   ]
+  },
+  {
+   "text": "Row four hai mind: breathing, journal, detox, dost, hobby.",
+   "start_s": 28.24,
+   "end_s": 31.73,
+   "words": [
+    {
+     "text": "Row",
+     "start_s": 28.24,
+     "end_s": 28.477
+    },
+    {
+     "text": "four",
+     "start_s": 28.477,
+     "end_s": 28.772
+    },
+    {
+     "text": "hai",
+     "start_s": 28.772,
+     "end_s": 29.009
+    },
+    {
+     "text": "mind:",
+     "start_s": 29.009,
+     "end_s": 29.364
+    },
+    {
+     "text": "breathing,",
+     "start_s": 29.364,
+     "end_s": 30.015
+    },
+    {
+     "text": "journal,",
+     "start_s": 30.015,
+     "end_s": 30.547
+    },
+    {
+     "text": "detox,",
+     "start_s": 30.547,
+     "end_s": 30.961
+    },
+    {
+     "text": "dost,",
+     "start_s": 30.961,
+     "end_s": 31.316
+    },
+    {
+     "text": "hobby.",
+     "start_s": 31.316,
+     "end_s": 31.73
+    }
+   ],
+   "breaks": [
+    3,
+    5,
+    7
+   ]
+  },
+  {
+   "text": "Teen chhupe trigger, ek hafte mein mile.",
+   "start_s": 31.81,
+   "end_s": 34.58,
+   "words": [
+    {
+     "text": "Teen",
+     "start_s": 31.81,
+     "end_s": 32.148
+    },
+    {
+     "text": "chhupe",
+     "start_s": 32.148,
+     "end_s": 32.621
+    },
+    {
+     "text": "trigger,",
+     "start_s": 32.621,
+     "end_s": 33.229
+    },
+    {
+     "text": "ek",
+     "start_s": 33.229,
+     "end_s": 33.431
+    },
+    {
+     "text": "hafte",
+     "start_s": 33.431,
+     "end_s": 33.837
+    },
+    {
+     "text": "mein",
+     "start_s": 33.837,
+     "end_s": 34.175
+    },
+    {
+     "text": "mile.",
+     "start_s": 34.175,
+     "end_s": 34.58
+    }
+   ],
+   "breaks": [
+    2
+   ]
+  },
+  {
+   "text": "Row five hai sleep: bedtime, andhera, no chai, thanda room, wind down.",
+   "start_s": 34.9,
+   "end_s": 39.47,
+   "words": [
+    {
+     "text": "Row",
+     "start_s": 34.9,
+     "end_s": 35.157
+    },
+    {
+     "text": "five",
+     "start_s": 35.157,
+     "end_s": 35.479
+    },
+    {
+     "text": "hai",
+     "start_s": 35.479,
+     "end_s": 35.737
+    },
+    {
+     "text": "sleep:",
+     "start_s": 35.737,
+     "end_s": 36.187
+    },
+    {
+     "text": "bedtime,",
+     "start_s": 36.187,
+     "end_s": 36.767
+    },
+    {
+     "text": "andhera,",
+     "start_s": 36.767,
+     "end_s": 37.346
+    },
+    {
+     "text": "no",
+     "start_s": 37.346,
+     "end_s": 37.539
+    },
+    {
+     "text": "chai,",
+     "start_s": 37.539,
+     "end_s": 37.925
+    },
+    {
+     "text": "thanda",
+     "start_s": 37.925,
+     "end_s": 38.376
+    },
+    {
+     "text": "room,",
+     "start_s": 38.376,
+     "end_s": 38.762
+    },
+    {
+     "text": "wind",
+     "start_s": 38.762,
+     "end_s": 39.084
+    },
+    {
+     "text": "down.",
+     "start_s": 39.084,
+     "end_s": 39.47
+    }
+   ],
+   "breaks": [
+    3,
+    5,
+    7,
+    9
+   ]
+  },
+  {
+   "text": "Ek simple plan, aaj raat se.",
+   "start_s": 39.55,
+   "end_s": 41.96,
+   "words": [
+    {
+     "text": "Ek",
+     "start_s": 39.55,
+     "end_s": 39.799
+    },
+    {
+     "text": "simple",
+     "start_s": 39.799,
+     "end_s": 40.381
+    },
+    {
+     "text": "plan,",
+     "start_s": 40.381,
+     "end_s": 40.88
+    },
+    {
+     "text": "aaj",
+     "start_s": 40.88,
+     "end_s": 41.212
+    },
+    {
+     "text": "raat",
+     "start_s": 41.212,
+     "end_s": 41.628
+    },
+    {
+     "text": "se.",
+     "start_s": 41.628,
+     "end_s": 41.96
+    }
+   ],
+   "breaks": [
+    2
+   ]
+  },
+  {
+   "text": "Row six hai review: weight, paani, neend, mood, doctor visit.",
+   "start_s": 42.04,
+   "end_s": 45.89,
+   "words": [
+    {
+     "text": "Row",
+     "start_s": 42.04,
+     "end_s": 42.288
+    },
+    {
+     "text": "six",
+     "start_s": 42.288,
+     "end_s": 42.537
+    },
+    {
+     "text": "hai",
+     "start_s": 42.537,
+     "end_s": 42.785
+    },
+    {
+     "text": "review:",
+     "start_s": 42.785,
+     "end_s": 43.282
+    },
+    {
+     "text": "weight,",
+     "start_s": 43.282,
+     "end_s": 43.779
+    },
+    {
+     "text": "paani,",
+     "start_s": 43.779,
+     "end_s": 44.213
+    },
+    {
+     "text": "neend,",
+     "start_s": 44.213,
+     "end_s": 44.648
+    },
+    {
+     "text": "mood,",
+     "start_s": 44.648,
+     "end_s": 45.021
+    },
+    {
+     "text": "doctor",
+     "start_s": 45.021,
+     "end_s": 45.455
+    },
+    {
+     "text": "visit.",
+     "start_s": 45.455,
+     "end_s": 45.89
+    }
+   ],
+   "breaks": [
+    3,
+    5,
+    7
+   ]
+  },
+  {
+   "text": "Chhoti habits, bada fark.",
+   "start_s": 46.0,
+   "end_s": 47.69,
+   "words": [
+    {
+     "text": "Chhoti",
+     "start_s": 46.0,
+     "end_s": 46.455
+    },
+    {
+     "text": "habits,",
+     "start_s": 46.455,
+     "end_s": 46.975
+    },
+    {
+     "text": "bada",
+     "start_s": 46.975,
+     "end_s": 47.3
+    },
+    {
+     "text": "fark.",
+     "start_s": 47.3,
+     "end_s": 47.69
+    }
+   ],
+   "breaks": [
+    1
+   ]
+  },
+  {
+   "text": "Apni row chuno, for your body. Send karo, comment CHECK.",
+   "start_s": 48.4,
+   "end_s": 52.25,
+   "words": [
+    {
+     "text": "Apni",
+     "start_s": 48.4,
+     "end_s": 48.738
+    },
+    {
+     "text": "row",
+     "start_s": 48.738,
+     "end_s": 49.008
+    },
+    {
+     "text": "chuno,",
+     "start_s": 49.008,
+     "end_s": 49.481
+    },
+    {
+     "text": "for",
+     "start_s": 49.481,
+     "end_s": 49.751
+    },
+    {
+     "text": "your",
+     "start_s": 49.751,
+     "end_s": 50.089
+    },
+    {
+     "text": "body.",
+     "start_s": 50.089,
+     "end_s": 50.494
+    },
+    {
+     "text": "Send",
+     "start_s": 50.494,
+     "end_s": 50.832
+    },
+    {
+     "text": "karo,",
+     "start_s": 50.832,
+     "end_s": 51.237
+    },
+    {
+     "text": "comment",
+     "start_s": 51.237,
+     "end_s": 51.777
+    },
+    {
+     "text": "CHECK.",
+     "start_s": 51.777,
+     "end_s": 52.25
+    }
+   ],
+   "breaks": [
+    2,
+    5,
+    7
+   ]
+  }
+ ],
+ "caption_style": {
+  "look": "health",
+  "y": 0.71,
+  "fontSize": 88,
+  "max_width": 0.92,
+  "key_at": [
+   3.39,
+   6.18,
+   29.009,
+   50.089,
+   51.777
+  ],
+  "combine_ms": 1200,
+  "hold_ms": 500
+ },
+ "audio": [
+  {
+   "src": "assets/library/music/groove-143.mp3",
+   "at_s": 0,
+   "duration_s": 54.0,
+   "role": "music",
+   "volume": 0.08,
+   "fade_in_s": 0.4,
+   "fade_out_s": 1.8,
+   "duck": [
+    {
+     "from_s": 0.9,
+     "to_s": 3.31,
+     "gain": 0.6
+    },
+    {
+     "from_s": 3.39,
+     "to_s": 6.52,
+     "gain": 0.6
+    },
+    {
+     "from_s": 6.9,
+     "to_s": 10.75,
+     "gain": 0.6
+    },
+    {
+     "from_s": 11.7,
+     "to_s": 15.19,
+     "gain": 0.6
+    },
+    {
+     "from_s": 15.4,
+     "to_s": 20.33,
+     "gain": 0.6
+    },
+    {
+     "from_s": 20.41,
+     "to_s": 22.82,
+     "gain": 0.6
+    },
+    {
+     "from_s": 22.9,
+     "to_s": 26.39,
+     "gain": 0.6
+    },
+    {
+     "from_s": 26.47,
+     "to_s": 28.16,
+     "gain": 0.6
+    },
+    {
+     "from_s": 28.24,
+     "to_s": 31.73,
+     "gain": 0.6
+    },
+    {
+     "from_s": 31.81,
+     "to_s": 34.58,
+     "gain": 0.6
+    },
+    {
+     "from_s": 34.9,
+     "to_s": 39.47,
+     "gain": 0.6
+    },
+    {
+     "from_s": 39.55,
+     "to_s": 41.96,
+     "gain": 0.6
+    },
+    {
+     "from_s": 42.04,
+     "to_s": 45.89,
+     "gain": 0.6
+    },
+    {
+     "from_s": 46.0,
+     "to_s": 47.69,
+     "gain": 0.6
+    },
+    {
+     "from_s": 48.4,
+     "to_s": 52.25,
+     "gain": 0.6
+    }
+   ]
+  },
+  {
+   "src": "assets/library/sfx/boom.wav",
+   "at_s": 0.72,
+   "duration_s": 1.2,
+   "role": "sfx",
+   "volume": 0.5
+  },
+  {
+   "src": "assets/library/sfx/softpop.wav",
+   "at_s": 0.8,
+   "duration_s": 0.8,
+   "role": "sfx",
+   "volume": 0.28
+  },
+  {
+   "src": "assets/library/sfx/softpop.wav",
+   "at_s": 0.9,
+   "duration_s": 0.8,
+   "role": "sfx",
+   "volume": 0.28
+  },
+  {
+   "src": "assets/library/sfx/softpop.wav",
+   "at_s": 1.02,
+   "duration_s": 0.8,
+   "role": "sfx",
+   "volume": 0.28
+  },
+  {
+   "src": "assets/library/sfx/softpop.wav",
+   "at_s": 1.16,
+   "duration_s": 0.8,
+   "role": "sfx",
+   "volume": 0.28
+  },
+  {
+   "src": "assets/library/sfx/swish.wav",
+   "at_s": 3.55,
+   "duration_s": 0.5,
+   "role": "sfx",
+   "volume": 0.3
+  },
+  {
+   "src": "assets/library/sfx/softpop.wav",
+   "at_s": 3.65,
+   "duration_s": 0.8,
+   "role": "sfx",
+   "volume": 0.26
+  },
+  {
+   "src": "assets/library/sfx/softpop.wav",
+   "at_s": 3.72,
+   "duration_s": 0.8,
+   "role": "sfx",
+   "volume": 0.26
+  },
+  {
+   "src": "assets/library/sfx/softpop.wav",
+   "at_s": 3.8,
+   "duration_s": 0.8,
+   "role": "sfx",
+   "volume": 0.26
+  },
+  {
+   "src": "assets/library/sfx/swish.wav",
+   "at_s": 5.78,
+   "duration_s": 0.5,
+   "role": "sfx",
+   "volume": 0.22
+  },
+  {
+   "src": "assets/library/sfx/softpop.wav",
+   "at_s": 6.25,
+   "duration_s": 0.8,
+   "role": "sfx",
+   "volume": 0.33
+  },
+  {
+   "src": "assets/library/sfx/swish.wav",
+   "at_s": 6.5,
+   "duration_s": 0.5,
+   "role": "sfx",
+   "volume": 0.25
+  },
+  {
+   "src": "assets/library/sfx/softpop.wav",
+   "at_s": 7.3,
+   "duration_s": 0.8,
+   "role": "sfx",
+   "volume": 0.4
+  },
+  {
+   "src": "assets/library/sfx/softpop.wav",
+   "at_s": 8.2,
+   "duration_s": 0.8,
+   "role": "sfx",
+   "volume": 0.4
+  },
+  {
+   "src": "assets/library/sfx/softpop.wav",
+   "at_s": 9.1,
+   "duration_s": 0.8,
+   "role": "sfx",
+   "volume": 0.4
+  },
+  {
+   "src": "assets/library/sfx/softpop.wav",
+   "at_s": 10.0,
+   "duration_s": 0.8,
+   "role": "sfx",
+   "volume": 0.4
+  },
+  {
+   "src": "assets/library/sfx/softpop.wav",
+   "at_s": 10.9,
+   "duration_s": 0.8,
+   "role": "sfx",
+   "volume": 0.4
+  },
+  {
+   "src": "assets/library/sfx/softpop.wav",
+   "at_s": 15.7,
+   "duration_s": 0.8,
+   "role": "sfx",
+   "volume": 0.4
+  },
+  {
+   "src": "assets/library/sfx/softpop.wav",
+   "at_s": 16.6,
+   "duration_s": 0.8,
+   "role": "sfx",
+   "volume": 0.4
+  },
+  {
+   "src": "assets/library/sfx/softpop.wav",
+   "at_s": 17.5,
+   "duration_s": 0.8,
+   "role": "sfx",
+   "volume": 0.4
+  },
+  {
+   "src": "assets/library/sfx/softpop.wav",
+   "at_s": 18.4,
+   "duration_s": 0.8,
+   "role": "sfx",
+   "volume": 0.4
+  },
+  {
+   "src": "assets/library/sfx/softpop.wav",
+   "at_s": 19.3,
+   "duration_s": 0.8,
+   "role": "sfx",
+   "volume": 0.4
+  },
+  {
+   "src": "assets/library/sfx/softpop.wav",
+   "at_s": 22.2,
+   "duration_s": 0.8,
+   "role": "sfx",
+   "volume": 0.4
+  },
+  {
+   "src": "assets/library/sfx/softpop.wav",
+   "at_s": 22.9,
+   "duration_s": 0.8,
+   "role": "sfx",
+   "volume": 0.4
+  },
+  {
+   "src": "assets/library/sfx/softpop.wav",
+   "at_s": 23.6,
+   "duration_s": 0.8,
+   "role": "sfx",
+   "volume": 0.4
+  },
+  {
+   "src": "assets/library/sfx/softpop.wav",
+   "at_s": 24.3,
+   "duration_s": 0.8,
+   "role": "sfx",
+   "volume": 0.4
+  },
+  {
+   "src": "assets/library/sfx/softpop.wav",
+   "at_s": 25.0,
+   "duration_s": 0.8,
+   "role": "sfx",
+   "volume": 0.4
+  },
+  {
+   "src": "assets/library/sfx/softpop.wav",
+   "at_s": 27.6,
+   "duration_s": 0.8,
+   "role": "sfx",
+   "volume": 0.4
+  },
+  {
+   "src": "assets/library/sfx/softpop.wav",
+   "at_s": 28.4,
+   "duration_s": 0.8,
+   "role": "sfx",
+   "volume": 0.4
+  },
+  {
+   "src": "assets/library/sfx/softpop.wav",
+   "at_s": 29.2,
+   "duration_s": 0.8,
+   "role": "sfx",
+   "volume": 0.4
+  },
+  {
+   "src": "assets/library/sfx/softpop.wav",
+   "at_s": 30.0,
+   "duration_s": 0.8,
+   "role": "sfx",
+   "volume": 0.4
+  },
+  {
+   "src": "assets/library/sfx/softpop.wav",
+   "at_s": 30.8,
+   "duration_s": 0.8,
+   "role": "sfx",
+   "volume": 0.4
+  },
+  {
+   "src": "assets/library/sfx/softpop.wav",
+   "at_s": 35.2,
+   "duration_s": 0.8,
+   "role": "sfx",
+   "volume": 0.4
+  },
+  {
+   "src": "assets/library/sfx/softpop.wav",
+   "at_s": 35.9,
+   "duration_s": 0.8,
+   "role": "sfx",
+   "volume": 0.4
+  },
+  {
+   "src": "assets/library/sfx/softpop.wav",
+   "at_s": 36.6,
+   "duration_s": 0.8,
+   "role": "sfx",
+   "volume": 0.4
+  },
+  {
+   "src": "assets/library/sfx/softpop.wav",
+   "at_s": 37.3,
+   "duration_s": 0.8,
+   "role": "sfx",
+   "volume": 0.4
+  },
+  {
+   "src": "assets/library/sfx/softpop.wav",
+   "at_s": 38.0,
+   "duration_s": 0.8,
+   "role": "sfx",
+   "volume": 0.4
+  },
+  {
+   "src": "assets/library/sfx/softpop.wav",
+   "at_s": 41.7,
+   "duration_s": 0.8,
+   "role": "sfx",
+   "volume": 0.4
+  },
+  {
+   "src": "assets/library/sfx/softpop.wav",
+   "at_s": 42.6,
+   "duration_s": 0.8,
+   "role": "sfx",
+   "volume": 0.4
+  },
+  {
+   "src": "assets/library/sfx/softpop.wav",
+   "at_s": 43.5,
+   "duration_s": 0.8,
+   "role": "sfx",
+   "volume": 0.4
+  },
+  {
+   "src": "assets/library/sfx/softpop.wav",
+   "at_s": 44.4,
+   "duration_s": 0.8,
+   "role": "sfx",
+   "volume": 0.4
+  },
+  {
+   "src": "assets/library/sfx/softpop.wav",
+   "at_s": 45.3,
+   "duration_s": 0.8,
+   "role": "sfx",
+   "volume": 0.4
+  },
+  {
+   "src": "assets/library/sfx/whoosh.wav",
+   "at_s": 15.0,
+   "duration_s": 0.6,
+   "role": "sfx",
+   "volume": 0.2
+  },
+  {
+   "src": "assets/library/sfx/whoosh.wav",
+   "at_s": 21.6,
+   "duration_s": 0.6,
+   "role": "sfx",
+   "volume": 0.2
+  },
+  {
+   "src": "assets/library/sfx/whoosh.wav",
+   "at_s": 27.0,
+   "duration_s": 0.6,
+   "role": "sfx",
+   "volume": 0.2
+  },
+  {
+   "src": "assets/library/sfx/whoosh.wav",
+   "at_s": 34.6,
+   "duration_s": 0.6,
+   "role": "sfx",
+   "volume": 0.2
+  },
+  {
+   "src": "assets/library/sfx/whoosh.wav",
+   "at_s": 41.0,
+   "duration_s": 0.6,
+   "role": "sfx",
+   "volume": 0.2
+  },
+  {
+   "src": "assets/library/sfx/whoosh.wav",
+   "at_s": 48.15,
+   "duration_s": 0.6,
+   "role": "sfx",
+   "volume": 0.22
+  },
+  {
+   "src": "assets/library/sfx/swish.wav",
+   "at_s": 11.6,
+   "duration_s": 0.5,
+   "role": "sfx",
+   "volume": 0.18
+  },
+  {
+   "src": "assets/library/sfx/swish.wav",
+   "at_s": 20.0,
+   "duration_s": 0.5,
+   "role": "sfx",
+   "volume": 0.18
+  },
+  {
+   "src": "assets/library/sfx/swish.wav",
+   "at_s": 25.6,
+   "duration_s": 0.5,
+   "role": "sfx",
+   "volume": 0.18
+  },
+  {
+   "src": "assets/library/sfx/swish.wav",
+   "at_s": 31.2,
+   "duration_s": 0.5,
+   "role": "sfx",
+   "volume": 0.18
+  },
+  {
+   "src": "assets/library/sfx/swish.wav",
+   "at_s": 38.6,
+   "duration_s": 0.5,
+   "role": "sfx",
+   "volume": 0.18
+  },
+  {
+   "src": "assets/library/sfx/swish.wav",
+   "at_s": 38.9,
+   "duration_s": 0.5,
+   "role": "sfx",
+   "volume": 0.18
+  },
+  {
+   "src": "assets/library/sfx/swish.wav",
+   "at_s": 45.9,
+   "duration_s": 0.5,
+   "role": "sfx",
+   "volume": 0.18
+  },
+  {
+   "src": "assets/library/sfx/swish.wav",
+   "at_s": 51.2,
+   "duration_s": 0.5,
+   "role": "sfx",
+   "volume": 0.18
+  },
+  {
+   "src": "assets/library/sfx/ding.wav",
+   "at_s": 13.35,
+   "duration_s": 0.8,
+   "role": "sfx",
+   "volume": 0.33
+  },
+  {
+   "src": "assets/library/sfx/softpop.wav",
+   "at_s": 20.5,
+   "duration_s": 0.8,
+   "role": "sfx",
+   "volume": 0.38
+  },
+  {
+   "src": "assets/library/sfx/tick.wav",
+   "at_s": 20.35,
+   "duration_s": 0.1,
+   "role": "sfx",
+   "volume": 0.13
+  },
+  {
+   "src": "assets/library/sfx/tick.wav",
+   "at_s": 20.396,
+   "duration_s": 0.1,
+   "role": "sfx",
+   "volume": 0.13
+  },
+  {
+   "src": "assets/library/sfx/tick.wav",
+   "at_s": 20.442,
+   "duration_s": 0.1,
+   "role": "sfx",
+   "volume": 0.13
+  },
+  {
+   "src": "assets/library/sfx/tick.wav",
+   "at_s": 20.488,
+   "duration_s": 0.1,
+   "role": "sfx",
+   "volume": 0.13
+  },
+  {
+   "src": "assets/library/sfx/tick.wav",
+   "at_s": 20.533,
+   "duration_s": 0.1,
+   "role": "sfx",
+   "volume": 0.13
+  },
+  {
+   "src": "assets/library/sfx/tick.wav",
+   "at_s": 20.579,
+   "duration_s": 0.1,
+   "role": "sfx",
+   "volume": 0.13
+  },
+  {
+   "src": "assets/library/sfx/tick.wav",
+   "at_s": 20.625,
+   "duration_s": 0.1,
+   "role": "sfx",
+   "volume": 0.13
+  },
+  {
+   "src": "assets/library/sfx/tick.wav",
+   "at_s": 20.671,
+   "duration_s": 0.1,
+   "role": "sfx",
+   "volume": 0.13
+  },
+  {
+   "src": "assets/library/sfx/tick.wav",
+   "at_s": 20.717,
+   "duration_s": 0.1,
+   "role": "sfx",
+   "volume": 0.13
+  },
+  {
+   "src": "assets/library/sfx/tick.wav",
+   "at_s": 20.762,
+   "duration_s": 0.1,
+   "role": "sfx",
+   "volume": 0.13
+  },
+  {
+   "src": "assets/library/sfx/tick.wav",
+   "at_s": 20.808,
+   "duration_s": 0.1,
+   "role": "sfx",
+   "volume": 0.13
+  },
+  {
+   "src": "assets/library/sfx/tick.wav",
+   "at_s": 20.854,
+   "duration_s": 0.1,
+   "role": "sfx",
+   "volume": 0.13
+  },
+  {
+   "src": "assets/library/sfx/tick.wav",
+   "at_s": 20.9,
+   "duration_s": 0.1,
+   "role": "sfx",
+   "volume": 0.13
+  },
+  {
+   "src": "assets/library/sfx/tick.wav",
+   "at_s": 20.946,
+   "duration_s": 0.1,
+   "role": "sfx",
+   "volume": 0.13
+  },
+  {
+   "src": "assets/library/sfx/tick.wav",
+   "at_s": 20.992,
+   "duration_s": 0.1,
+   "role": "sfx",
+   "volume": 0.13
+  },
+  {
+   "src": "assets/library/sfx/tick.wav",
+   "at_s": 21.038,
+   "duration_s": 0.1,
+   "role": "sfx",
+   "volume": 0.13
+  },
+  {
+   "src": "assets/library/sfx/tick.wav",
+   "at_s": 21.083,
+   "duration_s": 0.1,
+   "role": "sfx",
+   "volume": 0.13
+  },
+  {
+   "src": "assets/library/sfx/tick.wav",
+   "at_s": 21.129,
+   "duration_s": 0.1,
+   "role": "sfx",
+   "volume": 0.13
+  },
+  {
+   "src": "assets/library/sfx/tick.wav",
+   "at_s": 21.175,
+   "duration_s": 0.1,
+   "role": "sfx",
+   "volume": 0.13
+  },
+  {
+   "src": "assets/library/sfx/tick.wav",
+   "at_s": 21.221,
+   "duration_s": 0.1,
+   "role": "sfx",
+   "volume": 0.13
+  },
+  {
+   "src": "assets/library/sfx/tick.wav",
+   "at_s": 21.267,
+   "duration_s": 0.1,
+   "role": "sfx",
+   "volume": 0.13
+  },
+  {
+   "src": "assets/library/sfx/tick.wav",
+   "at_s": 21.312,
+   "duration_s": 0.1,
+   "role": "sfx",
+   "volume": 0.13
+  },
+  {
+   "src": "assets/library/sfx/tick.wav",
+   "at_s": 21.358,
+   "duration_s": 0.1,
+   "role": "sfx",
+   "volume": 0.13
+  },
+  {
+   "src": "assets/library/sfx/tick.wav",
+   "at_s": 21.404,
+   "duration_s": 0.1,
+   "role": "sfx",
+   "volume": 0.13
+  },
+  {
+   "src": "assets/library/sfx/tick.wav",
+   "at_s": 31.45,
+   "duration_s": 0.1,
+   "role": "sfx",
+   "volume": 0.2
+  },
+  {
+   "src": "assets/library/sfx/tick.wav",
+   "at_s": 31.7,
+   "duration_s": 0.1,
+   "role": "sfx",
+   "volume": 0.2
+  },
+  {
+   "src": "assets/library/sfx/tick.wav",
+   "at_s": 31.95,
+   "duration_s": 0.1,
+   "role": "sfx",
+   "volume": 0.2
+  },
+  {
+   "src": "assets/library/sfx/chime.wav",
+   "at_s": 33.85,
+   "duration_s": 0.8,
+   "role": "sfx",
+   "volume": 0.3
+  },
+  {
+   "src": "assets/library/sfx/softpop.wav",
+   "at_s": 26.3,
+   "duration_s": 0.8,
+   "role": "sfx",
+   "volume": 0.3
+  },
+  {
+   "src": "assets/library/sfx/ding.wav",
+   "at_s": 47.55,
+   "duration_s": 0.8,
+   "role": "sfx",
+   "volume": 0.3
+  },
+  {
+   "src": "assets/library/sfx/hit.wav",
+   "at_s": 48.9,
+   "duration_s": 0.5,
+   "role": "sfx",
+   "volume": 0.22
+  },
+  {
+   "src": "assets/library/sfx/whoosh.wav",
+   "at_s": 49.3,
+   "duration_s": 0.6,
+   "role": "sfx",
+   "volume": 0.22
+  },
+  {
+   "src": "assets/library/sfx/tick.wav",
+   "at_s": 51.8,
+   "duration_s": 0.1,
+   "role": "sfx",
+   "volume": 0.26
+  },
+  {
+   "src": "assets/library/sfx/tick.wav",
+   "at_s": 52.0,
+   "duration_s": 0.1,
+   "role": "sfx",
+   "volume": 0.26
+  },
+  {
+   "src": "assets/library/sfx/tick.wav",
+   "at_s": 52.2,
+   "duration_s": 0.1,
+   "role": "sfx",
+   "volume": 0.26
+  },
+  {
+   "src": "assets/library/sfx/tick.wav",
+   "at_s": 52.4,
+   "duration_s": 0.1,
+   "role": "sfx",
+   "volume": 0.26
+  },
+  {
+   "src": "assets/library/sfx/tick.wav",
+   "at_s": 52.6,
+   "duration_s": 0.1,
+   "role": "sfx",
+   "volume": 0.26
+  },
+  {
+   "src": "assets/library/sfx/ding.wav",
+   "at_s": 52.8,
+   "duration_s": 0.8,
+   "role": "sfx",
+   "volume": 0.3
+  }
+ ],
+ "audio_target_lufs": -14,
+ "vignette": 0.0,
+ "grain": false
+}
