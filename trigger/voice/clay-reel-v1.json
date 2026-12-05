@@ -3,12 +3,12 @@
  "lang": "hi-IN",
  "voice": "amit",
  "model_id": "bulbul:v3",
- "speed": 1.15,
+ "speed": 1.0,
  "temperature": 0.7,
  "target_lufs": -14,
  "lead_in_s": 0.15,
  "test": true,
- "v": 1,
+ "v": 2,
  "segments": [
   {
    "id": "s1",
