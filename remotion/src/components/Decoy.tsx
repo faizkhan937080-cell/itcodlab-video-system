@@ -8,7 +8,7 @@ import {loadFont} from '@remotion/google-fonts/BarlowCondensed';
 import C from './decoy/decoy.json';
 
 const {fontFamily: FONT} = loadFont('normal', {weights: ['500', '600', '700', '800']});
-const EV = C.ev as any;
+const EV0 = C.ev as any;
 const L = C.layout as any;
 const INK = '#1B1411', CREAM = '#F0E2CC', CREAM2 = '#E7D3AE', RED = '#C62E1F', TAN = '#C9A66B', PAPER = '#FFF8EA', GREYT = '#7A6A5C', SKY = '#D5DDDB';
 const clamp01 = (x: number) => Math.min(1, Math.max(0, x));
@@ -84,16 +84,18 @@ const Cup: React.FC<{h: number}> = ({h}) => (
 );
 
 export type DecoyCap = {s: number; e: number; words: {w: string; key?: boolean; t: number}[]};
-const HEAD: {a: number; b: number; big: string; label: string; red?: boolean}[] = [
-  {a: 0.2, b: 3.2, big: 'THE TRAP?', label: 'CINEMA POPCORN'},
-  {a: 3.35, b: 8.5, big: '+₹30', label: 'FOR A LARGE · SMART DEAL?', red: true},
-  {a: 8.7, b: 13.0, big: 'NOT FOR SALE', label: 'THE MEDIUM TUB'},
-  {a: 16.1, b: 25.0, big: '70% → 82%', label: 'ILLUSTRATIVE EXAMPLE', red: true},
-  {a: 25.0, b: 31.5, big: 'EVERYWHERE', label: 'SAME TRICK, DIFFERENT SHELF'},
-  {a: 31.6, b: 36.0, big: 'PAUSE ONE SECOND', label: 'BEFORE THE SMART DEAL'},
+const headList = (EV: any, end: number): {a: number; b: number; big: string; label: string; red?: boolean}[] => [
+  {a: 0.2, b: EV.cut2, big: 'THE TRAP?', label: 'CINEMA POPCORN'},
+  {a: EV.cut2 + 0.15, b: EV.whip, big: '+₹30', label: 'FOR A LARGE · SMART DEAL?', red: true},
+  {a: EV.whip + 0.2, b: EV.card, big: 'NOT FOR SALE', label: 'THE MEDIUM TUB'},
+  {a: EV.wipe + 0.1, b: EV.s5, big: '70% → 82%', label: 'ILLUSTRATIVE EXAMPLE', red: true},
+  {a: EV.s5, b: EV.back, big: 'EVERYWHERE', label: 'SAME TRICK, DIFFERENT SHELF'},
+  {a: EV.back + 0.1, b: end, big: 'PAUSE ONE SECOND', label: 'BEFORE THE SMART DEAL'},
 ];
 
-export const Decoy: React.FC<{t0?: number; caps?: DecoyCap[]; handle?: string}> = ({t0 = 0, caps = [], handle = '@integrityhospital'}) => {
+export const Decoy: React.FC<{t0?: number; caps?: DecoyCap[]; handle?: string; ev?: any; end?: number}> = ({t0 = 0, caps = [], handle = '@integrityhospital', ev, end = C.end}) => {
+  const EV: any = ev ?? EV0;
+  const HEAD = headList(EV, end);
   const frame = useCurrentFrame();
   const {fps} = useVideoConfig();
   const t = frame / fps + t0;

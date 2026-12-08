@@ -1,0 +1,1250 @@
+{
+ "title": "Cinema popcorn decoy trap (Hinglish, Tara voice, editorial illustration style)",
+ "fps": 30,
+ "orientation": "portrait",
+ "width": 1080,
+ "height": 1920,
+ "scenes": [
+  {
+   "id": "s1",
+   "duration_s": 45.9,
+   "template": "decoy",
+   "props": {
+    "caps": [
+     {
+      "s": 0.0,
+      "e": 1.47,
+      "words": [
+       {
+        "w": "Multiplex",
+        "key": false,
+        "t": 0.0
+       },
+       {
+        "w": "ka",
+        "key": false,
+        "t": 0.735
+       },
+       {
+        "w": "MEDIUM",
+        "key": true,
+        "t": 0.956
+       }
+      ]
+     },
+     {
+      "s": 1.47,
+      "e": 2.646,
+      "words": [
+       {
+        "w": "popcorn",
+        "key": false,
+        "t": 1.47
+       },
+       {
+        "w": "ek",
+        "key": false,
+        "t": 2.058
+       },
+       {
+        "w": "TRAP",
+        "key": true,
+        "t": 2.279
+       }
+      ]
+     },
+     {
+      "s": 2.646,
+      "e": 2.94,
+      "words": [
+       {
+        "w": "hai",
+        "key": false,
+        "t": 2.646
+       }
+      ]
+     },
+     {
+      "s": 3.56,
+      "e": 4.939,
+      "words": [
+       {
+        "w": "Counter",
+        "key": false,
+        "t": 3.56
+       },
+       {
+        "w": "par",
+        "key": false,
+        "t": 4.173
+       },
+       {
+        "w": "khade",
+        "key": false,
+        "t": 4.48
+       }
+      ]
+     },
+     {
+      "s": 4.939,
+      "e": 6.166,
+      "words": [
+       {
+        "w": "hokar",
+        "key": false,
+        "t": 4.939
+       },
+       {
+        "w": "sochte",
+        "key": false,
+        "t": 5.399
+       },
+       {
+        "w": "ho",
+        "key": false,
+        "t": 5.936
+       }
+      ]
+     },
+     {
+      "s": 6.166,
+      "e": 6.472,
+      "words": [
+       {
+        "w": "na",
+        "key": false,
+        "t": 6.166
+       }
+      ]
+     },
+     {
+      "s": 6.472,
+      "e": 7.622,
+      "words": [
+       {
+        "w": "Sirf",
+        "key": false,
+        "t": 6.472
+       },
+       {
+        "w": "₹30",
+        "key": true,
+        "t": 6.855
+       },
+       {
+        "w": "EXTRA",
+        "key": true,
+        "t": 7.162
+       }
+      ]
+     },
+     {
+      "s": 7.622,
+      "e": 8.771,
+      "words": [
+       {
+        "w": "mein",
+        "key": false,
+        "t": 7.622
+       },
+       {
+        "w": "LARGE",
+        "key": true,
+        "t": 8.005
+       },
+       {
+        "w": "mil",
+        "key": false,
+        "t": 8.464
+       }
+      ]
+     },
+     {
+      "s": 8.771,
+      "e": 9.921,
+      "words": [
+       {
+        "w": "raha",
+        "key": false,
+        "t": 8.771
+       },
+       {
+        "w": "hai",
+        "key": false,
+        "t": 9.154
+       },
+       {
+        "w": "SMART",
+        "key": true,
+        "t": 9.461
+       }
+      ]
+     },
+     {
+      "s": 9.921,
+      "e": 11.07,
+      "words": [
+       {
+        "w": "DEAL",
+        "key": true,
+        "t": 9.921
+       },
+       {
+        "w": "lagti",
+        "key": false,
+        "t": 10.304
+       },
+       {
+        "w": "hai",
+        "key": false,
+        "t": 10.763
+       }
+      ]
+     },
+     {
+      "s": 11.58,
+      "e": 12.606,
+      "words": [
+       {
+        "w": "Actually",
+        "key": false,
+        "t": 11.58
+       },
+       {
+        "w": "theatre",
+        "key": false,
+        "t": 12.123
+       }
+      ]
+     },
+     {
+      "s": 12.606,
+      "e": 13.571,
+      "words": [
+       {
+        "w": "wale",
+        "key": false,
+        "t": 12.606
+       },
+       {
+        "w": "woh",
+        "key": false,
+        "t": 12.907
+       },
+       {
+        "w": "MEDIUM",
+        "key": true,
+        "t": 13.148
+       }
+      ]
+     },
+     {
+      "s": 13.571,
+      "e": 14.596,
+      "words": [
+       {
+        "w": "tub",
+        "key": false,
+        "t": 13.571
+       },
+       {
+        "w": "KABHI",
+        "key": true,
+        "t": 13.812
+       },
+       {
+        "w": "BECHNA",
+        "key": true,
+        "t": 14.174
+       }
+      ]
+     },
+     {
+      "s": 14.596,
+      "e": 15.561,
+      "words": [
+       {
+        "w": "hi",
+        "key": false,
+        "t": 14.596
+       },
+       {
+        "w": "nahi",
+        "key": false,
+        "t": 14.777
+       },
+       {
+        "w": "chahte",
+        "key": false,
+        "t": 15.079
+       }
+      ]
+     },
+     {
+      "s": 15.561,
+      "e": 16.527,
+      "words": [
+       {
+        "w": "Psychology",
+        "key": false,
+        "t": 15.561
+       },
+       {
+        "w": "mein",
+        "key": false,
+        "t": 16.225
+       }
+      ]
+     },
+     {
+      "s": 16.527,
+      "e": 17.612,
+      "words": [
+       {
+        "w": "isse",
+        "key": false,
+        "t": 16.527
+       },
+       {
+        "w": "DECOY",
+        "key": true,
+        "t": 16.828
+       },
+       {
+        "w": "EFFECT",
+        "key": true,
+        "t": 17.19
+       }
+      ]
+     },
+     {
+      "s": 17.612,
+      "e": 18.638,
+      "words": [
+       {
+        "w": "kehte",
+        "key": false,
+        "t": 17.612
+       },
+       {
+        "w": "hain",
+        "key": false,
+        "t": 17.974
+       },
+       {
+        "w": "jiska",
+        "key": false,
+        "t": 18.276
+       }
+      ]
+     },
+     {
+      "s": 18.638,
+      "e": 19.603,
+      "words": [
+       {
+        "w": "kaam",
+        "key": false,
+        "t": 18.638
+       },
+       {
+        "w": "sirf",
+        "key": false,
+        "t": 18.94
+       },
+       {
+        "w": "LARGE",
+        "key": true,
+        "t": 19.241
+       }
+      ]
+     },
+     {
+      "s": 19.603,
+      "e": 20.629,
+      "words": [
+       {
+        "w": "ko",
+        "key": false,
+        "t": 19.603
+       },
+       {
+        "w": "sasta",
+        "key": false,
+        "t": 19.784
+       },
+       {
+        "w": "dikhana",
+        "key": false,
+        "t": 20.146
+       }
+      ]
+     },
+     {
+      "s": 20.629,
+      "e": 20.87,
+      "words": [
+       {
+        "w": "hai",
+        "key": false,
+        "t": 20.629
+       }
+      ]
+     },
+     {
+      "s": 21.29,
+      "e": 22.206,
+      "words": [
+       {
+        "w": "Jab",
+        "key": false,
+        "t": 21.29
+       },
+       {
+        "w": "menu",
+        "key": false,
+        "t": 21.595
+       },
+       {
+        "w": "se",
+        "key": false,
+        "t": 21.977
+       }
+      ]
+     },
+     {
+      "s": 22.206,
+      "e": 23.503,
+      "words": [
+       {
+        "w": "Medium",
+        "key": false,
+        "t": 22.206
+       },
+       {
+        "w": "HATA",
+        "key": true,
+        "t": 22.74
+       },
+       {
+        "w": "DIYA",
+        "key": true,
+        "t": 23.122
+       }
+      ]
+     },
+     {
+      "s": 23.503,
+      "e": 24.496,
+      "words": [
+       {
+        "w": "gaya",
+        "key": false,
+        "t": 23.503
+       },
+       {
+        "w": "toh",
+        "key": false,
+        "t": 23.885
+       },
+       {
+        "w": "70%",
+        "key": true,
+        "t": 24.19
+       }
+      ]
+     },
+     {
+      "s": 24.496,
+      "e": 25.64,
+      "words": [
+       {
+        "w": "logon",
+        "key": false,
+        "t": 24.496
+       },
+       {
+        "w": "ne",
+        "key": false,
+        "t": 24.954
+       },
+       {
+        "w": "SMALL",
+        "key": true,
+        "t": 25.183
+       }
+      ]
+     },
+     {
+      "s": 25.64,
+      "e": 26.098,
+      "words": [
+       {
+        "w": "liya",
+        "key": false,
+        "t": 25.64
+       }
+      ]
+     },
+     {
+      "s": 26.098,
+      "e": 27.091,
+      "words": [
+       {
+        "w": "Par",
+        "key": false,
+        "t": 26.098
+       },
+       {
+        "w": "jaise",
+        "key": false,
+        "t": 26.404
+       },
+       {
+        "w": "hi",
+        "key": false,
+        "t": 26.862
+       }
+      ]
+     },
+     {
+      "s": 27.091,
+      "e": 28.235,
+      "words": [
+       {
+        "w": "₹340",
+        "key": true,
+        "t": 27.091
+       },
+       {
+        "w": "ka",
+        "key": false,
+        "t": 27.472
+       },
+       {
+        "w": "Medium",
+        "key": false,
+        "t": 27.701
+       }
+      ]
+     },
+     {
+      "s": 28.235,
+      "e": 29.457,
+      "words": [
+       {
+        "w": "WAPAS",
+        "key": true,
+        "t": 28.235
+       },
+       {
+        "w": "DAALA",
+        "key": true,
+        "t": 28.693
+       },
+       {
+        "w": "82%",
+        "key": true,
+        "t": 29.151
+       }
+      ]
+     },
+     {
+      "s": 29.457,
+      "e": 30.754,
+      "words": [
+       {
+        "w": "log",
+        "key": false,
+        "t": 29.457
+       },
+       {
+        "w": "seedha",
+        "key": false,
+        "t": 29.762
+       },
+       {
+        "w": "LARGE",
+        "key": true,
+        "t": 30.296
+       }
+      ]
+     },
+     {
+      "s": 30.754,
+      "e": 31.67,
+      "words": [
+       {
+        "w": "uthane",
+        "key": false,
+        "t": 30.754
+       },
+       {
+        "w": "lage",
+        "key": false,
+        "t": 31.288
+       }
+      ]
+     },
+     {
+      "s": 31.96,
+      "e": 32.79,
+      "words": [
+       {
+        "w": "Aur",
+        "key": false,
+        "t": 31.96
+       },
+       {
+        "w": "yeh",
+        "key": false,
+        "t": 32.215
+       },
+       {
+        "w": "sirf",
+        "key": false,
+        "t": 32.471
+       }
+      ]
+     },
+     {
+      "s": 32.79,
+      "e": 34.067,
+      "words": [
+       {
+        "w": "popcorn",
+        "key": false,
+        "t": 32.79
+       },
+       {
+        "w": "nahi",
+        "key": false,
+        "t": 33.301
+       },
+       {
+        "w": "COFFEE",
+        "key": true,
+        "t": 33.62
+       }
+      ]
+     },
+     {
+      "s": 34.067,
+      "e": 35.345,
+      "words": [
+       {
+        "w": "cup",
+        "key": false,
+        "t": 34.067
+       },
+       {
+        "w": "sizes",
+        "key": false,
+        "t": 34.323
+       },
+       {
+        "w": "STREAMING",
+        "key": true,
+        "t": 34.706
+       }
+      ]
+     },
+     {
+      "s": 35.345,
+      "e": 36.366,
+      "words": [
+       {
+        "w": "plans",
+        "key": false,
+        "t": 35.345
+       },
+       {
+        "w": "aur",
+        "key": false,
+        "t": 35.728
+       },
+       {
+        "w": "PHONE",
+        "key": true,
+        "t": 35.983
+       }
+      ]
+     },
+     {
+      "s": 36.366,
+      "e": 37.516,
+      "words": [
+       {
+        "w": "STORAGE",
+        "key": true,
+        "t": 36.366
+       },
+       {
+        "w": "har",
+        "key": false,
+        "t": 36.877
+       },
+       {
+        "w": "jagah",
+        "key": false,
+        "t": 37.133
+       }
+      ]
+     },
+     {
+      "s": 37.516,
+      "e": 38.665,
+      "words": [
+       {
+        "w": "wahi",
+        "key": false,
+        "t": 37.516
+       },
+       {
+        "w": "middle",
+        "key": false,
+        "t": 37.835
+       },
+       {
+        "w": "DECOY",
+        "key": true,
+        "t": 38.282
+       }
+      ]
+     },
+     {
+      "s": 38.665,
+      "e": 39.24,
+      "words": [
+       {
+        "w": "laga",
+        "key": false,
+        "t": 38.665
+       },
+       {
+        "w": "hai",
+        "key": false,
+        "t": 38.985
+       }
+      ]
+     },
+     {
+      "s": 39.57,
+      "e": 40.736,
+      "words": [
+       {
+        "w": "Toh",
+        "key": false,
+        "t": 39.57
+       },
+       {
+        "w": "agli",
+        "key": false,
+        "t": 39.903
+       },
+       {
+        "w": "baar",
+        "key": false,
+        "t": 40.32
+       }
+      ]
+     },
+     {
+      "s": 40.736,
+      "e": 42.235,
+      "words": [
+       {
+        "w": "counter",
+        "key": false,
+        "t": 40.736
+       },
+       {
+        "w": "par",
+        "key": false,
+        "t": 41.402
+       },
+       {
+        "w": "SMART",
+        "key": true,
+        "t": 41.735
+       }
+      ]
+     },
+     {
+      "s": 42.235,
+      "e": 43.484,
+      "words": [
+       {
+        "w": "DEAL",
+        "key": true,
+        "t": 42.235
+       },
+       {
+        "w": "dikhe",
+        "key": false,
+        "t": 42.652
+       },
+       {
+        "w": "toh",
+        "key": false,
+        "t": 43.151
+       }
+      ]
+     },
+     {
+      "s": 43.484,
+      "e": 44.817,
+      "words": [
+       {
+        "w": "ek",
+        "key": false,
+        "t": 43.484
+       },
+       {
+        "w": "second",
+        "key": false,
+        "t": 43.734
+       },
+       {
+        "w": "RUKNA",
+        "key": true,
+        "t": 44.317
+       }
+      ]
+     },
+     {
+      "s": 44.817,
+      "e": 45.4,
+      "words": [
+       {
+        "w": "kyunki",
+        "key": false,
+        "t": 44.817
+       }
+      ]
+     }
+    ],
+    "handle": "@integrityhospital",
+    "ev": {
+     "tub": [
+      0.0,
+      0.086,
+      0.173
+     ],
+     "pills": 0.539,
+     "circle": 1.941,
+     "cut2": 3.45,
+     "arrow": 5.412,
+     "badge": 6.167,
+     "check": 9.488,
+     "whip": 11.45,
+     "grey": 13.131,
+     "stamp": 14.942,
+     "card": 17.27,
+     "wipe": 21.15,
+     "bar1": 22.925,
+     "card2": 26.475,
+     "bar2": 28.25,
+     "chime": 28.96,
+     "s5": 31.8,
+     "cards": [
+      32.035,
+      34.154,
+      36.272
+     ],
+     "back": 39.45,
+     "handle": 41.6,
+     "dip": 44.897
+    },
+    "end": 45.9
+   },
+   "transition_in": {
+    "type": "cut"
+   }
+  }
+ ],
+ "captions": [],
+ "audio": [
+  {
+   "src": "assets/library/voice/decoy-tara.mp3",
+   "at_s": 0.0,
+   "trim_start_s": 0.0,
+   "duration_s": 45.714,
+   "role": "voice",
+   "volume": 1.0,
+   "fade_in_s": 0.01,
+   "fade_out_s": 0.15
+  },
+  {
+   "src": "assets/library/music/groove-143.mp3",
+   "at_s": 0,
+   "duration_s": 45.9,
+   "role": "music",
+   "volume": 0.09,
+   "fade_in_s": 0.2,
+   "fade_out_s": 0.05,
+   "duck": [
+    {
+     "from_s": 0.0,
+     "to_s": 2.94,
+     "gain": 0.55
+    },
+    {
+     "from_s": 3.56,
+     "to_s": 11.07,
+     "gain": 0.55
+    },
+    {
+     "from_s": 11.58,
+     "to_s": 20.87,
+     "gain": 0.55
+    },
+    {
+     "from_s": 21.29,
+     "to_s": 31.67,
+     "gain": 0.55
+    },
+    {
+     "from_s": 31.96,
+     "to_s": 39.24,
+     "gain": 0.55
+    },
+    {
+     "from_s": 39.57,
+     "to_s": 45.4,
+     "gain": 0.55
+    },
+    {
+     "from_s": 39.45,
+     "to_s": 40.1,
+     "gain": 0.0
+    }
+   ]
+  },
+  {
+   "src": "assets/library/sfx/softpop.wav",
+   "at_s": 0.1,
+   "duration_s": 0.8,
+   "role": "sfx",
+   "volume": 0.3
+  },
+  {
+   "src": "assets/library/sfx/softpop.wav",
+   "at_s": 0.186,
+   "duration_s": 0.8,
+   "role": "sfx",
+   "volume": 0.3
+  },
+  {
+   "src": "assets/library/sfx/softpop.wav",
+   "at_s": 0.273,
+   "duration_s": 0.8,
+   "role": "sfx",
+   "volume": 0.3
+  },
+  {
+   "src": "assets/library/sfx/swish.wav",
+   "at_s": 1.941,
+   "duration_s": 0.5,
+   "role": "sfx",
+   "volume": 0.3
+  },
+  {
+   "src": "assets/library/sfx/whoosh.wav",
+   "at_s": 3.45,
+   "duration_s": 0.6,
+   "role": "sfx",
+   "volume": 0.28
+  },
+  {
+   "src": "assets/library/sfx/ding.wav",
+   "at_s": 6.167,
+   "duration_s": 0.8,
+   "role": "sfx",
+   "volume": 0.34
+  },
+  {
+   "src": "assets/library/sfx/softpop.wav",
+   "at_s": 9.488,
+   "duration_s": 0.8,
+   "role": "sfx",
+   "volume": 0.3
+  },
+  {
+   "src": "assets/library/sfx/whoosh.wav",
+   "at_s": 11.33,
+   "duration_s": 0.6,
+   "role": "sfx",
+   "volume": 0.3
+  },
+  {
+   "src": "assets/library/sfx/boom.wav",
+   "at_s": 14.942,
+   "duration_s": 1.0,
+   "role": "sfx",
+   "volume": 0.5
+  },
+  {
+   "src": "assets/library/sfx/hit.wav",
+   "at_s": 14.942,
+   "duration_s": 0.5,
+   "role": "sfx",
+   "volume": 0.25
+  },
+  {
+   "src": "assets/library/sfx/tick.wav",
+   "at_s": 17.27,
+   "duration_s": 0.1,
+   "role": "sfx",
+   "volume": 0.3
+  },
+  {
+   "src": "assets/library/sfx/swish.wav",
+   "at_s": 21.15,
+   "duration_s": 0.5,
+   "role": "sfx",
+   "volume": 0.28
+  },
+  {
+   "src": "assets/library/sfx/tick.wav",
+   "at_s": 22.925,
+   "duration_s": 0.1,
+   "role": "sfx",
+   "volume": 0.14
+  },
+  {
+   "src": "assets/library/sfx/tick.wav",
+   "at_s": 22.955,
+   "duration_s": 0.1,
+   "role": "sfx",
+   "volume": 0.14
+  },
+  {
+   "src": "assets/library/sfx/tick.wav",
+   "at_s": 22.985,
+   "duration_s": 0.1,
+   "role": "sfx",
+   "volume": 0.14
+  },
+  {
+   "src": "assets/library/sfx/tick.wav",
+   "at_s": 23.015,
+   "duration_s": 0.1,
+   "role": "sfx",
+   "volume": 0.14
+  },
+  {
+   "src": "assets/library/sfx/tick.wav",
+   "at_s": 23.045,
+   "duration_s": 0.1,
+   "role": "sfx",
+   "volume": 0.14
+  },
+  {
+   "src": "assets/library/sfx/tick.wav",
+   "at_s": 23.075,
+   "duration_s": 0.1,
+   "role": "sfx",
+   "volume": 0.14
+  },
+  {
+   "src": "assets/library/sfx/tick.wav",
+   "at_s": 23.105,
+   "duration_s": 0.1,
+   "role": "sfx",
+   "volume": 0.14
+  },
+  {
+   "src": "assets/library/sfx/tick.wav",
+   "at_s": 23.135,
+   "duration_s": 0.1,
+   "role": "sfx",
+   "volume": 0.14
+  },
+  {
+   "src": "assets/library/sfx/tick.wav",
+   "at_s": 23.165,
+   "duration_s": 0.1,
+   "role": "sfx",
+   "volume": 0.14
+  },
+  {
+   "src": "assets/library/sfx/tick.wav",
+   "at_s": 23.195,
+   "duration_s": 0.1,
+   "role": "sfx",
+   "volume": 0.14
+  },
+  {
+   "src": "assets/library/sfx/tick.wav",
+   "at_s": 23.225,
+   "duration_s": 0.1,
+   "role": "sfx",
+   "volume": 0.14
+  },
+  {
+   "src": "assets/library/sfx/tick.wav",
+   "at_s": 23.255,
+   "duration_s": 0.1,
+   "role": "sfx",
+   "volume": 0.14
+  },
+  {
+   "src": "assets/library/sfx/tick.wav",
+   "at_s": 23.285,
+   "duration_s": 0.1,
+   "role": "sfx",
+   "volume": 0.14
+  },
+  {
+   "src": "assets/library/sfx/tick.wav",
+   "at_s": 23.315,
+   "duration_s": 0.1,
+   "role": "sfx",
+   "volume": 0.14
+  },
+  {
+   "src": "assets/library/sfx/tick.wav",
+   "at_s": 28.25,
+   "duration_s": 0.1,
+   "role": "sfx",
+   "volume": 0.14
+  },
+  {
+   "src": "assets/library/sfx/tick.wav",
+   "at_s": 28.282,
+   "duration_s": 0.1,
+   "role": "sfx",
+   "volume": 0.14
+  },
+  {
+   "src": "assets/library/sfx/tick.wav",
+   "at_s": 28.314,
+   "duration_s": 0.1,
+   "role": "sfx",
+   "volume": 0.14
+  },
+  {
+   "src": "assets/library/sfx/tick.wav",
+   "at_s": 28.346,
+   "duration_s": 0.1,
+   "role": "sfx",
+   "volume": 0.14
+  },
+  {
+   "src": "assets/library/sfx/tick.wav",
+   "at_s": 28.378,
+   "duration_s": 0.1,
+   "role": "sfx",
+   "volume": 0.14
+  },
+  {
+   "src": "assets/library/sfx/tick.wav",
+   "at_s": 28.41,
+   "duration_s": 0.1,
+   "role": "sfx",
+   "volume": 0.14
+  },
+  {
+   "src": "assets/library/sfx/tick.wav",
+   "at_s": 28.442,
+   "duration_s": 0.1,
+   "role": "sfx",
+   "volume": 0.14
+  },
+  {
+   "src": "assets/library/sfx/tick.wav",
+   "at_s": 28.474,
+   "duration_s": 0.1,
+   "role": "sfx",
+   "volume": 0.14
+  },
+  {
+   "src": "assets/library/sfx/tick.wav",
+   "at_s": 28.506,
+   "duration_s": 0.1,
+   "role": "sfx",
+   "volume": 0.14
+  },
+  {
+   "src": "assets/library/sfx/tick.wav",
+   "at_s": 28.538,
+   "duration_s": 0.1,
+   "role": "sfx",
+   "volume": 0.14
+  },
+  {
+   "src": "assets/library/sfx/tick.wav",
+   "at_s": 28.57,
+   "duration_s": 0.1,
+   "role": "sfx",
+   "volume": 0.14
+  },
+  {
+   "src": "assets/library/sfx/tick.wav",
+   "at_s": 28.602,
+   "duration_s": 0.1,
+   "role": "sfx",
+   "volume": 0.14
+  },
+  {
+   "src": "assets/library/sfx/tick.wav",
+   "at_s": 28.634,
+   "duration_s": 0.1,
+   "role": "sfx",
+   "volume": 0.14
+  },
+  {
+   "src": "assets/library/sfx/tick.wav",
+   "at_s": 28.666,
+   "duration_s": 0.1,
+   "role": "sfx",
+   "volume": 0.14
+  },
+  {
+   "src": "assets/library/sfx/chime.wav",
+   "at_s": 28.96,
+   "duration_s": 0.8,
+   "role": "sfx",
+   "volume": 0.32
+  },
+  {
+   "src": "assets/library/sfx/swish.wav",
+   "at_s": 32.035,
+   "duration_s": 0.5,
+   "role": "sfx",
+   "volume": 0.3
+  },
+  {
+   "src": "assets/library/sfx/swish.wav",
+   "at_s": 34.154,
+   "duration_s": 0.5,
+   "role": "sfx",
+   "volume": 0.3
+  },
+  {
+   "src": "assets/library/sfx/swish.wav",
+   "at_s": 36.272,
+   "duration_s": 0.5,
+   "role": "sfx",
+   "volume": 0.3
+  },
+  {
+   "src": "assets/library/sfx/whoosh.wav",
+   "at_s": 39.35,
+   "duration_s": 0.6,
+   "role": "sfx",
+   "volume": 0.3
+  },
+  {
+   "src": "assets/library/sfx/softpop.wav",
+   "at_s": 41.6,
+   "duration_s": 0.8,
+   "role": "sfx",
+   "volume": 0.2
+  }
+ ],
+ "audio_target_lufs": -14,
+ "vignette": 0.0,
+ "grain": false
+}
