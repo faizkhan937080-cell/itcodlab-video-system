@@ -97,7 +97,8 @@ export const Decoy: React.FC<{t0?: number; caps?: DecoyCap[]; handle?: string; e
   const EV: any = ev ?? EV0;
   const HEAD = headList(EV, end);
   const frame = useCurrentFrame();
-  const {fps} = useVideoConfig();
+  const {fps, width: VW} = useVideoConfig();
+  const S = VW / 1080; // design is 1080x1920; scale to any output size (preview 0.5x, 4K final)
   const t = frame / fps + t0;
   const sp = (a: number, cfg: any = {damping: 11, stiffness: 150, mass: 0.7}) => spring({frame: Math.max(0, (t - a) * fps), fps, config: cfg});
   const base = L.baseline, cx: number[] = L.cx, ws: number[] = L.w;
@@ -322,13 +323,15 @@ export const Decoy: React.FC<{t0?: number; caps?: DecoyCap[]; handle?: string; e
   ) : null;
 
   return (
-    <AbsoluteFill style={{background: CREAM, fontFamily: FONT, overflow: 'hidden'}}>
+    <AbsoluteFill style={{background: CREAM, overflow: 'hidden'}}>
+    <div style={{position: 'absolute', left: 0, top: 0, width: 1080, height: 1920, transform: `scale(${S})`, transformOrigin: '0 0', fontFamily: FONT, overflow: 'hidden', background: CREAM}}>
       {showLight ? <div style={{position: 'absolute', inset: 0, transform: `translateX(${t < EV.whip + 0.1 ? slideA : 0}px)`, filter: blur && t < EV.whip + 0.1 ? `blur(${blur}px)` : 'none', opacity: t >= EV.wipe && t < EV.back ? 0 : 1}}>{lightScene}</div> : null}
       {showScene3 ? <div style={{position: 'absolute', inset: 0, transform: `translateX(${t < EV.whip + 0.1 ? slideB : 0}px)`, filter: blur ? `blur(${blur}px)` : 'none'}}>{scene3}</div> : null}
       {showScene4 ? <div style={{position: 'absolute', inset: 0, clipPath: t < EV.wipe + 0.2 ? `inset(0 ${50 * (1 - wipeK)}% 0 ${50 * (1 - wipeK)}%)` : 'none', transform: `scale(${zoomOut4})`, opacity: zoomOut4 < 1 ? zoomOut4 * 1.1 : 1}}>{scene4}</div> : null}
       {showScene5 ? <div style={{position: 'absolute', inset: 0}}>{cardsLayer}</div> : null}
       <div style={{position: 'absolute', inset: 0, opacity: 0.05, mixBlendMode: 'multiply', backgroundImage: "url(\"data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='220' height='220'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2'/></filter><rect width='220' height='220' filter='url(%23n)'/></svg>\")", pointerEvents: 'none'}} />
       {capLayer}
+    </div>
     </AbsoluteFill>
   );
 };
