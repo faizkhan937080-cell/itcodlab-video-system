@@ -1,0 +1,51 @@
+{
+ "topic": "Cinema popcorn decoy trap: medium tub makes large look cheap (Decoy Effect), Hinglish loopable 36 s reel",
+ "hook_formula": "open-loop trap claim in first line, last line loops back into the hook",
+ "ref": {
+  "text": "style reference: Faiz's vulture/diclofenac editorial-illustration reel (cream/sunset palette, hatch texture, condensed headline, tracked-caps caption bar)",
+  "sentences": {
+   "words_mean": 8
+  },
+  "cta_words": []
+ },
+ "note": "70% / 82% and the three popcorn prices are illustrative example numbers from the brief (not from one study): the reel labels them ILLUSTRATIVE EXAMPLE.",
+ "text": "Aapka multiplex wala Medium popcorn... ek trap hai. Counter par sochte ho na? Sirf tees rupaye extra mein Large... smart deal lagti hai! Theatre wale Medium tub kabhi bechna hi nahi chahte. Isse Decoy Effect kehte hain, jiska kaam sirf Large ko sasta dikhana hai. Medium menu se hata do, toh seventy percent log Small lete hain. Par teen sau chalees rupaye ka Medium wapas daalo, toh eighty two percent log seedha Large uthate hain! Aur yeh sirf popcorn nahi. Coffee cup sizes, streaming plans, phone storage, har jagah wahi middle decoy hai. Agli baar counter par smart deal dikhe, toh ek second rukna... kyunki",
+ "segments": [
+  {
+   "id": "s1",
+   "text": "Aapka multiplex wala Medium popcorn... ek trap hai.",
+   "at": 0.05,
+   "show": "Aapka multiplex wala MEDIUM popcorn ek TRAP hai"
+  },
+  {
+   "id": "s2",
+   "text": "Counter par sochte ho na? Sirf tees rupaye extra mein Large... smart deal lagti hai!",
+   "at": 3.25,
+   "show": "Counter par sochte ho na? Sirf ₹30 EXTRA mein Large SMART DEAL lagti hai"
+  },
+  {
+   "id": "s3",
+   "text": "Theatre wale Medium tub kabhi bechna hi nahi chahte. Isse Decoy Effect kehte hain, jiska kaam sirf Large ko sasta dikhana hai.",
+   "at": 8.55,
+   "show": "Medium tub KABHI BECHNA nahi chahte. Isse DECOY EFFECT kehte hain. Sirf LARGE ko sasta dikhana"
+  },
+  {
+   "id": "s4",
+   "text": "Medium menu se hata do, toh seventy percent log Small lete hain. Par teen sau chalees rupaye ka Medium wapas daalo, toh eighty two percent log seedha Large uthate hain!",
+   "at": 16.05,
+   "show": "Medium HATA DO toh 70% SMALL lete hain. Medium WAPAS DAALO toh 82% LARGE uthate hain"
+  },
+  {
+   "id": "s5",
+   "text": "Aur yeh sirf popcorn nahi. Coffee cup sizes, streaming plans, phone storage, har jagah wahi middle decoy hai.",
+   "at": 25.05,
+   "show": "Sirf popcorn nahi. COFFEE cup sizes, STREAMING plans, PHONE STORAGE sab mein DECOY"
+  },
+  {
+   "id": "s6",
+   "text": "Agli baar counter par smart deal dikhe, toh ek second rukna... kyunki",
+   "at": 31.55,
+   "show": "Agli baar SMART DEAL dikhe ek second RUKNA kyunki"
+  }
+ ]
+}

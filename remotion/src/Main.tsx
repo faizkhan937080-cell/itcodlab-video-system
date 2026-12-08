@@ -33,6 +33,7 @@ import {RankBars} from './components/RankBars';
 import {Saas30} from './components/Saas30';
 import {Health30} from './components/Health30';
 import {Habit30} from './components/Habit30';
+import {Decoy} from './components/Decoy';
 import {HealthCaptions} from './components/HealthCaptions';
 import {SaasCaptions} from './components/SaasCaptions';
 import {PotterScene} from './components/PotterScene';
@@ -87,6 +88,8 @@ const SceneBody: React.FC<{scene: SceneDef; colors: Colors}> = ({scene, colors})
       return <Health30 {...(p as any)} />;
     case 'habit30':
       return <Habit30 {...(p as any)} />;
+    case 'decoy':
+      return <Decoy {...(p as any)} />;
     case 'three3d':
       return <Three3D shot={p.shot ?? 'cup_cig'} seed={p.seed} />;
     case 'clean_bg':

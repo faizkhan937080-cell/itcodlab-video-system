@@ -1,0 +1,51 @@
+{
+ "provider": "sarvam",
+ "lang": "hi-IN",
+ "voice": "amit",
+ "speed": 1.2,
+ "target_lufs": -14,
+ "lead_in_s": 0.0,
+ "lexicon": {},
+ "fallback": [
+  "gemini"
+ ],
+ "temperature": 1.0,
+ "segments": [
+  {
+   "id": "s1",
+   "text": "Aapka multiplex wala Medium popcorn... ek trap hai.",
+   "style": "Speak like a sharp, conversational mid-twenties Indian narrator telling an investigative story: natural Hinglish (Hindi and English mixed), every word crisp and clearly intelligible, brisk but not rushed, curious upward inflection on the hook, slower and clear on the reveal, warm and intelligent, not robotic, not overly dramatic.",
+   "pause_after_s": 0.06
+  },
+  {
+   "id": "s2",
+   "text": "Counter par sochte ho na? Sirf tees rupaye extra mein Large... smart deal lagti hai!",
+   "style": "Speak like a sharp, conversational mid-twenties Indian narrator telling an investigative story: natural Hinglish (Hindi and English mixed), every word crisp and clearly intelligible, brisk but not rushed, curious upward inflection on the hook, slower and clear on the reveal, warm and intelligent, not robotic, not overly dramatic.",
+   "pause_after_s": 0.06
+  },
+  {
+   "id": "s3",
+   "text": "Theatre wale Medium tub kabhi bechna hi nahi chahte. Isse Decoy Effect kehte hain, jiska kaam sirf Large ko sasta dikhana hai.",
+   "style": "Speak like a sharp, conversational mid-twenties Indian narrator telling an investigative story: natural Hinglish (Hindi and English mixed), every word crisp and clearly intelligible, brisk but not rushed, curious upward inflection on the hook, slower and clear on the reveal, warm and intelligent, not robotic, not overly dramatic.",
+   "pause_after_s": 0.06
+  },
+  {
+   "id": "s4",
+   "text": "Medium menu se hata do, toh seventy percent log Small lete hain. Par teen sau chalees rupaye ka Medium wapas daalo, toh eighty two percent log seedha Large uthate hain!",
+   "style": "Speak like a sharp, conversational mid-twenties Indian narrator telling an investigative story: natural Hinglish (Hindi and English mixed), every word crisp and clearly intelligible, brisk but not rushed, curious upward inflection on the hook, slower and clear on the reveal, warm and intelligent, not robotic, not overly dramatic.",
+   "pause_after_s": 0.06
+  },
+  {
+   "id": "s5",
+   "text": "Aur yeh sirf popcorn nahi. Coffee cup sizes, streaming plans, phone storage, har jagah wahi middle decoy hai.",
+   "style": "Speak like a sharp, conversational mid-twenties Indian narrator telling an investigative story: natural Hinglish (Hindi and English mixed), every word crisp and clearly intelligible, brisk but not rushed, curious upward inflection on the hook, slower and clear on the reveal, warm and intelligent, not robotic, not overly dramatic.",
+   "pause_after_s": 0.06
+  },
+  {
+   "id": "s6",
+   "text": "Agli baar counter par smart deal dikhe, toh ek second rukna... kyunki",
+   "style": "Speak like a sharp, conversational mid-twenties Indian narrator telling an investigative story: natural Hinglish (Hindi and English mixed), every word crisp and clearly intelligible, brisk but not rushed, curious upward inflection on the hook, slower and clear on the reveal, warm and intelligent, not robotic, not overly dramatic.",
+   "pause_after_s": 0.06
+  }
+ ]
+}
