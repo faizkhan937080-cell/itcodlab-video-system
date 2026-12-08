@@ -50,11 +50,26 @@ def ensure_music(plan, storage, log=print):
 
 def ensure_sfx(plan, storage, log=print):
     """Meme sound effects the library lacks are made by scripts/sfx_synth.py (own, licence-free) and added by name."""
+    import time
     from . import sfx_synth
+    seen = set()
     for a in plan.get("audio", []):
         if a.get("role") == "sfx":
             name = Path(a["src"]).stem
-            if name in sfx_synth.RECIPES and not storage.exists(a["src"]):
+            if a["src"] in seen:  # same effect used many times: check once (46 cues x 8 shards hit Drive's rate limit, 2026-12-08)
+                continue
+            seen.add(a["src"])
+            if name not in sfx_synth.RECIPES:
+                continue
+            for k in range(5):  # a timed-out check is "unknown", not "absent": wait and retry instead of failing the render
+                try:
+                    have = storage.exists(a["src"])
+                    break
+                except Exception:
+                    if k == 4:
+                        raise
+                    time.sleep(6 * (k + 1))
+            if not have:
                 with tempfile.TemporaryDirectory() as td:
                     storage.put_file(sfx_synth.make(name, Path(td) / f"{name}.wav"), a["src"])
                 log(f"SFX {name} missing in library -> made own and added at {a['src']}")
