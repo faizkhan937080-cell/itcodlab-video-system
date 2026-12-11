@@ -90,7 +90,7 @@ export const BloodTrap: React.FC<P> = ({caps = [], sc = [0, 5.8, 12.8, 26, 34.9,
           <svg width={950} height={620} viewBox="0 0 950 620" style={{position: 'absolute', left: 0, top: 50}}>
             <path d="M115 520 A360 360 0 0 1 835 520" fill="none" stroke="#DCE5EE" strokeWidth={46} strokeLinecap="round" />
             <path d="M115 520 A360 360 0 0 1 835 520" fill="none" stroke={EMER} strokeWidth={46} strokeLinecap="round" strokeDasharray={1131} strokeDashoffset={1131 * (1 - 0.34 * easeOut(seg(t, at(i, 0.08), 0.28)))} />
-            <g transform={`rotate(${ang} 475 520)`}><rect x={471} y={190} width={8} height={330} rx={4} fill={NAVY} /><circle cx={475} cy={520} r={22} fill={NAVY} /></g>
+            <g transform={`rotate(${ang} 475 520)`}><rect x={470} y={118} width={10} height={96} rx={5} fill={NAVY} /></g>
           </svg>
           <div style={{position: 'absolute', left: 0, right: 0, top: 330, textAlign: 'center', fontSize: 40, fontWeight: 700, color: SLATE, letterSpacing: 4}}>FASTING SUGAR:</div>
           <div style={{position: 'absolute', left: 0, right: 0, top: 380, textAlign: 'center', fontSize: 230, fontWeight: 800, color: NAVY, lineHeight: 1, letterSpacing: -6}}>{val}</div>
@@ -115,23 +115,23 @@ export const BloodTrap: React.FC<P> = ({caps = [], sc = [0, 5.8, 12.8, 26, 34.9,
     const shrink = easeIO(seg(t, at(i, 0.4), 0.18)), film = sp(at(i, 0.42), {damping: 14, stiffness: 120, mass: 0.8});
     const day = Math.min(90, Math.max(1, Math.round(1 + 89 * easeIO(seg(t, at(i, 0.62), 0.28)))));
     const beam = seg(t, at(i, 0.5), 0.12) < 1 ? ((t - at(i, 0.46)) * 0.9) % 1 : ((t * 0.6) % 1);
-    const photoW = 560 - 190 * shrink, zoom = 1 - 0.04 * seg(t, sc[i], d(i));
+    const photoW = 780 - 480 * shrink, zoom = 1 - 0.04 * seg(t, sc[i], d(i));
     return (
       <div style={{position: 'absolute', inset: 0, transform: `scale(${zoom}) translate(${shake}px,${shake}px)`, transformOrigin: '540px 760px'}}>
-        <div style={{position: 'absolute', left: 50 + 40 * (1 - sp(sc[i] + 0.1)), top: 360 + (1 - shrink) * 90 + bob(2), width: photoW, transform: `rotate(${-6 + 2 * shrink}deg)`, background: '#fff', padding: 26, paddingBottom: 90, borderRadius: 10, boxShadow: '0 26px 60px rgba(0,0,0,0.5)'}}>
+        <div style={{position: 'absolute', left: 40 + 110 * (1 - shrink) + 40 * (1 - sp(sc[i] + 0.1)), top: 360 + (1 - shrink) * 150 + bob(2), width: photoW, transform: `rotate(${-6 + 2 * shrink}deg)`, background: '#fff', padding: 26, paddingBottom: 90, borderRadius: 10, boxShadow: '0 26px 60px rgba(0,0,0,0.5)'}}>
           <div style={{height: photoW * 0.8 - 40, background: 'linear-gradient(160deg,#9AA6B5,#5E6B7C)', filter: 'grayscale(1)', display: 'flex', alignItems: 'center', justifyContent: 'center', color: '#fff', fontWeight: 800}}>
-            <div style={{textAlign: 'center'}}><div style={{fontSize: 44 - 12 * shrink, opacity: 0.8}}>FASTING</div><div style={{fontSize: 190 - 70 * shrink, lineHeight: 1}}>98</div></div>
+            <div style={{textAlign: 'center'}}><div style={{fontSize: 56 - 24 * shrink, opacity: 0.8}}>FASTING</div><div style={{fontSize: 270 - 150 * shrink, lineHeight: 1}}>98</div></div>
           </div>
-          {stampK > 0 ? <div style={{position: 'absolute', left: 20, bottom: 14, transform: `rotate(-9deg) scale(${stampK < 1 ? 2.4 - 1.4 * easeOut(stampK) : 1})`, opacity: easeOut(stampK * 3)}}><Pill bg={CORAL} size={photoW > 450 ? 46 : 34} style={{borderRadius: 10}}>1-DAY PHOTO</Pill></div> : null}
+          {stampK > 0 ? <div style={{position: 'absolute', left: 20, bottom: 14, transform: `rotate(-9deg) scale(${stampK < 1 ? 2.4 - 1.4 * easeOut(stampK) : 1})`, opacity: easeOut(stampK * 3)}}><Pill bg={CORAL} size={photoW > 450 ? 52 : 30} style={{borderRadius: 10}}>1-DAY PHOTO</Pill></div> : null}
         </div>
-        <div style={{position: 'absolute', left: 1080 - 40 - (790 * film), top: 330 + bob(4), width: 790, height: 880, opacity: film, ...glass({background: 'linear-gradient(160deg,rgba(18,48,90,0.95),rgba(10,25,47,0.95))', border: '2px solid rgba(14,165,233,0.7)', boxShadow: '0 0 60px rgba(14,165,233,0.45), inset 0 0 0 2px rgba(14,165,233,0.4)'})}}>
+        <div style={{position: 'absolute', left: 1080 - 40 - (640 * film), top: 330 + bob(4), width: 640, height: 880, opacity: film, ...glass({background: 'linear-gradient(160deg,rgba(18,48,90,0.95),rgba(10,25,47,0.95))', border: '2px solid rgba(14,165,233,0.7)', boxShadow: '0 0 60px rgba(14,165,233,0.45), inset 0 0 0 2px rgba(14,165,233,0.4)'})}}>
           <div style={{position: 'absolute', left: 30, right: 30, top: 30, display: 'flex', gap: 14}}>{Array.from({length: 11}, (_, k) => <div key={k} style={{flex: 1, height: 26, borderRadius: 6, background: 'rgba(14,165,233,0.35)'}} />)}</div>
-          <div style={{position: 'absolute', left: 0, right: 0, top: 96, textAlign: 'center', fontSize: 78, fontWeight: 800, color: '#fff', letterSpacing: -1}}>HbA1c TEST</div>
+          <div style={{position: 'absolute', left: 0, right: 0, top: 96, textAlign: 'center', fontSize: 70, fontWeight: 800, color: '#fff', letterSpacing: -1}}>HbA1c TEST</div>
           <div style={{position: 'absolute', left: 54, right: 54, top: 220, display: 'grid', gridTemplateColumns: 'repeat(10,1fr)', gap: 8}}>
             {Array.from({length: 40}, (_, k) => { const on = k < Math.round(day / 90 * 40); return <div key={k} style={{height: 60, borderRadius: 10, background: on ? (k % 7 === 6 ? CORAL : CYAN) : 'rgba(255,255,255,0.10)', opacity: on ? 1 : 0.6, transform: on && k === Math.round(day / 90 * 40) - 1 ? 'scale(1.18)' : 'none'}} />; })}
           </div>
           <div style={{position: 'absolute', left: 0, right: 0, top: 560, textAlign: 'center', fontSize: 62, fontWeight: 800, color: CYAN}}>DAY {day}</div>
-          <div style={{position: 'absolute', left: 0, right: 0, top: 690, textAlign: 'center', opacity: easeOut(seg(t, at(i, 0.78), 0.12))}}><Pill bg={CORAL} size={50}>90-DAY FULL MOVIE</Pill></div>
+          <div style={{position: 'absolute', left: 0, right: 0, top: 690, textAlign: 'center', opacity: easeOut(seg(t, at(i, 0.78), 0.12))}}><Pill bg={CORAL} size={44}>90-DAY FULL MOVIE</Pill></div>
           <div style={{position: 'absolute', top: 200, bottom: 130, left: `${beam * 92}%`, width: 10, borderRadius: 5, background: 'linear-gradient(180deg,transparent,#7DD3FC,transparent)', boxShadow: '0 0 40px 14px rgba(125,211,252,0.7)'}} />
         </div>
       </div>
@@ -140,13 +140,13 @@ export const BloodTrap: React.FC<P> = ({caps = [], sc = [0, 5.8, 12.8, 26, 34.9,
 
   // ---------- scene 4: two data panels ----------
   const s4 = () => {
-    const i = 3, p1 = sp(sc[i] + 0.1), p2 = sp(at(i, 0.4), {damping: 10, stiffness: 130, mass: 0.8});
-    const draw = easeOut(seg(t, at(i, 0.46), 0.3));
+    const i = 3, p1 = sp(sc[i] + 0.1), p2 = sp(at(i, 0.2), {damping: 10, stiffness: 130, mass: 0.8});
+    const draw = easeOut(seg(t, at(i, 0.27), 0.3));
     const pts = [[0, 300], [70, 260], [130, 230], [185, 120], [235, 250], [300, 270], [360, 90], [415, 240], [470, 255], [540, 60], [600, 230], [660, 250], [740, 110], [800, 245]];
     const path = pts.map((p, k) => `${k ? 'L' : 'M'}${p[0] + 30} ${p[1] + 20}`).join(' ');
-    const days = Math.round(90 * easeIO(seg(t, at(i, 0.5), 0.34)));
+    const days = Math.round(90 * easeIO(seg(t, at(i, 0.3), 0.4)));
     const zoom = 1 + 0.03 * seg(t, sc[i], d(i));
-    const pins = [3, 6, 9].map((k, n) => ({x: pts[k][0] + 30, y: pts[k][1] + 20, a: at(i, 0.6 + n * 0.09)}));
+    const pins = [3, 6, 9].map((k, n) => ({x: pts[k][0] + 30, y: pts[k][1] + 20, a: at(i, 0.46 + n * 0.1)}));
     return (
       <div style={{position: 'absolute', inset: 0, transform: `scale(${zoom})`, transformOrigin: '540px 760px'}}>
         <div style={{position: 'absolute', left: 65, top: 190 + (1 - p1) * 160 + bob(0), width: 950, height: 480, opacity: p1, ...glass({borderRadius: 40})}}>
@@ -156,7 +156,7 @@ export const BloodTrap: React.FC<P> = ({caps = [], sc = [0, 5.8, 12.8, 26, 34.9,
             <path d={`M50 190 L${50 + 850 * seg(t, sc[i] + 0.2, 0.7)} 190`} stroke={EMER} strokeWidth={9} strokeLinecap="round" fill="none" />
             <circle cx={50 + 850 * seg(t, sc[i] + 0.2, 0.7)} cy={190} r={16 + 3 * Math.sin(t * 6)} fill={EMER} />
           </svg>
-          <div style={{position: 'absolute', right: 40, top: 28}}><Pill bg="rgba(16,185,129,0.15)" color="#047857" size={30}>LOOKS NORMAL (12 HRS)</Pill></div>
+          <div style={{position: 'absolute', right: 40, top: 84}}><Pill bg="rgba(16,185,129,0.15)" color="#047857" size={30}>LOOKS NORMAL (12 HRS)</Pill></div>
         </div>
         <div style={{position: 'absolute', left: 65, top: 720 + (1 - p2) * 260 + bob(2), width: 950, height: 640, opacity: p2, ...glass({borderRadius: 40})}}>
           <div style={{padding: '34px 44px 0', fontSize: 40, fontWeight: 800, color: NAVY, letterSpacing: 1}}>HbA1c: 3 MONTHS REALITY</div>
@@ -224,7 +224,7 @@ export const BloodTrap: React.FC<P> = ({caps = [], sc = [0, 5.8, 12.8, 26, 34.9,
         </div>
         <div style={{position: 'absolute', left: 78, top: 430 + (1 - card) * 500 + bob(2), width: 924, height: 600, opacity: card, transform: `scale(${beat})`, ...glass({borderRadius: 50, boxShadow: '0 0 90px rgba(14,165,233,0.30), 0 30px 70px rgba(10,25,47,0.18)'})}}>
           <div style={{position: 'absolute', left: 82, top: 36, width: 760, height: 330, borderRadius: 28, overflow: 'hidden', background: '#fff', display: 'flex', alignItems: 'center', justifyContent: 'center'}}>
-            <Img src={staticFile(logo)} style={{width: 760, height: 'auto'}} />
+            <Img src={staticFile(logo)} style={{maxWidth: 740, maxHeight: 300, width: 'auto', height: 'auto', objectFit: 'contain'}} />
             <div style={{position: 'absolute', top: 0, bottom: 0, left: `${(((t - at(i, 0.3)) * 0.7) % 1.5 - 0.25) * 100}%`, width: '16%', background: 'linear-gradient(100deg,transparent,rgba(255,255,255,0.8),transparent)', transform: 'skewX(-18deg)'}} />
           </div>
           <div style={{position: 'absolute', left: 0, right: 0, top: 392, textAlign: 'center', fontSize: 66, fontWeight: 800, color: NAVY, letterSpacing: -1}}>INTEGRITY HOSPITAL</div>
