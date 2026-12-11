@@ -123,7 +123,7 @@ export const SugarTrap: React.FC<P> = ({caps = [], sc = [0, 4, 9, 15, 20, 25.5, 
         </svg>
         <div style={{position: 'absolute', left: lx - 50, top: ly - 50, width: 560, height: 560, opacity: spin > 0.7 ? 1 : 0}}>
           <div style={{position: 'absolute', left: 40, top: 40, width: 440, height: 440, borderRadius: 220, background: 'rgba(255,255,255,0.14)', backdropFilter: 'blur(1px)', border: '16px solid #9AA8B8', boxShadow: `inset 0 0 40px rgba(56,189,248,0.45), 0 0 0 4px ${CY}`, overflow: 'hidden', display: 'flex', alignItems: 'center', justifyContent: 'center'}}>
-            <div style={{transform: `scale(${1 + 0.2 * focus})`, textAlign: 'center', fontWeight: 800, fontSize: 60, color: focus > 0.5 ? RED : 'rgba(255,255,255,0.6)', letterSpacing: -1}}>MALTODEXTRIN</div>
+            <div style={{transform: `scale(${1 + 0.2 * focus})`, textAlign: 'center', fontWeight: 800, fontSize: 42, color: focus > 0.5 ? RED : 'rgba(255,255,255,0.6)', letterSpacing: -1}}>MALTODEXTRIN</div>
           </div>
           <div style={{position: 'absolute', left: 430, top: 400, width: 22, height: 190, borderRadius: 11, background: 'linear-gradient(90deg,#CBD5E1,#64748B)', transform: 'rotate(-42deg)', transformOrigin: '11px 0'}} />
         </div>
@@ -178,7 +178,7 @@ export const SugarTrap: React.FC<P> = ({caps = [], sc = [0, 4, 9, 15, 20, 25.5, 
   };
 
   const s6 = () => {
-    const i = 5, names = ['MALTODEXTRIN', 'LIQUID GLUCOSE', 'FRUIT CONCENTRATE'], st = [0.1, 0.5, 0.68], push = 1 + 0.045 * seg(t, sc[i], d(i));
+    const i = 5, names = ['MALTODEXTRIN', 'LIQUID GLUCOSE', 'FRUIT CONCENTRATE'], st = [0.02, 0.5, 0.68], push = 1 + 0.045 * seg(t, sc[i], d(i));
     return (
       <div style={{position: 'absolute', inset: 0, transform: `scale(${push})`, transformOrigin: '540px 760px'}}>
         {names.map((nm, n) => {
@@ -187,7 +187,7 @@ export const SugarTrap: React.FC<P> = ({caps = [], sc = [0, 4, 9, 15, 20, 25.5, 
             <div key={n} style={{position: 'absolute', left: 60 + (1 - k) * 1000, top: 190 + n * 385 + 4 * Math.sin(t * 2.4 + n), width: 960, height: 340, opacity: k > 0 ? 1 : 0, ...glass()}}>
               <div style={{position: 'absolute', left: 0, right: 0, bottom: -4, height: 8, borderRadius: 4, background: `linear-gradient(90deg,transparent,${CY},transparent)`, opacity: glow}} />
               <div style={{position: 'absolute', left: 50, top: 36}}><Pill bg={RED} size={44} style={{borderRadius: 999}}>0{n + 1}</Pill></div>
-              <div style={{position: 'absolute', left: 50, top: 150, fontSize: 80, fontWeight: 800, color: OBS, letterSpacing: -2}}>{nm}</div>
+              <div style={{position: 'absolute', left: 50, top: 150, fontSize: n === 2 ? 64 : n === 1 ? 72 : 80, fontWeight: 800, color: OBS, letterSpacing: -2}}>{nm}</div>
               <svg width={220} height={260} viewBox="0 0 220 260" style={{position: 'absolute', right: 30, top: 40}}>
                 {n === 0 ? <g><path d="M70 30 L70 100 L30 220 Q25 240 50 240 L170 240 Q195 240 190 220 L150 100 L150 30 Z" fill="rgba(56,189,248,0.12)" stroke={STEEL} strokeWidth={8} /><rect x={55} y={22} width={110} height={16} rx={6} fill={STEEL} /><path d={`M52 ${170 + 6 * Math.sin(t * 4)} Q110 ${150 + 8 * Math.sin(t * 4 + 1)} 168 ${170 + 6 * Math.sin(t * 4)} L188 222 Q192 232 175 232 L45 232 Q28 232 32 222 Z`} fill={CY} opacity={0.6} /></g> : null}
                 {n === 1 ? <g><path d="M90 30 L90 90 L25 215 Q18 240 48 240 L172 240 Q202 240 195 215 L130 90 L130 30 Z" fill="rgba(56,189,248,0.12)" stroke={STEEL} strokeWidth={8} /><rect x={78} y={22} width={64} height={16} rx={6} fill={STEEL} /><path d={`M52 ${176 + 5 * Math.sin(t * 5)} Q110 ${158 + 7 * Math.sin(t * 5 + 1)} 168 ${176 + 5 * Math.sin(t * 5)} L186 222 Q190 232 172 232 L48 232 Q30 232 34 222 Z`} fill={CY} opacity={0.65} /></g> : null}
@@ -202,7 +202,7 @@ export const SugarTrap: React.FC<P> = ({caps = [], sc = [0, 4, 9, 15, 20, 25.5, 
   };
 
   const s7 = () => {
-    const i = 6, split = easeIO(seg(t, sc[i], 0.35)), right = sp(at(i, 0.45)), chk = easeOut(seg(t, at(i, 0.78), 0.14));
+    const i = 6, split = easeIO(seg(t, sc[i], 0.35)), right = sp(at(i, 0.3)), chk = easeOut(seg(t, at(i, 0.78), 0.14));
     const scan = 0.5 + 0.5 * Math.sin((t - at(i, 0.3)) * 2.2);
     return (
       <div style={{position: 'absolute', inset: 0}}>
@@ -265,7 +265,7 @@ export const SugarTrap: React.FC<P> = ({caps = [], sc = [0, 4, 9, 15, 20, 25.5, 
   const cap = caps.find((c) => t >= c.s - 0.02 && t < c.e + 0.18);
   const capLayer = cap ? (
     <div style={{position: 'absolute', left: 65, right: 65, top: 1402, height: 192, display: 'flex', justifyContent: 'center', alignItems: 'center'}}>
-      <div style={{display: 'flex', gap: 16, alignItems: 'center', justifyContent: 'center', width: 950, height: 150, background: darkNow ? 'rgba(11,19,43,0.82)' : 'rgba(255,255,255,0.97)', border: darkNow ? '1.5px solid rgba(255,255,255,0.35)' : '1.5px solid #fff', borderRadius: 24, boxShadow: '0 14px 34px rgba(11,19,43,0.2)'}}>
+      <div style={{display: 'flex', gap: 26, alignItems: 'center', justifyContent: 'center', width: 950, height: 150, background: darkNow ? 'rgba(11,19,43,0.82)' : 'rgba(255,255,255,0.97)', border: darkNow ? '1.5px solid rgba(255,255,255,0.35)' : '1.5px solid #fff', borderRadius: 24, boxShadow: '0 14px 34px rgba(11,19,43,0.2)'}}>
         {cap.words.map((w, i) => {
           const k = w.key ? spring({frame: Math.max(0, (t - w.t) * fps), fps, config: {damping: 12, stiffness: 200, mass: 0.6}}) : 0;
           return <span key={i} style={{fontWeight: w.key ? 800 : 600, fontSize: 68, lineHeight: 1.1, color: w.key ? RED : (darkNow ? '#fff' : OBS), transform: `scale(${w.key ? 1 + 0.06 * Math.min(1, k) : 1})`, textShadow: darkNow && w.key ? '0 0 20px rgba(230,57,70,0.5)' : 'none'}}>{w.w}</span>;
