@@ -111,7 +111,7 @@ export const SugarTrap: React.FC<P> = ({caps = [], sc = [0, 4, 9, 15, 20, 25.5, 
   const s3 = () => {
     const i = 2, spin = easeIO(seg(t, sc[i] - 0.1, 0.9)), pk = 1 - spin;
     const lx = 200 + 240 * easeOut(seg(t, at(i, 0.18), 0.28)), ly = 330 + 360 * easeOut(seg(t, at(i, 0.18), 0.28)) + 6 * Math.sin(t * 2.2);
-    const focus = easeOut(seg(t, at(i, 0.36), 0.12)), stamp = seg(t, at(i, 0.58), 0.1);
+    const focus = easeOut(seg(t, at(i, 0.74), 0.08)), stamp = seg(t, at(i, 0.88), 0.06);
     const zoom = 1 + 0.05 * seg(t, sc[i], d(i));
     return (
       <div style={{position: 'absolute', inset: 0, transform: `scale(${zoom})`, transformOrigin: '540px 760px'}}>
@@ -156,8 +156,8 @@ export const SugarTrap: React.FC<P> = ({caps = [], sc = [0, 4, 9, 15, 20, 25.5, 
   };
 
   const s5 = () => {
-    const i = 4, top = sp(sc[i] + 0.05), beam = easeOut(seg(t, at(i, 0.24), 0.18)), low = sp(at(i, 0.46)), stamp = seg(t, at(i, 0.74), 0.1);
-    const m = seg(t, at(i, 0.52), 0.22), valTxt = t < at(i, 0.52) ? '0.49g' : m < 0.5 ? '0.2g' : '0g';
+    const i = 4, top = sp(sc[i] + 0.05), beam = easeOut(seg(t, at(i, 0.3), 0.14)), low = sp(at(i, 0.5)), stamp = seg(t, at(i, 0.9), 0.06);
+    const m = seg(t, at(i, 0.78), 0.1), valTxt = t < at(i, 0.78) ? '0.49g' : m < 0.5 ? '0.2g' : '0g';
     const tilt = 2 - 3 * seg(t, sc[i], d(i));
     return (
       <div style={{position: 'absolute', inset: 0, transform: `perspective(1600px) rotateX(${tilt}deg)`}}>
@@ -178,7 +178,7 @@ export const SugarTrap: React.FC<P> = ({caps = [], sc = [0, 4, 9, 15, 20, 25.5, 
   };
 
   const s6 = () => {
-    const i = 5, names = ['MALTODEXTRIN', 'LIQUID GLUCOSE', 'FRUIT CONCENTRATE'], st = [0.03, 0.34, 0.65], push = 1 + 0.045 * seg(t, sc[i], d(i));
+    const i = 5, names = ['MALTODEXTRIN', 'LIQUID GLUCOSE', 'FRUIT CONCENTRATE'], st = [0.1, 0.5, 0.68], push = 1 + 0.045 * seg(t, sc[i], d(i));
     return (
       <div style={{position: 'absolute', inset: 0, transform: `scale(${push})`, transformOrigin: '540px 760px'}}>
         {names.map((nm, n) => {
@@ -202,7 +202,7 @@ export const SugarTrap: React.FC<P> = ({caps = [], sc = [0, 4, 9, 15, 20, 25.5, 
   };
 
   const s7 = () => {
-    const i = 6, split = easeIO(seg(t, sc[i], 0.35)), right = sp(at(i, 0.22)), chk = easeOut(seg(t, at(i, 0.7), 0.2));
+    const i = 6, split = easeIO(seg(t, sc[i], 0.35)), right = sp(at(i, 0.45)), chk = easeOut(seg(t, at(i, 0.78), 0.14));
     const scan = 0.5 + 0.5 * Math.sin((t - at(i, 0.3)) * 2.2);
     return (
       <div style={{position: 'absolute', inset: 0}}>
@@ -223,7 +223,7 @@ export const SugarTrap: React.FC<P> = ({caps = [], sc = [0, 4, 9, 15, 20, 25.5, 
   };
 
   const s8 = () => {
-    const i = 7, card = sp(at(i, 0.14), {damping: 12, stiffness: 130, mass: 0.8}), btn = sp(at(i, 0.5)), tap = at(i, 0.74), p = seg(t, tap, 0.4);
+    const i = 7, card = sp(at(i, 0.14), {damping: 12, stiffness: 130, mass: 0.8}), btn = sp(at(i, 0.55)), tap = at(i, 0.85), p = seg(t, tap, 0.4);
     const ex = -((t * 140) % 540), ecg = 'M0 60 L120 60 L150 60 L170 20 L195 100 L215 60 L330 60 L360 60 L380 30 L405 90 L425 60 L540 60';
     return (
       <div style={{position: 'absolute', inset: 0, opacity: 1 - 0.9 * seg(t, sc[8] - 0.35, 0.35)}}>
