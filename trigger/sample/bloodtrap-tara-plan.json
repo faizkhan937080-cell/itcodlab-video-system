@@ -1,0 +1,1503 @@
+{
+ "title": "The NORMAL blood report trap (Hinglish, Tara voice, Integrity Hospital)",
+ "fps": 30,
+ "orientation": "portrait",
+ "width": 1080,
+ "height": 1920,
+ "scenes": [
+  {
+   "id": "s1",
+   "duration_s": 50.9,
+   "template": "bloodtrap",
+   "props": {
+    "caps": [
+     {
+      "s": 0.1,
+      "e": 1.103,
+      "words": [
+       {
+        "w": "Aapki",
+        "key": false,
+        "t": 0.1
+       },
+       {
+        "w": "blood",
+        "key": false,
+        "t": 0.434
+       },
+       {
+        "w": "sugar",
+        "key": false,
+        "t": 0.769
+       }
+      ]
+     },
+     {
+      "s": 1.103,
+      "e": 2.163,
+      "words": [
+       {
+        "w": "report",
+        "key": false,
+        "t": 1.103
+       },
+       {
+        "w": "NORMAL",
+        "key": true,
+        "t": 1.494
+       },
+       {
+        "w": "aayi",
+        "key": false,
+        "t": 1.884
+       }
+      ]
+     },
+     {
+      "s": 2.163,
+      "e": 2.887,
+      "words": [
+       {
+        "w": "hai",
+        "key": false,
+        "t": 2.163
+       },
+       {
+        "w": "phir",
+        "key": false,
+        "t": 2.386
+       },
+       {
+        "w": "bhi",
+        "key": false,
+        "t": 2.664
+       }
+      ]
+     },
+     {
+      "s": 2.887,
+      "e": 5.059,
+      "words": [
+       {
+        "w": "aap",
+        "key": false,
+        "t": 2.887
+       },
+       {
+        "w": "KHATRE",
+        "key": true,
+        "t": 4.39
+       },
+       {
+        "w": "mein",
+        "key": false,
+        "t": 4.781
+       }
+      ]
+     },
+     {
+      "s": 5.059,
+      "e": 5.84,
+      "words": [
+       {
+        "w": "ho",
+        "key": false,
+        "t": 5.059
+       },
+       {
+        "w": "sakte",
+        "key": false,
+        "t": 5.227
+       },
+       {
+        "w": "hain",
+        "key": false,
+        "t": 5.561
+       }
+      ]
+     },
+     {
+      "s": 6.56,
+      "e": 7.679,
+      "words": [
+       {
+        "w": "Subah",
+        "key": false,
+        "t": 6.56
+       },
+       {
+        "w": "khaali",
+        "key": false,
+        "t": 6.955
+       },
+       {
+        "w": "pet",
+        "key": false,
+        "t": 7.416
+       }
+      ]
+     },
+     {
+      "s": 7.679,
+      "e": 9.362,
+      "words": [
+       {
+        "w": "FASTING",
+        "key": true,
+        "t": 7.679
+       },
+       {
+        "w": "test",
+        "key": false,
+        "t": 8.206
+       },
+       {
+        "w": "karwaya",
+        "key": false,
+        "t": 8.535
+       }
+      ]
+     },
+     {
+      "s": 9.362,
+      "e": 10.284,
+      "words": [
+       {
+        "w": "score",
+        "key": false,
+        "t": 9.362
+       },
+       {
+        "w": "98",
+        "key": true,
+        "t": 9.757
+       },
+       {
+        "w": "aaya",
+        "key": false,
+        "t": 9.955
+       }
+      ]
+     },
+     {
+      "s": 10.284,
+      "e": 11.677,
+      "words": [
+       {
+        "w": "aur",
+        "key": false,
+        "t": 10.284
+       },
+       {
+        "w": "aapne",
+        "key": false,
+        "t": 10.547
+       },
+       {
+        "w": "socha",
+        "key": false,
+        "t": 11.282
+       }
+      ]
+     },
+     {
+      "s": 11.677,
+      "e": 12.797,
+      "words": [
+       {
+        "w": "SAB",
+        "key": true,
+        "t": 11.677
+       },
+       {
+        "w": "BILKUL",
+        "key": true,
+        "t": 11.941
+       },
+       {
+        "w": "theek",
+        "key": false,
+        "t": 12.402
+       }
+      ]
+     },
+     {
+      "s": 12.797,
+      "e": 13.06,
+      "words": [
+       {
+        "w": "hai",
+        "key": false,
+        "t": 12.797
+       }
+      ]
+     },
+     {
+      "s": 13.46,
+      "e": 14.229,
+      "words": [
+       {
+        "w": "Par",
+        "key": false,
+        "t": 13.46
+       },
+       {
+        "w": "yeh",
+        "key": false,
+        "t": 13.74
+       },
+       {
+        "w": "ek",
+        "key": false,
+        "t": 14.02
+       }
+      ]
+     },
+     {
+      "s": 14.229,
+      "e": 15.488,
+      "words": [
+       {
+        "w": "bada",
+        "key": false,
+        "t": 14.229
+       },
+       {
+        "w": "ILLUSION",
+        "key": true,
+        "t": 14.579
+       },
+       {
+        "w": "hai",
+        "key": false,
+        "t": 15.209
+       }
+      ]
+     },
+     {
+      "s": 15.488,
+      "e": 17.147,
+      "words": [
+       {
+        "w": "Fasting",
+        "key": false,
+        "t": 15.488
+       },
+       {
+        "w": "test",
+        "key": false,
+        "t": 16.448
+       },
+       {
+        "w": "sirf",
+        "key": false,
+        "t": 16.797
+       }
+      ]
+     },
+     {
+      "s": 17.147,
+      "e": 17.986,
+      "words": [
+       {
+        "w": "ek",
+        "key": false,
+        "t": 17.147
+       },
+       {
+        "w": "subah",
+        "key": false,
+        "t": 17.357
+       },
+       {
+        "w": "ki",
+        "key": false,
+        "t": 17.777
+       }
+      ]
+     },
+     {
+      "s": 17.986,
+      "e": 19.695,
+      "words": [
+       {
+        "w": "PHOTO",
+        "key": true,
+        "t": 17.986
+       },
+       {
+        "w": "dikhata",
+        "key": false,
+        "t": 18.406
+       },
+       {
+        "w": "hai",
+        "key": false,
+        "t": 18.966
+       }
+      ]
+     },
+     {
+      "s": 19.695,
+      "e": 20.814,
+      "words": [
+       {
+        "w": "jabki",
+        "key": false,
+        "t": 19.695
+       },
+       {
+        "w": "asli",
+        "key": false,
+        "t": 20.115
+       },
+       {
+        "w": "sach",
+        "key": false,
+        "t": 20.465
+       }
+      ]
+     },
+     {
+      "s": 20.814,
+      "e": 21.934,
+      "words": [
+       {
+        "w": "chhupa",
+        "key": false,
+        "t": 20.814
+       },
+       {
+        "w": "hota",
+        "key": false,
+        "t": 21.304
+       },
+       {
+        "w": "hai",
+        "key": false,
+        "t": 21.654
+       }
+      ]
+     },
+     {
+      "s": 21.934,
+      "e": 23.053,
+      "words": [
+       {
+        "w": "HbA1c",
+        "key": true,
+        "t": 21.934
+       },
+       {
+        "w": "test",
+        "key": false,
+        "t": 22.353
+       },
+       {
+        "w": "mein",
+        "key": false,
+        "t": 22.703
+       }
+      ]
+     },
+     {
+      "s": 23.053,
+      "e": 24.102,
+      "words": [
+       {
+        "w": "jo",
+        "key": false,
+        "t": 23.053
+       },
+       {
+        "w": "aapke",
+        "key": false,
+        "t": 23.262
+       },
+       {
+        "w": "poore",
+        "key": false,
+        "t": 23.682
+       }
+      ]
+     },
+     {
+      "s": 24.102,
+      "e": 24.801,
+      "words": [
+       {
+        "w": "90",
+        "key": true,
+        "t": 24.102
+       },
+       {
+        "w": "DIN",
+        "key": true,
+        "t": 24.311
+       },
+       {
+        "w": "ki",
+        "key": false,
+        "t": 24.591
+       }
+      ]
+     },
+     {
+      "s": 24.801,
+      "e": 26.06,
+      "words": [
+       {
+        "w": "MOVIE",
+        "key": true,
+        "t": 24.801
+       },
+       {
+        "w": "dikhata",
+        "key": false,
+        "t": 25.221
+       },
+       {
+        "w": "hai",
+        "key": false,
+        "t": 25.78
+       }
+      ]
+     },
+     {
+      "s": 26.46,
+      "e": 27.288,
+      "words": [
+       {
+        "w": "Ek",
+        "key": false,
+        "t": 26.46
+       },
+       {
+        "w": "din",
+        "key": false,
+        "t": 26.651
+       },
+       {
+        "w": "halka",
+        "key": false,
+        "t": 26.906
+       }
+      ]
+     },
+     {
+      "s": 27.288,
+      "e": 28.244,
+      "words": [
+       {
+        "w": "khaana",
+        "key": false,
+        "t": 27.288
+       },
+       {
+        "w": "kha",
+        "key": false,
+        "t": 27.734
+       },
+       {
+        "w": "kar",
+        "key": false,
+        "t": 27.989
+       }
+      ]
+     },
+     {
+      "s": 28.244,
+      "e": 29.39,
+      "words": [
+       {
+        "w": "Fasting",
+        "key": false,
+        "t": 28.244
+       },
+       {
+        "w": "score",
+        "key": false,
+        "t": 28.753
+       },
+       {
+        "w": "toh",
+        "key": false,
+        "t": 29.135
+       }
+      ]
+     },
+     {
+      "s": 29.39,
+      "e": 30.789,
+      "words": [
+       {
+        "w": "NORMAL",
+        "key": true,
+        "t": 29.39
+       },
+       {
+        "w": "aa",
+        "key": false,
+        "t": 29.836
+       },
+       {
+        "w": "sakta",
+        "key": false,
+        "t": 30.407
+       }
+      ]
+     },
+     {
+      "s": 30.789,
+      "e": 31.426,
+      "words": [
+       {
+        "w": "hai",
+        "key": false,
+        "t": 30.789
+       },
+       {
+        "w": "par",
+        "key": false,
+        "t": 31.044
+       },
+       {
+        "w": "3",
+        "key": false,
+        "t": 31.299
+       }
+      ]
+     },
+     {
+      "s": 31.426,
+      "e": 32.919,
+      "words": [
+       {
+        "w": "mahine",
+        "key": false,
+        "t": 31.426
+       },
+       {
+        "w": "ke",
+        "key": false,
+        "t": 31.872
+       },
+       {
+        "w": "SILENT",
+        "key": true,
+        "t": 32.063
+       }
+      ]
+     },
+     {
+      "s": 32.919,
+      "e": 34.066,
+      "words": [
+       {
+        "w": "SPIKES",
+        "key": true,
+        "t": 32.919
+       },
+       {
+        "w": "sirf",
+        "key": false,
+        "t": 33.365
+       },
+       {
+        "w": "HbA1c",
+        "key": true,
+        "t": 33.683
+       }
+      ]
+     },
+     {
+      "s": 34.066,
+      "e": 34.83,
+      "words": [
+       {
+        "w": "pakadta",
+        "key": false,
+        "t": 34.066
+       },
+       {
+        "w": "hai",
+        "key": false,
+        "t": 34.575
+       }
+      ]
+     },
+     {
+      "s": 35.23,
+      "e": 35.997,
+      "words": [
+       {
+        "w": "Agar",
+        "key": false,
+        "t": 35.23
+       },
+       {
+        "w": "khane",
+        "key": false,
+        "t": 35.504
+       },
+       {
+        "w": "ke",
+        "key": false,
+        "t": 35.832
+       }
+      ]
+     },
+     {
+      "s": 35.997,
+      "e": 36.928,
+      "words": [
+       {
+        "w": "baad",
+        "key": false,
+        "t": 35.997
+       },
+       {
+        "w": "BHARI",
+        "key": true,
+        "t": 36.271
+       },
+       {
+        "w": "NEEND",
+        "key": true,
+        "t": 36.599
+       }
+      ]
+     },
+     {
+      "s": 36.928,
+      "e": 37.804,
+      "words": [
+       {
+        "w": "aati",
+        "key": false,
+        "t": 36.928
+       },
+       {
+        "w": "hai",
+        "key": false,
+        "t": 37.202
+       },
+       {
+        "w": "gardan",
+        "key": false,
+        "t": 37.421
+       }
+      ]
+     },
+     {
+      "s": 37.804,
+      "e": 38.79,
+      "words": [
+       {
+        "w": "par",
+        "key": false,
+        "t": 37.804
+       },
+       {
+        "w": "KAALA-PAN",
+        "key": true,
+        "t": 38.023
+       },
+       {
+        "w": "hai",
+        "key": false,
+        "t": 38.571
+       }
+      ]
+     },
+     {
+      "s": 38.79,
+      "e": 39.707,
+      "words": [
+       {
+        "w": "ya",
+        "key": false,
+        "t": 38.79
+       },
+       {
+        "w": "pet",
+        "key": false,
+        "t": 38.954
+       },
+       {
+        "w": "ki",
+        "key": false,
+        "t": 39.543
+       }
+      ]
+     },
+     {
+      "s": 39.707,
+      "e": 40.584,
+      "words": [
+       {
+        "w": "CHARBI",
+        "key": true,
+        "t": 39.707
+       },
+       {
+        "w": "kam",
+        "key": false,
+        "t": 40.091
+       },
+       {
+        "w": "nahi",
+        "key": false,
+        "t": 40.31
+       }
+      ]
+     },
+     {
+      "s": 40.584,
+      "e": 41.241,
+      "words": [
+       {
+        "w": "ho",
+        "key": false,
+        "t": 40.584
+       },
+       {
+        "w": "rahi",
+        "key": false,
+        "t": 40.748
+       },
+       {
+        "w": "toh",
+        "key": false,
+        "t": 41.022
+       }
+      ]
+     },
+     {
+      "s": 41.241,
+      "e": 42.656,
+      "words": [
+       {
+        "w": "yeh",
+        "key": false,
+        "t": 41.241
+       },
+       {
+        "w": "SILENT",
+        "key": true,
+        "t": 41.78
+       },
+       {
+        "w": "WARNINGS",
+        "key": true,
+        "t": 42.163
+       }
+      ]
+     },
+     {
+      "s": 42.656,
+      "e": 42.93,
+      "words": [
+       {
+        "w": "hain",
+        "key": false,
+        "t": 42.656
+       }
+      ]
+     },
+     {
+      "s": 43.36,
+      "e": 44.145,
+      "words": [
+       {
+        "w": "Sirf",
+        "key": false,
+        "t": 43.36
+       },
+       {
+        "w": "ek",
+        "key": false,
+        "t": 43.622
+       },
+       {
+        "w": "normal",
+        "key": false,
+        "t": 43.779
+       }
+      ]
+     },
+     {
+      "s": 44.145,
+      "e": 45.14,
+      "words": [
+       {
+        "w": "report",
+        "key": false,
+        "t": 44.145
+       },
+       {
+        "w": "par",
+        "key": false,
+        "t": 44.512
+       },
+       {
+        "w": "BHAROSA",
+        "key": true,
+        "t": 44.721
+       }
+      ]
+     },
+     {
+      "s": 45.14,
+      "e": 46.315,
+      "words": [
+       {
+        "w": "MAT",
+        "key": true,
+        "t": 45.14
+       },
+       {
+        "w": "KARNA",
+        "key": true,
+        "t": 45.349
+       },
+       {
+        "w": "Aise",
+        "key": false,
+        "t": 46.053
+       }
+      ]
+     },
+     {
+      "s": 46.315,
+      "e": 47.205,
+      "words": [
+       {
+        "w": "hi",
+        "key": false,
+        "t": 46.315
+       },
+       {
+        "w": "doctor-backed",
+        "key": false,
+        "t": 46.472
+       }
+      ]
+     },
+     {
+      "s": 47.205,
+      "e": 48.042,
+      "words": [
+       {
+        "w": "health",
+        "key": false,
+        "t": 47.205
+       },
+       {
+        "w": "facts",
+        "key": false,
+        "t": 47.571
+       },
+       {
+        "w": "ke",
+        "key": false,
+        "t": 47.885
+       }
+      ]
+     },
+     {
+      "s": 48.042,
+      "e": 49.089,
+      "words": [
+       {
+        "w": "liye",
+        "key": false,
+        "t": 48.042
+       },
+       {
+        "w": "abhi",
+        "key": false,
+        "t": 48.304
+       },
+       {
+        "w": "INTEGRITY",
+        "key": true,
+        "t": 48.566
+       }
+      ]
+     },
+     {
+      "s": 49.089,
+      "e": 50.084,
+      "words": [
+       {
+        "w": "HOSPITAL",
+        "key": true,
+        "t": 49.089
+       },
+       {
+        "w": "ko",
+        "key": false,
+        "t": 49.56
+       },
+       {
+        "w": "FOLLOW",
+        "key": true,
+        "t": 49.717
+       }
+      ]
+     },
+     {
+      "s": 50.084,
+      "e": 50.45,
+      "words": [
+       {
+        "w": "karein",
+        "key": false,
+        "t": 50.084
+       }
+      ]
+     }
+    ],
+    "sc": [
+     0.0,
+     6.4,
+     13.3,
+     26.3,
+     35.1,
+     43.2,
+     50.9
+    ],
+    "logo": "assets/library/logos/integrity.png"
+   },
+   "transition_in": {
+    "type": "cut"
+   }
+  }
+ ],
+ "captions": [],
+ "audio": [
+  {
+   "src": "assets/library/voice/bloodtrap-tara.mp3",
+   "at_s": 0.0,
+   "trim_start_s": 0.0,
+   "duration_s": 50.678,
+   "role": "voice",
+   "volume": 1.0,
+   "fade_in_s": 0.01,
+   "fade_out_s": 0.15
+  },
+  {
+   "src": "assets/library/music/groove-143.mp3",
+   "at_s": 0,
+   "duration_s": 50.9,
+   "role": "music",
+   "volume": 0.09,
+   "fade_in_s": 0.2,
+   "fade_out_s": 0.6,
+   "duck": [
+    {
+     "from_s": 0.1,
+     "to_s": 2.96,
+     "gain": 0.55
+    },
+    {
+     "from_s": 4.24,
+     "to_s": 5.84,
+     "gain": 0.55
+    },
+    {
+     "from_s": 6.56,
+     "to_s": 9.04,
+     "gain": 0.55
+    },
+    {
+     "from_s": 9.34,
+     "to_s": 10.62,
+     "gain": 0.55
+    },
+    {
+     "from_s": 10.96,
+     "to_s": 13.06,
+     "gain": 0.55
+    },
+    {
+     "from_s": 13.46,
+     "to_s": 15.82,
+     "gain": 0.55
+    },
+    {
+     "from_s": 16.22,
+     "to_s": 18.99,
+     "gain": 0.55
+    },
+    {
+     "from_s": 19.44,
+     "to_s": 26.06,
+     "gain": 0.55
+    },
+    {
+     "from_s": 26.46,
+     "to_s": 29.84,
+     "gain": 0.55
+    },
+    {
+     "from_s": 30.22,
+     "to_s": 32.45,
+     "gain": 0.55
+    },
+    {
+     "from_s": 32.86,
+     "to_s": 34.83,
+     "gain": 0.55
+    },
+    {
+     "from_s": 35.23,
+     "to_s": 39.1,
+     "gain": 0.55
+    },
+    {
+     "from_s": 39.47,
+     "to_s": 41.26,
+     "gain": 0.55
+    },
+    {
+     "from_s": 41.58,
+     "to_s": 42.93,
+     "gain": 0.55
+    },
+    {
+     "from_s": 43.36,
+     "to_s": 45.63,
+     "gain": 0.55
+    },
+    {
+     "from_s": 46.02,
+     "to_s": 50.45,
+     "gain": 0.55
+    },
+    {
+     "from_s": 43.2,
+     "to_s": 43.8,
+     "gain": 0.0
+    }
+   ]
+  },
+  {
+   "src": "assets/library/sfx/softpop.wav",
+   "at_s": 0.1,
+   "duration_s": 0.8,
+   "role": "sfx",
+   "volume": 0.3
+  },
+  {
+   "src": "assets/library/sfx/ding.wav",
+   "at_s": 0.64,
+   "duration_s": 0.8,
+   "role": "sfx",
+   "volume": 0.25
+  },
+  {
+   "src": "assets/library/sfx/swish.wav",
+   "at_s": 4.096,
+   "duration_s": 0.5,
+   "role": "sfx",
+   "volume": 0.3
+  },
+  {
+   "src": "assets/library/sfx/boom.wav",
+   "at_s": 4.224,
+   "duration_s": 0.8,
+   "role": "sfx",
+   "volume": 0.22
+  },
+  {
+   "src": "assets/library/sfx/whoosh.wav",
+   "at_s": 6.35,
+   "duration_s": 0.6,
+   "role": "sfx",
+   "volume": 0.3
+  },
+  {
+   "src": "assets/library/sfx/tick.wav",
+   "at_s": 6.952,
+   "duration_s": 0.1,
+   "role": "sfx",
+   "volume": 0.14
+  },
+  {
+   "src": "assets/library/sfx/tick.wav",
+   "at_s": 7.012,
+   "duration_s": 0.1,
+   "role": "sfx",
+   "volume": 0.14
+  },
+  {
+   "src": "assets/library/sfx/tick.wav",
+   "at_s": 7.072,
+   "duration_s": 0.1,
+   "role": "sfx",
+   "volume": 0.14
+  },
+  {
+   "src": "assets/library/sfx/tick.wav",
+   "at_s": 7.132,
+   "duration_s": 0.1,
+   "role": "sfx",
+   "volume": 0.14
+  },
+  {
+   "src": "assets/library/sfx/tick.wav",
+   "at_s": 7.192,
+   "duration_s": 0.1,
+   "role": "sfx",
+   "volume": 0.14
+  },
+  {
+   "src": "assets/library/sfx/tick.wav",
+   "at_s": 7.252,
+   "duration_s": 0.1,
+   "role": "sfx",
+   "volume": 0.14
+  },
+  {
+   "src": "assets/library/sfx/tick.wav",
+   "at_s": 7.312,
+   "duration_s": 0.1,
+   "role": "sfx",
+   "volume": 0.14
+  },
+  {
+   "src": "assets/library/sfx/tick.wav",
+   "at_s": 7.372,
+   "duration_s": 0.1,
+   "role": "sfx",
+   "volume": 0.14
+  },
+  {
+   "src": "assets/library/sfx/chime.wav",
+   "at_s": 9.988,
+   "duration_s": 0.8,
+   "role": "sfx",
+   "volume": 0.3
+  },
+  {
+   "src": "assets/library/sfx/softpop.wav",
+   "at_s": 8.815,
+   "duration_s": 0.8,
+   "role": "sfx",
+   "volume": 0.25
+  },
+  {
+   "src": "assets/library/sfx/swish.wav",
+   "at_s": 13.25,
+   "duration_s": 0.5,
+   "role": "sfx",
+   "volume": 0.3
+  },
+  {
+   "src": "assets/library/sfx/hit.wav",
+   "at_s": 15.9,
+   "duration_s": 0.5,
+   "role": "sfx",
+   "volume": 0.4
+  },
+  {
+   "src": "assets/library/sfx/boom.wav",
+   "at_s": 15.9,
+   "duration_s": 1.0,
+   "role": "sfx",
+   "volume": 0.4
+  },
+  {
+   "src": "assets/library/sfx/whoosh.wav",
+   "at_s": 18.5,
+   "duration_s": 0.6,
+   "role": "sfx",
+   "volume": 0.28
+  },
+  {
+   "src": "assets/library/sfx/tick.wav",
+   "at_s": 21.36,
+   "duration_s": 0.1,
+   "role": "sfx",
+   "volume": 0.12
+  },
+  {
+   "src": "assets/library/sfx/tick.wav",
+   "at_s": 21.64,
+   "duration_s": 0.1,
+   "role": "sfx",
+   "volume": 0.12
+  },
+  {
+   "src": "assets/library/sfx/tick.wav",
+   "at_s": 21.92,
+   "duration_s": 0.1,
+   "role": "sfx",
+   "volume": 0.12
+  },
+  {
+   "src": "assets/library/sfx/tick.wav",
+   "at_s": 22.2,
+   "duration_s": 0.1,
+   "role": "sfx",
+   "volume": 0.12
+  },
+  {
+   "src": "assets/library/sfx/tick.wav",
+   "at_s": 22.48,
+   "duration_s": 0.1,
+   "role": "sfx",
+   "volume": 0.12
+  },
+  {
+   "src": "assets/library/sfx/tick.wav",
+   "at_s": 22.76,
+   "duration_s": 0.1,
+   "role": "sfx",
+   "volume": 0.12
+  },
+  {
+   "src": "assets/library/sfx/tick.wav",
+   "at_s": 23.04,
+   "duration_s": 0.1,
+   "role": "sfx",
+   "volume": 0.12
+  },
+  {
+   "src": "assets/library/sfx/tick.wav",
+   "at_s": 23.32,
+   "duration_s": 0.1,
+   "role": "sfx",
+   "volume": 0.12
+  },
+  {
+   "src": "assets/library/sfx/tick.wav",
+   "at_s": 23.6,
+   "duration_s": 0.1,
+   "role": "sfx",
+   "volume": 0.12
+  },
+  {
+   "src": "assets/library/sfx/tick.wav",
+   "at_s": 23.88,
+   "duration_s": 0.1,
+   "role": "sfx",
+   "volume": 0.12
+  },
+  {
+   "src": "assets/library/sfx/tick.wav",
+   "at_s": 24.16,
+   "duration_s": 0.1,
+   "role": "sfx",
+   "volume": 0.12
+  },
+  {
+   "src": "assets/library/sfx/tick.wav",
+   "at_s": 24.44,
+   "duration_s": 0.1,
+   "role": "sfx",
+   "volume": 0.12
+  },
+  {
+   "src": "assets/library/sfx/tick.wav",
+   "at_s": 24.72,
+   "duration_s": 0.1,
+   "role": "sfx",
+   "volume": 0.12
+  },
+  {
+   "src": "assets/library/sfx/tick.wav",
+   "at_s": 25.0,
+   "duration_s": 0.1,
+   "role": "sfx",
+   "volume": 0.12
+  },
+  {
+   "src": "assets/library/sfx/softpop.wav",
+   "at_s": 23.44,
+   "duration_s": 0.8,
+   "role": "sfx",
+   "volume": 0.28
+  },
+  {
+   "src": "assets/library/sfx/whoosh.wav",
+   "at_s": 26.25,
+   "duration_s": 0.6,
+   "role": "sfx",
+   "volume": 0.3
+  },
+  {
+   "src": "assets/library/sfx/softpop.wav",
+   "at_s": 26.4,
+   "duration_s": 0.8,
+   "role": "sfx",
+   "volume": 0.25
+  },
+  {
+   "src": "assets/library/sfx/softpop.wav",
+   "at_s": 29.82,
+   "duration_s": 0.8,
+   "role": "sfx",
+   "volume": 0.25
+  },
+  {
+   "src": "assets/library/sfx/ding.wav",
+   "at_s": 31.58,
+   "duration_s": 0.8,
+   "role": "sfx",
+   "volume": 0.28
+  },
+  {
+   "src": "assets/library/sfx/ding.wav",
+   "at_s": 32.372,
+   "duration_s": 0.8,
+   "role": "sfx",
+   "volume": 0.28
+  },
+  {
+   "src": "assets/library/sfx/ding.wav",
+   "at_s": 33.164,
+   "duration_s": 0.8,
+   "role": "sfx",
+   "volume": 0.28
+  },
+  {
+   "src": "assets/library/sfx/tick.wav",
+   "at_s": 30.7,
+   "duration_s": 0.1,
+   "role": "sfx",
+   "volume": 0.12
+  },
+  {
+   "src": "assets/library/sfx/tick.wav",
+   "at_s": 30.8,
+   "duration_s": 0.1,
+   "role": "sfx",
+   "volume": 0.12
+  },
+  {
+   "src": "assets/library/sfx/tick.wav",
+   "at_s": 30.9,
+   "duration_s": 0.1,
+   "role": "sfx",
+   "volume": 0.12
+  },
+  {
+   "src": "assets/library/sfx/tick.wav",
+   "at_s": 31.0,
+   "duration_s": 0.1,
+   "role": "sfx",
+   "volume": 0.12
+  },
+  {
+   "src": "assets/library/sfx/tick.wav",
+   "at_s": 31.1,
+   "duration_s": 0.1,
+   "role": "sfx",
+   "volume": 0.12
+  },
+  {
+   "src": "assets/library/sfx/tick.wav",
+   "at_s": 31.2,
+   "duration_s": 0.1,
+   "role": "sfx",
+   "volume": 0.12
+  },
+  {
+   "src": "assets/library/sfx/tick.wav",
+   "at_s": 31.3,
+   "duration_s": 0.1,
+   "role": "sfx",
+   "volume": 0.12
+  },
+  {
+   "src": "assets/library/sfx/tick.wav",
+   "at_s": 31.4,
+   "duration_s": 0.1,
+   "role": "sfx",
+   "volume": 0.12
+  },
+  {
+   "src": "assets/library/sfx/tick.wav",
+   "at_s": 31.5,
+   "duration_s": 0.1,
+   "role": "sfx",
+   "volume": 0.12
+  },
+  {
+   "src": "assets/library/sfx/tick.wav",
+   "at_s": 31.6,
+   "duration_s": 0.1,
+   "role": "sfx",
+   "volume": 0.12
+  },
+  {
+   "src": "assets/library/sfx/swish.wav",
+   "at_s": 35.1,
+   "duration_s": 0.5,
+   "role": "sfx",
+   "volume": 0.3
+  },
+  {
+   "src": "assets/library/sfx/swish.wav",
+   "at_s": 39.312,
+   "duration_s": 0.5,
+   "role": "sfx",
+   "volume": 0.3
+  },
+  {
+   "src": "assets/library/sfx/swish.wav",
+   "at_s": 41.499,
+   "duration_s": 0.5,
+   "role": "sfx",
+   "volume": 0.3
+  },
+  {
+   "src": "assets/library/sfx/tick.wav",
+   "at_s": 36.72,
+   "duration_s": 0.1,
+   "role": "sfx",
+   "volume": 0.2
+  },
+  {
+   "src": "assets/library/sfx/tick.wav",
+   "at_s": 40.284,
+   "duration_s": 0.1,
+   "role": "sfx",
+   "volume": 0.2
+  },
+  {
+   "src": "assets/library/sfx/whoosh.wav",
+   "at_s": 43.1,
+   "duration_s": 0.6,
+   "role": "sfx",
+   "volume": 0.3
+  },
+  {
+   "src": "assets/library/sfx/softpop.wav",
+   "at_s": 47.05,
+   "duration_s": 0.8,
+   "role": "sfx",
+   "volume": 0.25
+  },
+  {
+   "src": "assets/library/sfx/chime.wav",
+   "at_s": 49.764,
+   "duration_s": 0.8,
+   "role": "sfx",
+   "volume": 0.32
+  },
+  {
+   "src": "assets/library/sfx/tick.wav",
+   "at_s": 49.514,
+   "duration_s": 0.1,
+   "role": "sfx",
+   "volume": 0.3
+  }
+ ],
+ "audio_target_lufs": -14,
+ "vignette": 0.0,
+ "grain": false
+}
