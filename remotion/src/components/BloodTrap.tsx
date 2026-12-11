@@ -215,7 +215,7 @@ export const BloodTrap: React.FC<P> = ({caps = [], sc = [0, 5.8, 12.8, 26, 34.9,
 
   // ---------- scene 6: brand card + follow ----------
   const s6 = () => {
-    const i = 5, shield = sp(sc[i] + 0.05), card = sp(at(i, 0.18), {damping: 12, stiffness: 130, mass: 0.8}), btn = sp(at(i, 0.5)), tap = at(i, 0.82), done = t >= tap + 0.25;
+    const i = 5, shield = sp(sc[i] + 0.05), card = sp(at(i, 0.08), {damping: 12, stiffness: 130, mass: 0.8}), btn = sp(at(i, 0.5)), tap = at(i, 0.82), done = t >= tap + 0.25;
     const zoom = 1 + 0.04 * seg(t, sc[i], d(i));
     return (
       <div style={{position: 'absolute', inset: 0, transform: `scale(${zoom})`, transformOrigin: '540px 760px'}}>
@@ -224,7 +224,7 @@ export const BloodTrap: React.FC<P> = ({caps = [], sc = [0, 5.8, 12.8, 26, 34.9,
         </div>
         <div style={{position: 'absolute', left: 78, top: 430 + (1 - card) * 500 + bob(2), width: 924, height: 600, opacity: card, transform: `scale(${beat})`, ...glass({borderRadius: 50, boxShadow: '0 0 90px rgba(14,165,233,0.30), 0 30px 70px rgba(10,25,47,0.18)'})}}>
           <div style={{position: 'absolute', left: 82, top: 36, width: 760, height: 330, borderRadius: 28, overflow: 'hidden', background: '#fff', display: 'flex', alignItems: 'center', justifyContent: 'center'}}>
-            <Img src={staticFile(logo)} style={{maxWidth: 740, maxHeight: 300, width: 'auto', height: 'auto', objectFit: 'contain'}} />
+            <Img src={staticFile(logo)} style={{width: 720, height: 'auto'}} />
             <div style={{position: 'absolute', top: 0, bottom: 0, left: `${(((t - at(i, 0.3)) * 0.7) % 1.5 - 0.25) * 100}%`, width: '16%', background: 'linear-gradient(100deg,transparent,rgba(255,255,255,0.8),transparent)', transform: 'skewX(-18deg)'}} />
           </div>
           <div style={{position: 'absolute', left: 0, right: 0, top: 392, textAlign: 'center', fontSize: 66, fontWeight: 800, color: NAVY, letterSpacing: -1}}>INTEGRITY HOSPITAL</div>
