@@ -214,6 +214,26 @@ def test_secret_scan_reports_place_not_value(tmp_path):
     assert security.scan_secrets(tmp_path, [g]) == []
 
 
+def test_secret_scan_skips_vendored_node_modules(tmp_path):
+    vendored = tmp_path / "remotion" / "node_modules" / "dotenv" / "README.md"
+    vendored.parent.mkdir(parents=True)
+    vendored.write_text("-----BEGIN RSA PRIVATE KEY-----\n")      # third-party docs/examples, not our secrets
+    own = tmp_path / "remotion" / "src" / "x.ts"
+    own.parent.mkdir(parents=True)
+    own.write_text("const k = '-----BEGIN RSA PRIVATE KEY-----'\n")
+    assert security.scan_secrets(tmp_path, [vendored, own]) == ["remotion/src/x.ts:1"]
+
+
+def test_card_check_ignores_svg_paths_and_float_decimals():
+    from scripts.mem import has_secret
+    assert not has_secret("const HEAD_D = 'M 540 150 C 640 150 672 236 668 310 C 470 462 408 236 440 150 540 150 Z'")
+    assert not has_secret('<path d="M -110 0 A 110 110 0 0 1 110 0" />')
+    assert not has_secret("        1.8000000000000003,")
+    assert has_secret("card 4111 1111 1111 1111") and has_secret("4111-1111-1111-1111") and has_secret("4111111111111111")
+    assert has_secret("amex 3782 822463 10005")
+    assert not has_secret("ts 1793903496979")
+
+
 def test_integrity_baseline_detects_silent_change(tmp_path, monkeypatch):
     monkeypatch.setattr(security, "CRITICAL", ["a.py"])
     (tmp_path / "a.py").write_text("one")

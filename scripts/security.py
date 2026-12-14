@@ -35,6 +35,8 @@ def scan_secrets(root=ROOT, files=None):
             continue
         if f.name == "mem.py" or f.name == "test_guard.py" or "tests" in f.parts:
             continue                     # the detector's own patterns / test fixtures
+        if "node_modules" in f.parts:
+            continue                     # vendored third-party packages: their docs/fixtures are not our secrets
         try:
             for i, line in enumerate(f.read_text(encoding="utf-8", errors="ignore").split("\n"), 1):
                 if has_secret(line):
