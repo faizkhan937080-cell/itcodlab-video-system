@@ -1151,6 +1151,21 @@ def cmd_tts(a):
     return 0
 
 
+def cmd_voice_step(a):
+    """Free voice step: script JSON -> <name>.mp3 + <name>.voice.json (fixed path; skipped when unchanged)."""
+    from . import costs, voice_step
+    from .common import stage, to_native
+    script = json.loads(Path(a.script).read_text(encoding="utf-8"))
+    name = a.name or Path(a.script).stem.removesuffix(".voice")
+    with stage("tts"):
+        res = voice_step.build(script, name, a.out_dir, force=a.force)
+    if res["built"]:
+        costs.add("tts", calls=res["segments"], audio_s=res["duration_s"], words=res["words"] or 0,
+                  chars=res["chars"] or 0, engine=res["engine"])
+    print(json.dumps(to_native(res), ensure_ascii=False))
+    return 0
+
+
 def cmd_cost(a):
     """Time + money data. report = totals and free quota left; estimate = predict a reel; claude = log Claude tokens for a job."""
     from . import costs
@@ -1428,6 +1443,13 @@ def build_parser():
     s.add_argument("--out-wav", required=True)
     s.add_argument("--out-json", required=True)
     s.set_defaults(fn=cmd_tts)
+
+    s = sub.add_parser("voice-step", help="free voice: script JSON -> <name>.mp3 + timings (assets/library/voice/, skipped when unchanged)")
+    s.add_argument("script")
+    s.add_argument("--name", help="file name (default: script file name)")
+    s.add_argument("--out-dir", help="default assets/library/voice/")
+    s.add_argument("--force", action="store_true", help="rebuild even when the script did not change")
+    s.set_defaults(fn=cmd_voice_step)
 
     s = sub.add_parser("cost", help="time + cost data: report | estimate --seconds N | claude --job J --model M --tin N --tout N")
     s.add_argument("what", choices=["report", "estimate", "claude", "claude-auto", "backfill"])
