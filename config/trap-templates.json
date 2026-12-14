@@ -1,0 +1,5 @@
+{
+ "_note": "Script-driven trap reels (scripts/trap_reel.py). scenes = how many sub-scenes the template animates (props.sc has scenes + 1 times).",
+ "sugartrap": {"component": "SugarTrap", "scenes": 8, "logo": "assets/library/logos/integrity.png"},
+ "bloodtrap": {"component": "BloodTrap", "scenes": 6, "logo": "assets/library/logos/integrity.png"}
+}
