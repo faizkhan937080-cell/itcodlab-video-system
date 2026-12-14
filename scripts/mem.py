@@ -16,7 +16,9 @@ MEM = ROOT / "memory"
 MAX_LINES = 58
 KEYS = re.compile(r"github_pat_[A-Za-z0-9_]{20,}|ghp_[A-Za-z0-9]{20,}|AIza[0-9A-Za-z_\-]{20,}|sk-[A-Za-z0-9]{20,}"
                   r"|AKIA[0-9A-Z]{12,}|-----BEGIN")
-CARD = re.compile(r"\b(?:\d[ -]?){13,19}\b")
+# a card is 13-19 digits in one run, or 4-digit groups (4-4-4-x, Amex 4-6-5) split by one space/dash; never part of a
+# longer number or a decimal, so SVG path coordinates and float digits are not cards
+CARD = re.compile(r"(?<![\d.])(?:\d{13,19}|\d{4}(?:[ -]\d{4}){2}[ -]\d{1,7}|\d{4}[ -]\d{6}[ -]\d{5})(?![\d.])")
 
 
 def _luhn(digits):
