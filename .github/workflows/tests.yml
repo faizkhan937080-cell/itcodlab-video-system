@@ -1,0 +1,43 @@
+# Test gate: every pull request and every push to main runs the full test suite. Free (public repo).
+# Read-only: no secrets, no paid APIs, no GPU. Fails on any failed, skipped, xfailed or xpassed test.
+name: tests
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: tests-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  pytest:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    env:
+      PYTHONDONTWRITEBYTECODE: "1"
+      ITCOD_STRICT_TESTS: "1"          # tests/conftest.py: any skipped or xfailed test fails the run
+      GIT_AUTHOR_NAME: ci
+      GIT_AUTHOR_EMAIL: ci@example.invalid
+      GIT_COMMITTER_NAME: ci
+      GIT_COMMITTER_EMAIL: ci@example.invalid
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'        # bpy (Blender, free) ships wheels for 3.11 only
+          cache: pip
+          cache-dependency-path: |
+            requirements.txt
+            requirements-test.txt
+      - name: System tools
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null
+      - name: Test dependencies (CPU only)
+        run: pip install -q -r requirements-test.txt --extra-index-url https://download.pytorch.org/whl/cpu
+      - name: Private split
+        run: python -m pytest -q -p no:cacheprovider tests/test_private_split.py
+      - name: Full test suite
+        run: python -m pytest -q -p no:cacheprovider -rsxX tests
+      - name: ./run check
+        run: ./run check
