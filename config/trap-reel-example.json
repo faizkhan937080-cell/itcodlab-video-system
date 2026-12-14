@@ -1,0 +1,10 @@
+{"name": "trap-example", "template": "bloodtrap", "title": "Example script: copy, rename, write your lines",
+ "voice": {"provider": "kokoro", "voice": "hf_alpha", "lang": "hi", "speed": 1.0},
+ "music": {"src": "assets/library/music/groove-143.mp3", "volume": 0.09},
+ "scenes": [
+  {"lines": ["यह एक डेमो रील है"]},
+  {"lines": ["पहला सीन यहाँ शुरू होता है", "और यह दूसरी लाइन है"]},
+  {"lines": ["तीसरा सीन"]},
+  {"lines": ["चौथा सीन यहाँ है"]},
+  {"lines": ["पाँचवाँ सीन"]},
+  {"lines": ["आख़िरी सीन, धन्यवाद"]}]}

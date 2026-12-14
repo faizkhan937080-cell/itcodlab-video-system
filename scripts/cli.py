@@ -1166,6 +1166,16 @@ def cmd_voice_step(a):
     return 0
 
 
+def cmd_trap_reel(a):
+    """One script file -> free voice + trap reel plan + spec (trigger/sample/). --dry-run: no voice, estimated timings."""
+    from . import trap_reel
+    from .common import stage, to_native
+    with stage("trap_reel"):
+        res = trap_reel.run(a.script, a.out_dir, dry_run=a.dry_run, force_voice=a.force_voice, voice_dir=a.voice_dir)
+    print(json.dumps(to_native(res), ensure_ascii=False))
+    return 0
+
+
 def cmd_cost(a):
     """Time + money data. report = totals and free quota left; estimate = predict a reel; claude = log Claude tokens for a job."""
     from . import costs
@@ -1450,6 +1460,14 @@ def build_parser():
     s.add_argument("--out-dir", help="default assets/library/voice/")
     s.add_argument("--force", action="store_true", help="rebuild even when the script did not change")
     s.set_defaults(fn=cmd_voice_step)
+
+    s = sub.add_parser("trap-reel", help="new trap reel from ONE script file: free voice + plan + spec (see scripts/trap_reel.py)")
+    s.add_argument("script")
+    s.add_argument("--dry-run", action="store_true", help="no voice: estimated timings, to check the script first")
+    s.add_argument("--force-voice", action="store_true", help="remake the voice even if the lines did not change")
+    s.add_argument("--out-dir", help="default trigger/sample/")
+    s.add_argument("--voice-dir", help="default assets/library/voice/")
+    s.set_defaults(fn=cmd_trap_reel)
 
     s = sub.add_parser("cost", help="time + cost data: report | estimate --seconds N | claude --job J --model M --tin N --tout N")
     s.add_argument("what", choices=["report", "estimate", "claude", "claude-auto", "backfill"])
