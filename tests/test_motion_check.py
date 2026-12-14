@@ -28,7 +28,7 @@ def test_fixed_gavel_in_the_real_spec_taps_and_stays_on_top():
 def test_gavel_that_taps_on_top_passes():
     g = copy.deepcopy(SPEC["objects"]["gavel"])
     g["pivot"]["vars"]["sw"] = "0.9*(sin(pi*c))**2"
-    g["pivot"]["rot"] = "sw-0.12"            # lifts up, comes down and stops at contact on the pad
+    g["pivot"]["rot"] = "sw-0.5"             # lifts up, comes down and stops at contact on the pad (rest angle -0.5 since 0670e57c)
     g["pivot"]["dy"] = 0
     assert M.contact_check(g, 2.6, L) == []
 
@@ -78,7 +78,8 @@ def test_unknown_object_and_changed_tsx_block(monkeypatch):
 
 def test_gate_stops_render_only_on_block():
     assert M.gate({"scenes": [{"template": "bars"}]}, lambda *_: None)
-    bad = {"scenes": [{"template": "potter", "props": plan("gavel")["scenes"][0]["props"]}]}
+    tiny = {"x": 0.5, "y": 0.62, "w": 1.0, "h": 0.12}   # the fixed gavel passes now; a gavel squeezed into a thin band must block
+    bad = {"scenes": [{"template": "potter", "props": plan("gavel", box=tiny)["scenes"][0]["props"]}]}
     with pytest.raises(RuntimeError):
         M.gate(bad, lambda *_: None)
 

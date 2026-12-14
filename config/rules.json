@@ -146,67 +146,78 @@
  {
   "id": "ci_wait_in_script",
   "rule": "use ./run ci <workflow> --wait N (waits inside the script, prints one line); no repeated gh/timer polling, delete unused timers",
-  "enforcer": "C: ./run ci exists and is tested (tests/test_ci_brief.py)",
-  "added": "2026-11-14"
+  "enforcer": "test:def test_waits_inside_script_and_prints_one_line",
+  "added": "2026-11-14",
+  "enforcer_note": "C: ./run ci exists and is tested (tests/test_ci_brief.py)"
  },
  {
   "id": "tools_before_build",
   "rule": "./run tools before any build; say why an owned tool is skipped; zoom on stills is never called 3D motion graphics",
-  "enforcer": "C: ./run tools exists and is in CLAUDE.md step 0c (tests/test_inventory.py)",
-  "added": "2026-11-14"
+  "enforcer": "test:def test_inventory_lists_owned_tools_and_flags_missing_3d",
+  "added": "2026-11-14",
+  "enforcer_note": "C: ./run tools exists and is in CLAUDE.md step 0c (tests/test_inventory.py)"
  },
  {
   "id": "voice_intelligible",
   "rule": "./run gate-check voice <script.txt> --seconds N blocks above 165 wpm",
-  "enforcer": "C: guards.voice_pace (tests/test_guards.py)",
-  "added": "2026-11-15"
+  "enforcer": "test:def test_voice_pace_blocks_rushed_voice",
+  "added": "2026-11-15",
+  "enforcer_note": "C: guards.voice_pace (tests/test_guards.py)"
  },
  {
   "id": "prompts_fit_model",
   "rule": "stills_api raises on a cut prompt; style_card.shot_prompt writes subject-first prompts that fit",
-  "enforcer": "C: guards.prompts_fit + stills_api raise (tests/test_guards.py)",
-  "added": "2026-11-15"
+  "enforcer": "test:def test_long_prompt_blocked_short_ok",
+  "added": "2026-11-15",
+  "enforcer_note": "C: guards.prompts_fit + stills_api raise (tests/test_guards.py)"
  },
  {
   "id": "no_poor_output",
   "rule": "./run gate-check looked <job> --score N after Checker looked; below 7 of 10 = not delivered; motion claim check",
-  "enforcer": "C: guards.looked + guards.motion_honest (tests/test_guards.py)",
-  "added": "2026-11-15"
+  "enforcer": "test:def test_ready_needs_a_look_and_a_good_score",
+  "added": "2026-11-15",
+  "enforcer_note": "C: guards.looked + guards.motion_honest (tests/test_guards.py)"
  },
  {
   "id": "gates_never_stall",
   "rule": "./run gate-check waiting|approved <key>; mem brief prints WAITING/STALLED and ALREADY APPROVED",
-  "enforcer": "C: guards.pending/approved + mem brief (tests/test_guards.py)",
-  "added": "2026-11-15"
+  "enforcer": "test:def test_waiting_stalls_and_approved_is_remembered",
+  "added": "2026-11-15",
+  "enforcer_note": "C: guards.pending/approved + mem brief (tests/test_guards.py)"
  },
  {
   "id": "style_not_copy",
   "rule": "config/style-cards/<creator>.json = style rules; new topics built from the card via style_card.shot_prompt, reference copy only when Faiz says clone",
-  "enforcer": "C: style_card.shot_prompt (tests/test_guards.py)",
-  "added": "2026-11-15"
+  "enforcer": "test:def test_style_card_prompt_fits_and_keeps_subject_first",
+  "added": "2026-11-15",
+  "enforcer_note": "C: style_card.shot_prompt (tests/test_guards.py)"
  },
  {
   "id": "micro_shot_prompts",
   "rule": "./run gate-check shots <shotbook.json> blocks any shot missing subject/detail/material/light/lens/camera/fx/caption or repeating another; shotbook.micro_prompt writes the prompt",
-  "enforcer": "C: shotbook.validate + micro_prompt (tests/test_shotbook_scriptgate.py)",
-  "added": "2026-11-15"
+  "enforcer": "test:def test_micro_prompt_fits_and_keeps_subject_first",
+  "added": "2026-11-15",
+  "enforcer_note": "C: shotbook.validate + micro_prompt (tests/test_shotbook_scriptgate.py)"
  },
  {
   "id": "script_gate_measured",
   "rule": "./run gate-check script <file> --seconds N compares with the creator's measured profile; every number needs a source in facts",
-  "enforcer": "C: script_gate.check (tests/test_shotbook_scriptgate.py)",
-  "added": "2026-11-15"
+  "enforcer": "test:def test_script_gate_good_and_bad",
+  "added": "2026-11-15",
+  "enforcer_note": "C: script_gate.check (tests/test_shotbook_scriptgate.py)"
  },
  {
   "id": "pixel_parts_real_animation",
   "rule": "pixel parts are canvas-drawn per frame, no Img/staticFile (test_eightbit); remotion.media blocks local render here, so sample look-check runs on worker",
-  "enforcer": "tests/test_eightbit.py",
-  "added": "2026-11-26"
+  "enforcer": "test:def test_no_still_zoom_in_pixel_parts",
+  "added": "2026-11-26",
+  "enforcer_note": "tests/test_eightbit.py"
  },
  {
   "id": "motion_check_before_render",
   "rule": "3D motion graphics: objects must tap (not sink through) their base, move, fill the frame and not clip; ./run motion-check must PASS before any render; collage shows 3 moments per beat",
-  "enforcer": "tests/test_motion_check.py",
-  "added": "2026-11-27"
+  "enforcer": "test:def test_gate_stops_render_only_on_block",
+  "added": "2026-11-27",
+  "enforcer_note": "tests/test_motion_check.py"
  }
 ]

@@ -202,7 +202,9 @@ class Worker:
             if only and name[:-5] not in only:   # parallel reel workers: each takes only its own job
                 continue
             w = waiting.get(name[:-5])
-            if w and sig is not None and w[2] == sig and time.time() - w[1] < 300:
+            # AWAIT_CANDIDATE waits for candidate files in the reel folder, not for approvals/plans: watch that folder too
+            if (w and sig is not None and w[2] == sig and time.time() - w[1] < 300
+                    and (w[3] is None or self._cand_sig(w[3]) == w[4])):
                 summary.append((name[:-5], w[0]))
                 continue
             try:
@@ -228,11 +230,19 @@ class Worker:
                     summary.append((jid, w[0]))
                 continue
             if str(st["status"]).startswith("AWAIT") and st["status"] not in TERMINAL:
-                waiting[jid] = (st["status"], time.time(), sig)
+                crel = layout.cand_dir(self._analysis_rel(st, job)) if st["status"] == "AWAIT_CANDIDATE" else None
+                waiting[jid] = (st["status"], time.time(), sig, crel, self._cand_sig(crel) if crel else None)
             else:
                 waiting.pop(jid, None)
             summary.append((jid, st["status"]))
         return summary
+
+    def _cand_sig(self, rel):
+        """One listing of a reel's candidate folder (names + modified times); None when it can't be read."""
+        try:
+            return hash(tuple(sorted(self.storage.list_meta(rel).items())))
+        except Exception:  # noqa: BLE001
+            return None
 
     def _self_update(self):
         """git pull the code; if it changed, check the new code imports, then restart (no human step).

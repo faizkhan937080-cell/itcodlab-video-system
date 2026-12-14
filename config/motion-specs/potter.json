@@ -186,9 +186,9 @@
   "scalpel": {
    "pose": {
     "yaw": 0,
-    "sway": 0.5,
+    "sway": 0.45,
     "spin": 0,
-    "tilt": 0.2
+    "tilt": 0.5
    },
    "scale": 1.0,
    "root": [

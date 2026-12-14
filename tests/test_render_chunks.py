@@ -1,5 +1,6 @@
 """Render only changed shots: fingerprints must change exactly for the pieces whose pixels can change."""
 import copy
+from pathlib import Path
 
 from scripts import render_chunks as rc
 
@@ -94,3 +95,40 @@ def test_missing_neighbour_pieces_render_in_one_call(tmp_path, monkeypatch):
     r2 = rc.render("p.json", p, tmp_path / "b.mp4", 0.5, m, 30, 360, 60)
     fr = [x for c in calls for x in c if x.startswith("--frames=")]
     assert r2["fresh"] == 1 and r2["reused"] == 2 and fr == ["--frames=240-359"]
+
+
+def test_encode_borrows_frames_and_always_gives_them_back(tmp_path, monkeypatch):
+    """No delete calls: frames are moved into the numbered encode folder and moved back, also when the encode fails."""
+    import subprocess
+
+    import pytest
+
+    def fake_remotion(args, timeout):
+        fr = [a for a in args if a.startswith("--frames=")]
+        if fr:
+            a, b = map(int, fr[0].split("=")[1].split("-"))
+            for i in range(a, b + 1):
+                (Path(args[0]) / f"element-{i:04d}.png").write_bytes(b"x%d" % i)
+        else:
+            open(args[0], "wb").write(b"aac")
+    seen = []
+
+    def fake_run(cmd, **k):
+        seq = Path(cmd[cmd.index("-i") + 1]).parent
+        seen.append(sorted(p.read_bytes() for p in seq.glob("*.png")))
+        return subprocess.CompletedProcess(cmd, 1 if len(seen) == 2 else 0, "", "boom")
+    monkeypatch.setattr(rc, "_remotion", fake_remotion)
+    monkeypatch.setattr(rc, "CACHE", tmp_path / "cache")
+    monkeypatch.setattr(rc, "code_hash", lambda: "c")
+    monkeypatch.setattr(rc.subprocess, "run", fake_run)
+    m = {"crf": 18, "pixel_format": "yuv420p", "colorspace": "bt709"}
+    frames = lambda: sorted(p.read_bytes() for p in (tmp_path / "cache" / "frames").glob("*/*.png"))
+    rc.render("p.json", PLAN, tmp_path / "a.mp4", 0.5, m, 30, 360, 60)
+    assert len(seen[0]) == 360 and frames() == seen[0]            # encoder saw every frame, cache is whole again
+    with pytest.raises(RuntimeError, match="encode failed"):
+        rc.render("p.json", PLAN, tmp_path / "b.mp4", 0.5, m, 30, 360, 60)
+    assert frames() == seen[0]                                     # failed encode: frames still returned
+    assert not any((tmp_path / "cache" / "seq").glob("*/*"))       # work folders empty, nothing left to delete
+    assert not (tmp_path / "cache" / "stale").exists()
+    r = rc.render("p.json", PLAN, tmp_path / "c.mp4", 0.5, m, 30, 360, 60)
+    assert r["fresh"] == 0 and r["reused"] == 3                   # all pieces still cached

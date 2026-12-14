@@ -8,8 +8,9 @@ def _pick_hf_home():   # run 5: /tmp/hf became read-only mid-download (Errno 30)
     for d in ["/kaggle/temp", "/var/tmp", "/root", "/tmp", "/home/kaggle", "/dev/shm"]:
         try:
             os.makedirs(os.path.join(d, "hf"), exist_ok=True)
-            tp = os.path.join(d, "hf", ".w")
-            open(tp, "wb").write(b"x" * (1 << 20)); os.remove(tp)
+            import tempfile as _tf
+            with _tf.TemporaryFile(dir=os.path.join(d, "hf")) as _w:   # write test; the OS drops the file on close
+                _w.write(b"x" * (1 << 20)); _w.flush()
             if _sh.disk_usage(d).free / 2**30 >= 80:
                 return os.path.join(d, "hf"), d
         except Exception:
@@ -114,7 +115,7 @@ def free_cache():   # run 6: the writable disk is ~60-70 GB; the 62 GB text enco
     import shutil as _sh
     hub = os.path.join(HF_DIR, "hub")
     before = _sh.disk_usage(HF_BASE).free / 2**30
-    _sh.rmtree(hub, ignore_errors=True)
+    _sh.rmtree(hub, ignore_errors=True)   # kaggle-scratch: frees Kaggle's throwaway disk, never Drive/worker files
     os.makedirs(hub, exist_ok=True)
     return {"free_gb_before": round(before, 1), "free_gb_after": round(_sh.disk_usage(HF_BASE).free / 2**30, 1)}
 if pipe is not None and getattr(pipe, "text_encoder", None) is not None:

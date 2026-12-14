@@ -1,0 +1,4 @@
+# Full test suite with 0 skipped: pip install -r requirements-test.txt (Python 3.11).
+# tests/test_clay.py needs Blender's bpy, which ships wheels for Python 3.11 only (same pin as blender.yml).
+-r requirements.txt
+bpy==4.2.0; python_version == "3.11"
