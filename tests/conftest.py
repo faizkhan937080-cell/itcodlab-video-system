@@ -86,3 +86,15 @@ def _tripwire_isolated(tmp_path, monkeypatch):
     monkeypatch.setattr(tripwire, "CACHE", d)
     monkeypatch.setattr(tripwire, "HALT", d / "halt.json")
     monkeypatch.setattr(tripwire, "SCOPE", d / "scope.json")
+
+
+def pytest_sessionfinish(session, exitstatus):
+    """CI (ITCOD_STRICT_TESTS=1): a skipped, xfailed or xpassed test fails the run, so nothing passes silently."""
+    if os.environ.get("ITCOD_STRICT_TESTS") != "1":
+        return
+    tr = session.config.pluginmanager.get_plugin("terminalreporter")
+    stats = tr.stats if tr else {}
+    bad = {k: len(stats.get(k, [])) for k in ("skipped", "xfailed", "xpassed") if stats.get(k)}
+    if bad:
+        print(f"\nstrict test gate: {bad} - every test must really run and pass")
+        session.exitstatus = 1
