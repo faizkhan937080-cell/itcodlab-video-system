@@ -10,7 +10,6 @@ Previews only: the final render stays one full Remotion pass (rule 2)."""
 import hashlib
 import json
 import os
-import shutil
 import subprocess
 import time
 from pathlib import Path
@@ -105,6 +104,22 @@ def _remotion(args, timeout):
         raise RuntimeError("remotion render failed:\n" + tail(r.stderr or r.stdout))
 
 
+def _aside(p):
+    """Leftover of a crashed run: move it into CACHE/stale (kept, never deleted; repo rule: no delete calls)."""
+    if p.exists():
+        stale = CACHE / "stale"
+        stale.mkdir(parents=True, exist_ok=True)
+        p.rename(stale / f"{p.name}.{time.time_ns()}")
+
+
+def _empty_dir(p):
+    """A reusable work folder that is empty when a run starts (anything left in it is set aside, not deleted)."""
+    if p.exists() and any(p.iterdir()):
+        _aside(p)
+    p.mkdir(parents=True, exist_ok=True)
+    return p
+
+
 def render(props_file, plan, out_path, scale, master, fps, total_frames, timeout_s):
     """-> report dict. props_file already holds the final props (width/height set)."""
     extra = {"code": code_hash(), "scale": scale, "w": plan.get("width"), "h": plan.get("height"),
@@ -132,9 +147,7 @@ def render(props_file, plan, out_path, scale, master, fps, total_frames, timeout
             runs.append([i])
     for run in runs:
         fa, fb = pieces[run[0]][0], pieces[run[-1]][1]
-        tmp = frames_dir / f"tmp_run_{fa}_{fb}_{os.getpid()}"   # Remotion: a sequence folder name must have no extension
-        shutil.rmtree(tmp, ignore_errors=True)
-        tmp.mkdir(parents=True)
+        tmp = _empty_dir(frames_dir / f"tmp_run_{os.getpid()}")   # Remotion: a sequence folder name must have no extension
         _remotion([str(tmp), f"--props={props_file}", "--sequence", "--image-format=png", f"--frames={fa}-{fb}",
                    f"--scale={scale}"], timeout_s)
         got = sorted(tmp.glob("*.png"))
@@ -142,15 +155,14 @@ def render(props_file, plan, out_path, scale, master, fps, total_frames, timeout
             raise RuntimeError(f"frames {fa}-{fb}: {len(got)} rendered, expected {fb - fa + 1}")
         for i in run:
             pa, pb, d = pieces[i]
-            shutil.rmtree(d, ignore_errors=True)
+            _aside(d)                                   # an incomplete piece from a crashed run
             part = d.with_name("tmp_" + d.name)
-            shutil.rmtree(part, ignore_errors=True)
+            _aside(part)
             part.mkdir(parents=True)
             for k, f in enumerate(got[pa - fa: pb - fa + 1]):
                 f.rename(part / f"{k:06d}.png")
             (part / "done").write_text(d.name)
-            part.rename(d)
-        shutil.rmtree(tmp, ignore_errors=True)
+            part.rename(d)                              # tmp is empty again: every frame moved into its piece
     fresh = len(todo)
     t_frames = time.time() - t_start
     # one audio render per sound fingerprint
@@ -161,28 +173,34 @@ def render(props_file, plan, out_path, scale, master, fps, total_frames, timeout
         tmp = aud.with_suffix(".tmp.aac")
         _remotion([str(tmp), f"--props={props_file}", "--codec=aac"], timeout_s)
         tmp.rename(aud)
-    # all frames, in order, through ONE encoder pass (hard links: no copying)
-    seq = Path(out_path).with_suffix(".seq")
-    shutil.rmtree(seq, ignore_errors=True)
-    seq.mkdir(parents=True)
-    k = 0
-    for _fa, _fb, d in pieces:
-        for p in sorted(d.glob("*.png")):
-            os.link(p, seq / f"{k:06d}.png")
-            k += 1
-    if k != total_frames:
-        raise RuntimeError(f"{k} frames, expected {total_frames}")
-    # fixed thread count: x264 output is then the same on every machine of this kind (identical-file proof)
-    cmd = ["ffmpeg", "-y", "-v", "error", "-framerate", str(fps), "-i", str(seq / "%06d.png"), "-i", str(aud),
-           "-map", "0:v:0", "-map", "1:a:0", "-c:v", "libx264", "-preset", "medium", "-threads", "4",
-           "-crf", str(master["crf"]), "-pix_fmt", master["pixel_format"],
-           "-colorspace", master["colorspace"], "-color_primaries", master["colorspace"], "-color_trc", master["colorspace"],
-           "-c:a", "copy", "-shortest", "-movflags", "+faststart", str(out_path)]
-    r = subprocess.run(cmd, capture_output=True, text=True, timeout=timeout_s)
-    shutil.rmtree(seq, ignore_errors=True)
+    # all frames, in order, through ONE encoder pass. Frames are moved (no copying) into one numbered folder and
+    # always moved back after the encode, so the cache stays whole and nothing has to be deleted afterwards.
+    seq = _empty_dir(CACHE / "seq" / f"run_{os.getpid()}")
+    order = [p for _fa, _fb, d in pieces for p in sorted(d.glob("*.png"))]
+    if len(order) != total_frames:
+        raise RuntimeError(f"{len(order)} frames, expected {total_frames}")
+    moved = []
+    try:
+        for k, p in enumerate(order):
+            p.rename(seq / f"{k:06d}.png")
+            moved.append((seq / f"{k:06d}.png", p))
+        r = _encode(seq, aud, out_path, fps, master, timeout_s)
+    finally:
+        for a, b in moved:
+            a.rename(b)
     if r.returncode != 0:
         raise RuntimeError("encode failed:\n" + tail(r.stderr))
     rep = {"pieces": len(pieces), "fresh": fresh, "reused": len(pieces) - fresh,
            "frames_s": round(t_frames, 1), "total_s": round(time.time() - t_start, 1)}
     log(f"chunked preview: {rep}")
     return rep
+
+
+def _encode(seq, aud, out_path, fps, master, timeout_s):
+    # fixed thread count: x264 output is then the same on every machine of this kind (identical-file proof)
+    cmd = ["ffmpeg", "-y", "-v", "error", "-framerate", str(fps), "-i", str(seq / "%06d.png"), "-i", str(aud),
+           "-map", "0:v:0", "-map", "1:a:0", "-c:v", "libx264", "-preset", "medium", "-threads", "4",
+           "-crf", str(master["crf"]), "-pix_fmt", master["pixel_format"],
+           "-colorspace", master["colorspace"], "-color_primaries", master["colorspace"], "-color_trc", master["colorspace"],
+           "-c:a", "copy", "-shortest", "-movflags", "+faststart", str(out_path)]
+    return subprocess.run(cmd, capture_output=True, text=True, timeout=timeout_s)

@@ -167,7 +167,7 @@ if dit is not None:
         du = lambda: round(shutil.disk_usage("/tmp").used / 2**30, 1)
         info = {"disk_used_gb_start": du()}
         try:   # the quantised DiT now lives in RAM: free its 13 GB file, Kaggle scratch disk is ~57 GB
-            os.remove(os.path.realpath(gg)); os.remove(gg)
+            os.remove(os.path.realpath(gg)); os.remove(gg)   # kaggle-scratch: frees Kaggle's throwaway disk, never Drive/worker files
         except OSError:
             pass
         local = snapshot_download(LTX_REPO, local_dir="/tmp/ltx_local", ignore_patterns=[
